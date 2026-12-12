@@ -6,16 +6,29 @@ CS598 course project (University of Illinois Urbana-Champaign), proposal title *
 
 **Setting.** One open model, Qwen3-VL-8B-Instruct, no fine-tuning, no other model. Two test sets from VCog-Bench: MaRs-VQA (4 options) and RAVEN (8 options).
 
-**Answer so far.** Yes on MaRs-VQA. On RAVEN, yes, but about half of the gain depends on drawn reference marks that were tuned to that benchmark's renderer.
+**Answer so far.**
+- *Reasoning.* Given correct attribute values as text, the model solves 84–97 % of RAVEN puzzles when it checks one attribute and one candidate at a time, against 25 % in one call. It does not need to be told the attributes or the rules; it does need the procedure imposed from outside.
+- *Images.* The same procedure with no benchmark-specific help lifts MaRs-VQA from 25.5 % to 56.0 %. On RAVEN it fails (24.3 %): the model cannot read fine size and shade levels. Benchmark-specific views recover that (63.6 %), and about half of that gain depends on reference marks tuned to the renderer.
 
 | System (same model everywhere) | MaRs-VQA, 384 held-out items | RAVEN, 140-item sample |
 |---|---|---|
 | chance | 25.0 | 12.5 |
 | one call, benchmark prompt ("direct") | 25.5 | 42.9 |
 | one call, our best direct prompt | 29.9 | 51.4 |
-| **agents (this repository)** | **65.9** | **63.6** with tuned reference marks |
+| **agents, per-benchmark perception** | **65.9** | **63.6** with tuned reference marks |
 | | | 52.9 with untuned, evenly spaced marks |
 | | | 46.4 with no drawn marks |
+| agents, one generic system for both benchmarks | 56.0 | 24.3 |
+
+Reasoning alone, with perfect perception (1,006 RAVEN puzzles written out as text from the generator's own attribute values; answer sets rebuilt so the options alone give nothing; chance 12.5):
+
+| What the model is given | accuracy |
+|---|---|
+| the options only | 11.8 |
+| the puzzle, one call | 25.4 |
+| the puzzle, one call with free step-by-step reasoning | 31.8 (93 % right when it finishes; it loops in two thirds) |
+| nothing but the procedure: it names the attributes, builds its own table, checks one candidate at a time | **88.1** |
+| the attribute columns, rule families and a Calculator call | **97.2** |
 
 All numbers are accuracy in percent from one run of a script frozen before it saw the test items. Full tables, paired tests and caveats are in [docs/05_results.md](docs/05_results.md).
 
@@ -60,6 +73,7 @@ server/          where the model server's address and key go (not committed)
 ```
 export CS598_ROOT=$PWD
 python version2/probes/improve_2026-12-12/raven_v6_report.py test140
+python version2/probes/reasoning_2026-12-12/reasoning_report.py test            # needs pyarrow
 python version2/probes/improve_2026-12-11/mars_v5_report.py version2/probes/improve_2026-12-11/out/mars_v5m_test.jsonl \
        version2/probes/matrix_2026-12-11/out/mars_v4m_test_order_0.jsonl
 ```

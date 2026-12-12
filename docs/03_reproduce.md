@@ -43,11 +43,20 @@ python raven_v6_check.py "tuned"   ../improve_2026-12-11/out/raven_v5_devA_plain
 python raven_v6_check.py "untuned" out/uniT_devA.jsonl out/uniT_devS.jsonl
 python raven_v6_check.py "none"    out/pairs_devA.jsonl out/pairs_devS.jsonl
 
+# one generic system for both benchmarks
+cd ../generic_2026-12-12
+python generic_report.py mars_test out/generic_mars_test.jsonl
+python generic_report.py raven140  out/generic_test140.jsonl
+python generic_report.py devC      out/generic_devC.jsonl
+
+# reasoning on true attribute tables (text only): every condition, both answer sets
+cd ../reasoning_2026-12-12 && python reasoning_report.py test
+
 # Judge alone and direct on any stored run
 cd $CS598_ROOT/version2 && python score.py runs/vcog_raven140_v3
 ```
 
-Expected headline numbers: MaRs-VQA 65.9 (direct 25.5); RAVEN-140 63.6 / 52.9 / 46.4 (direct 42.9, team direct 51.4). All tables are in `05_results.md`.
+Expected headline numbers: MaRs-VQA 65.9 (direct 25.5); RAVEN-140 63.6 / 52.9 / 46.4 (direct 42.9, team direct 51.4); generic system 56.0 and 24.3; text-only study on balanced answer sets 25.4 in one call against 83.7 / 88.1 / 97.2 step by step. All tables are in `05_results.md`.
 
 ## 3.3 Level B: get the data
 
@@ -84,6 +93,18 @@ git clone https://github.com/PediaMedAI/Cognition-MLLM
 #   Cognition-MLLM/cogsense/Code/data/CogSense-Bench/      (CogSense-Bench.jsonl and its image folders)
 cd cs598_cvh && python data_prep/build_manifest_cogsense.py --bench ../Cognition-MLLM/cogsense/Code/data/CogSense-Bench
 ```
+
+### RAVEN with generator metadata (only for the text-only reasoning study)
+
+```
+mkdir -p $CS598_ROOT/data_raven_hf && cd $CS598_ROOT/data_raven_hf
+for c in center_single distribute_four distribute_nine left_center_single_right_center_single up_center_single_down_center_single \
+         in_center_single_out_center_single in_distribute_four_out_center_single; do
+  curl -L -o ${c}_test.parquet https://huggingface.co/datasets/HuggingFaceM4/RAVEN/resolve/main/$c/test-00000-of-00001.parquet
+done
+```
+
+About 410 MB. Only the metadata column is read; the images inside the files are not used.
 
 ## 3.4 Level C: serve the model
 
@@ -149,6 +170,24 @@ cd $CS598_ROOT/version2
 CMD="../improve_2026-12-12/raven_v6_frozen_2026-12-12.py benches/vcog/raven140.jsonl runs/vcog_raven140_v3 ../improve_2026-12-12/out/rerun_uniform_test140.jsonl <NAME>" \
   PERC=uniform sbatch --export=ALL probes/matrix_2026-12-11/probe.sbatch
 ```
+
+**Step 3b. The generic system** (same script for every benchmark file):
+
+```
+cd $CS598_ROOT/version2/probes/generic_2026-12-12
+SUBSET=test python generic_v7_frozen_2026-12-12.py benches/vcog/mars480.jsonl  runs/vcog_mars480_v3  out/rerun_generic_mars_test.jsonl <NAME>
+python generic_v7_frozen_2026-12-12.py benches/vcog/raven140.jsonl runs/vcog_raven140_v3 out/rerun_generic_test140.jsonl   <NAME>
+```
+
+**Step 3c. The text-only reasoning study** (no images, no v3 run needed; about 5 minutes per 1,000 puzzles without the free-reasoning condition, about 50 with it):
+
+```
+cd $CS598_ROOT/version2/probes/reasoning_2026-12-12
+ANS=balanced python reasoning_text_frozen_2026-12-12.py   test out/rerun_balanced.jsonl  <NAME>      # CONDS=A,A0,D,C0,C,B skips the long free-reasoning condition
+ANS=balanced python reasoning_text_E_frozen_2026-12-12.py test out/rerunE_balanced.jsonl <NAME>
+```
+
+`reasoning_report.py` reads `out/test_<ans>.jsonl` and `out/testE_<ans>.jsonl`; copy or rename your files to score them.
 
 **Step 4. Score** as in §3.2, pointing the scoring scripts at your output files (`raven_v6_report.py` has the stored file names built in; edit the `runs = {...}` line or copy your files over a copy of the stored ones).
 

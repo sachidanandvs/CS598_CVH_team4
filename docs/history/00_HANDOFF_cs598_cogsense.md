@@ -1,5 +1,7 @@
 # CS598 CogSense project: handoff and index (read this first)
 
+> **Later on 2026-12-12 (not reflected in the sections below):** a generic system for both benchmarks ([2026-12-12_generic_system_results.md](2026-12-12_generic_system_results.md)) and a text-only reasoning study on true attribute tables ([2026-12-12_reasoning_on_true_tables.md](2026-12-12_reasoning_on_true_tables.md)) were run. The current summary of everything is in `../05_results.md` and `../06_open_problems_and_next_steps.md`.
+
 
 Last updated: 2026-12-12, about 11:20 CST. Everything here uses **Qwen3-VL-8B-Instruct only**: no closed-source models and no fine-tuning.
 All paths below are relative to `CS598_cvh/` unless stated otherwise. This folder is **not a git repo**.

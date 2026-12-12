@@ -160,7 +160,66 @@ Development variants (115 covered puzzles): untuned ladder 68.7; values renumber
 
 v3 on CogSense-Bench by family (direct → v3, held-out): Bongard-type 35.1 → 42.7, matrices 24.9 → 26.1, ARC 53.0 → 55.0, CVR 36.9 → 29.8, STARE 47.8 → 60.9, KiVA 54.5 → 63.6.
 
-## 5.7 Where each number is stored
+## 5.7 One generic system for both benchmarks
+
+One script and one set of prompts; no marks, routes, crops, places, vocabularies, rule lists or Calculator.
+
+| Set | n | direct | team direct | Judge alone | tuned system | **generic** | generic vs direct (fixes / breaks) | generic vs tuned |
+|---|---|---|---|---|---|---|---|---|
+| MaRs-VQA test | 384 | 25.5 | 29.9 | 27.6 | 65.9 | **56.0** | 155 / 38, p = 5.7e-18 | 35 / 73, p = 0.00033 |
+| MaRs-VQA, `pd` / `md` | 192 / 192 | 25.0 / 26.0 | 24.5 / 35.4 | – | 74.0 / 57.8 | 65.1 / 46.9 | | |
+| RAVEN-140 | 140 | 42.9 | 51.4 | 22.9 | 63.6 | **24.3** | 18 / 44, p = 0.0013 | 6 / 61, p = 1.5e-12 |
+| RAVEN-140, covered layouts | 74 | 40.5 | 51.4 | 5.4 | 82.4 | 23.0 | 10 / 23, p = 0.035 | 1 / 45 |
+| RAVEN-140, grid layouts | 66 | 45.5 | 51.5 | 42.4 | 42.4 | 25.8 | 8 / 21, p = 0.024 | 5 / 16 |
+| RAVEN confirmation set | 247 | 35.6 | – | 25.1 | 66.0 | 26.3 | 38 / 61, p = 0.027 | 14 / 112 |
+
+MaRs-VQA generic vs team direct: 144 / 44, p = 1.3e-13; vs the earlier per-benchmark pipeline (60.4): 44 / 61, p = 0.12. RAVEN-140 generic vs team direct: 12 / 50; vs Judge alone: 20 / 18, p = 0.87. On RAVEN-140 the correct option's table row is identical to another option's in 69 of 140 puzzles.
+
+Development (MaRs dev 96 + `raven_devA` 120 + `raven_devS` 53, pooled 269): size and shade as words, basic rule sentence 39.4 (frozen); plus a sum/difference sentence 37.2; numbers instead of words 32.0; numbers plus Calculator 32.0.
+
+## 5.8 Reasoning on true attribute tables (text only)
+
+1,050 RAVEN puzzles (150 per layout, puzzles 20–169 of each layout's test file; puzzles 0–19 were used for development), written out from the generator's attribute values. Chance 12.5.
+
+Conditions: **A0** options only; **A** one call; **Acot** one call with free step-by-step reasoning (2,500 tokens); **D** the model writes the rules, a second call applies them; **C** columns given, rule written by the model, candidates checked against that sentence; **C0** columns given, no rule named, one candidate per call; **E** the model names the attributes and builds its own table, then C0's checks plus the Calculator on numeric columns; **B** columns, rule families listed, Calculator.
+
+**Balanced answer sets** (rebuilt so every value occurs in half of the options; 44 puzzles skipped; only type, size and shade vary):
+
+| Layout | n | A0 | A | Acot | D | C | C0 | E | B without Calculator | B |
+|---|---|---|---|---|---|---|---|---|---|---|
+| one centred shape | 150 | 13.3 | 24.0 | 80.0 | 52.7 | 59.3 | 78.7 | 88.0 | 77.3 | 94.7 |
+| 2×2 grid | 131 | 7.6 | 21.4 | 35.9 | 34.4 | 53.4 | 77.9 | 91.6 | 77.9 | 96.9 |
+| 3×3 grid | 125 | 12.0 | 19.2 | 23.2 | 30.4 | 60.8 | 79.2 | 84.8 | 80.0 | 96.0 |
+| left + right | 150 | 15.3 | 22.0 | 11.3 | 20.7 | 66.0 | 82.0 | 94.7 | 85.3 | 97.3 |
+| top + bottom | 150 | 11.3 | 26.7 | 10.7 | 25.3 | 60.7 | 86.0 | 73.3 | 84.0 | 96.7 |
+| outer + inner | 150 | 10.0 | 30.0 | 40.7 | 45.3 | 71.3 | 92.7 | 93.3 | 94.0 | 100.0 |
+| outer + inner 2×2 grid | 150 | 12.7 | 33.3 | 20.0 | 32.7 | 74.0 | 88.0 | 90.7 | 95.3 | 98.7 |
+| **all** | 1006 | **11.8** | **25.4** | **31.8** | **34.6** | **63.9** | **83.7** | **88.1** | **85.1** | **97.2** |
+
+Fixes / breaks: B vs A 724 / 2; C0 vs A 604 / 18; E vs A 646 / 16; E vs D 570 / 32; C0 vs C 240 / 41; B vs C0 148 / 12; B with vs without Calculator 132 / 10 (all p < 1e-20). D vs A 200 / 108 (p = 2e-07); Acot vs A 222 / 158 (p = 0.001); **rule families listed vs not listed 69 / 55 (p = 0.24)**. E without the Calculator: 78.3.
+
+**Original RAVEN answer sets** (1,050 puzzles; each distractor changes one attribute of the answer):
+
+| | A0 | A | Acot | D | C | C0 | E | B without Calculator | B |
+|---|---|---|---|---|---|---|---|---|---|
+| all | 69.1 | 73.4 | 28.1 | 67.9 | 49.1 | 77.8 | 81.6 | 78.0 | 90.8 |
+
+A vs A0 155 / 110 (p = 0.007); B vs A 237 / 55 (p = 4e-28).
+
+Best-supported value is the correct one, by the generator's rule for the column (balanced sets):
+
+| | constant (813) | progression (816) | distribute three (842) | arithmetic (457) |
+|---|---|---|---|---|
+| C | 92.9 | 89.1 | 88.7 | 68.1 |
+| C0 | 100.0 | 94.6 | 99.9 | 73.3 |
+| B without Calculator | 100.0 | 98.4 | 99.5 | 71.1 |
+| B | 100.0 | 98.0 | 99.2 | 97.6 |
+
+- **Acot** gives no final answer within 2,500 tokens in 662 of 1,006 puzzles (balanced) and 739 of 1,050 (original); among those that finish it is right 93.0 % and 94.9 % of the time. With 8,000 tokens on the 126 development puzzles: 60 finish (93.3 % right), 44.4 % overall.
+- **E**: 6.1 attributes named per puzzle (5.6 true columns); 87.1 % of true columns reproduced exactly; every true column in 78.7 % of puzzles.
+- Caveats: the balanced answer sets are this project's re-implementation in the style of I-RAVEN, not the official files; candidates come from the options (two per column in most puzzles); number and position rules are tested only by the original sets; RAVEN only; text only.
+
+## 5.9 Where each number is stored
 
 | Numbers | Files (under `version2/`) |
 |---|---|
@@ -172,4 +231,6 @@ v3 on CogSense-Bench by family (direct → v3, held-out): Bongard-type 35.1 → 
 | options-only | `probes/matrix_2026-12-11/out/blind_raven140.json`, `blind_mars480.json` |
 | development runs | `probes/improve_2026-12-11/out/mars_v5_dev_*.jsonl`, `raven_v5_dev*`, `probes/improve_2026-12-12/out/*_dev[AS].jsonl` |
 | measured values | `probes/improve_2026-12-11/out/truth_cogsense_single.json`, `raven_v5_truth_dev.json` |
+| generic system | `probes/generic_2026-12-12/out/generic_mars_test.jsonl`, `generic_test140.jsonl`, `generic_devC.jsonl`, development `{A,B,C,D}_*.jsonl` |
+| text-only reasoning study | `probes/reasoning_2026-12-12/out/test_balanced.jsonl`, `test_original.jsonl`, `testE_*.jsonl`, development `dev*.jsonl` |
 | CogSense-Bench runs | `runs/full_v1`, `runs/full_v3`, `../cs598_cvh/runs/cogsense_fluid_t1536/scores.json` |

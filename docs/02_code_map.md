@@ -65,6 +65,8 @@ What every folder and script is for, which scripts produce the reported numbers,
 | direct, benchmark prompt | part of every `run.py` run (`records.jsonl`, field `direct`) | – |
 | direct, team prompt | `cs598_cvh/src/run.py --method direct` | – |
 | options-only | `matrix_2026-12-11/blind_vcog.py mars480|raven140` | – |
+| generic system, MaRs-VQA 56.0 / RAVEN 24.3 | `generic_2026-12-12/generic_v7_frozen_2026-12-12.py <bench> <v3 run> <out> <server>` (`SUBSET=test` for MaRs-VQA) | the v3 runs |
+| text-only reasoning study (25.4 … 97.2) | `reasoning_2026-12-12/reasoning_text_frozen_2026-12-12.py test out/<name>.jsonl <server>` with `ANS=balanced|original`; `reasoning_text_E_frozen_2026-12-12.py` for the own-table condition | the RAVEN metadata files in `data_raven_hf/` |
 | earlier MaRs-VQA 60.4, RAVEN 27.1 | `matrix_2026-12-11/mars_v4m_frozen_2026-12-11.py`, `raven_v4_frozen_2026-12-11.py` | the v3 runs |
 
 Scoring scripts: `improve_2026-12-11/mars_v5_report.py`, `improve_2026-12-11/raven_v5_score.py`, `improve_2026-12-11/raven_v5_baselines.py`, `improve_2026-12-12/raven_v6_report.py`.
@@ -119,6 +121,19 @@ Environment switches of the pipelines (defaults are the frozen settings):
 ### `probes/improve_2026-12-12/` — the two reduced RAVEN variants
 
 `raven_v6.py`, `raven_v6_frozen_2026-12-12.py`, `raven_v6_check.py` (order agreement with measured values), `raven_v6_report.py`, `pairs_tally_explore.py`.
+
+### `probes/generic_2026-12-12/` — one system for both benchmarks
+
+`generic_v7.py` (development; switches `LEVELS=words|numbers`, `RULE=basic|arith`, `CALC=0|1`, `SUBSET=dev|test` for MaRs-VQA), `generic_v7_frozen_2026-12-12.py`, `generic_report.py <mars_test|raven140|devC> <out.jsonl>`. One Describer prompt, one Verifier prompt, the support tally, the Judge for ties; nothing branches on the benchmark.
+
+### `probes/reasoning_2026-12-12/` — reasoning on true attribute tables (text only)
+
+| Script | Role |
+|---|---|
+| `raven_meta.py` | reads the RAVEN generator metadata (type, size, colour, place of every shape; the rule of every attribute) from `data_raven_hf/<layout>_test.parquet` |
+| `reasoning_text.py`, `reasoning_text_frozen_2026-12-12.py` | writes each puzzle as text, optionally rebuilds a shortcut-free answer set (`ANS=balanced`), and runs conditions A0, A, Acot, D, C, C0, B (`CONDS=`); `dev` = puzzles 0–19 per layout, `test` = the next `NPER` (150) |
+| `reasoning_text_E.py`, `reasoning_text_E_frozen_2026-12-12.py` | condition E: the model names the attributes and builds its own table (`NAMER=puzzle|panel`, `EXTRACT=panel|bulk`) |
+| `reasoning_report.py test|dev [balanced|original]` | all conditions side by side, by layout, paired tests, accuracy by rule type |
 
 ### Stored outputs
 

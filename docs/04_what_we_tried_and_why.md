@@ -73,6 +73,40 @@ Also tried: letting the model number all 16 panels itself from one image of the 
 ### A10. A check on the benchmark paper's own protocol
 The VCog-Bench paper prints no prompt text and describes one generic system prompt for both benchmarks; its public repository has no evaluation code. Its benchmark-specific ingredient is fine-tuning on 960 MaRs-VQA training items (23.75 → 72.71 on MaRs-VQA, 29.27 → 31.96 on RAVEN). Our system uses per-benchmark prompts and views but no training. [`2026-12-12_vcog_paper_prompt_check.md`]
 
+### A11. One generic system for both benchmarks
+One script, one Describer prompt (position, shape, colour or grey word, size word), one Verifier prompt with a generic rule sentence, the support tally, the Judge for ties. No marks, routes, crops, places, vocabularies or Calculator.
+
+| | direct | tuned system | generic |
+|---|---|---|---|
+| MaRs-VQA, 384 test | 25.5 | 65.9 | **56.0** |
+| RAVEN-140 | 42.9 | 63.6 | **24.3** |
+
+**Lesson.** The procedure itself carries over to MaRs-VQA with no benchmark-specific help (+30 points over direct). On RAVEN it is worse than direct: three size words and five grey words cannot carry RAVEN's levels, and the correct option's table row equals another option's in 69 of 140 puzzles. Asking for sizes and shades as numbers was worse still (the Describer dropped a field for two thirds of the objects). [`2026-12-12_generic_system_results.md`]
+
+### A12. Reasoning on true attribute tables (text only)
+To separate reasoning from perception completely, 1,050 RAVEN puzzles (all seven layouts) were written out as text from the generator's own attribute values. Answer sets were rebuilt so that the options alone carry no information (the original RAVEN options give 69 % without the puzzle).
+
+| What the model is given (1,006 puzzles, chance 12.5) | accuracy |
+|---|---|
+| options only | 11.8 |
+| the puzzle, one call | 25.4 |
+| one call with free step-by-step reasoning | 31.8 |
+| its own decomposition: it writes the rules, a second call applies them | 34.6 |
+| attribute columns; it writes the rule of a column in words, then checks candidates against that sentence | 63.9 |
+| attribute columns, no rule named; one candidate value per call | 83.7 |
+| only the procedure: it names the attributes and builds its own table, then the same checks | 88.1 |
+| attribute columns + rule families listed | 85.1 |
+| attribute columns + rule families + Calculator | 97.2 |
+
+**Lessons.**
+- One call fails with perfect perception. One attribute and one candidate at a time works.
+- The model does not need to be told the attributes or the rules. Listing the rule families adds nothing measurable (85.1 against 83.7, p = 0.24).
+- It does need the procedure imposed from outside. Its own free decomposition fails, and free reasoning in one call is right 93 % of the time when it terminates but loops without an answer in two thirds of the puzzles (half with an 8,000-token budget).
+- Asking it to put the rule into words hurts (63.9 against 83.7).
+- Arithmetic is the one real reasoning gap; a Calculator call per row closes it (arithmetic columns 73 % → 98 %).
+
+[`2026-12-12_reasoning_on_true_tables.md`]
+
 ## Part B. Design choices in the final system and the evidence for each
 
 ### Shared
@@ -82,6 +116,8 @@ The VCog-Bench paper prints no prompt text and describes one generic system prom
 | One panel (or one crop) per perception call | A Describer shown a strip of several panels copies its earlier lines. |
 | A table as the only interface between perception and reasoning | It makes every error traceable to a cell, and lets the reasoning be tested on perfect tables. |
 | The Verifier checks one candidate value of one attribute per call | Whole puzzle in one call from a perfect table: 27.6. Per-attribute candidate checks: about 80. |
+| The procedure is imposed by code; the model is not asked to plan it | On true tables the model's own decomposition scores 34.6 and free step-by-step reasoning loops in two thirds of the puzzles; the imposed procedure scores 84–97 (A12). |
+| No rule has to be named for the Verifier | Without any rule list 83.7; with the families listed 85.1 (A12). The list is kept in the RAVEN image system but is not what makes it work. |
 | Candidates come from the options, each checked in a separate context | The Verifier cannot rank candidates or count how often a value occurs, so the answer-set shortcut is impossible. A variant in which the model first names the rule, or writes a line per row before answering, was worse. |
 | Only columns in which the options differ are checked | Other columns cannot change the answer. |
 | Support from first-token log-probabilities | One-token answers are cheap and give a graded signal. Self-reported confidence in text was useless. |
@@ -127,6 +163,9 @@ The VCog-Bench paper prints no prompt text and describes one generic system prom
 - Quoting a proposed rule to the Judge as "a first guess".
 - Free-form chain of thought with this model.
 - A describe-everything table for crowded RAVEN panels (2×2, 3×3 grids): 28.7 against 29.7 for the Judge on development items.
+- Letting the model write the rule of a column in words and checking candidates against that sentence (A12): worse than asking only whether the rows share a rule.
+- Letting the model decompose the puzzle itself, or reason freely in one call (A12).
+- A fully generic Describer on RAVEN (A11); sizes and shades as numbers in one description line.
 - Size comparison across shape types: four wordings, an overlay of the two shapes, a reference outline of the same shape type, "imagine the smallest circle that fits round each shape".
 - The model numbering sizes and shades itself from one image of the whole puzzle.
 - One Verifier per named rule family instead of the general Verifier (worse: such Verifiers reject true progression, sum and difference statements), and a yes/no "row checker" for sums.

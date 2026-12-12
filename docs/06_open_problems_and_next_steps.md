@@ -19,12 +19,28 @@
 
 ## 6.2 What has been used up
 
-- **RAVEN-140** has been run with six frozen systems (Judge alone, first table pipeline, tuned marks, code-mark variant, untuned marks, no marks). All are reported. Each further variant run on it weakens it as a test set.
+- **RAVEN-140** has been run with seven frozen systems (Judge alone, first table pipeline, tuned marks, code-mark variant, untuned marks, no marks, the generic system). All are reported. Each further variant run on it weakens it as a test set.
 - **The RAVEN development pool has no untouched items left.** The 247-item confirmation set has been run with four frozen systems (tuned marks with and without the code mark, untuned marks, no marks), but only in aggregate; the per-puzzle errors of its grid-layout puzzles have not been inspected, so those 116 puzzles can still serve as a check for a grid-layout method if nobody looks at them first.
-- **MaRs-VQA test (384)** has been run with the Judge, the earlier pipeline and the final system.
+- **MaRs-VQA test (384)** has been run with the Judge, the earlier pipeline, the final system and the generic system.
+- **The text-only study** used puzzles 0–169 of each layout's 2,000-puzzle test file; the rest, and the train and validation files, are untouched.
 - A fresh RAVEN test set would have to be generated with the RAVEN generator; the benchmark release has only 560 items.
 
-## 6.3 Open problems, largest first
+## 6.3 What the data support, and what they do not
+
+**Supported**
+- With correct attribute values, the model solves RAVEN puzzles when it checks one attribute and one candidate at a time (84 % with no hints, 88 % when it also builds the table itself, 97 % with a Calculator), against 25 % in one call.
+- It does not need to be told the attributes or the rules.
+- The same procedure on images, with no benchmark-specific help, lifts MaRs-VQA from 25.5 % to 56.0 %.
+- On RAVEN images the limit is the perception of fine size and shade levels, not rule reasoning.
+- Direct answering on RAVEN is mostly the answer set, on images and in text.
+
+**Not supported**
+- That the model organises the procedure itself. Its own decomposition scores 35 %, and its free step-by-step reasoning, though right 93 % of the time when it ends, loops without an answer in most puzzles. The procedure is imposed by code.
+- Anything about MaRs-VQA reasoning with perfect perception: MaRs-VQA has no generator metadata, so there is no true-table experiment for it.
+- That the gain comes from independent contexts as such: no same-budget control was run on the image systems.
+- Generality beyond one model and these two benchmarks.
+
+## 6.4 Open problems, largest first
 
 ### RAVEN
 
@@ -45,12 +61,14 @@
 ### Both, and the study as a whole
 
 11. **The proposal's controls were never run on the final system:** the same steps in one conversation, the structured chain-of-thought prompt, and a vote over as many sampled answers as the system makes calls. Without them the study shows what the decomposition achieves, not that independent contexts (as opposed to extra computation) are the cause. The team code has these methods (`cs598_cvh/src/baselines.py`, `pipeline.py`) for the first design only.
-12. **Perception is hand-built per benchmark:** crop boxes, the four place centres, attribute vocabularies, rule lists, ring and grey positions. The pipeline shape, the general Verifier and the Judge are shared. A single prompt set that runs unchanged on both benchmarks has not been built or measured. For comparison, the benchmark paper uses one generic prompt for its zero-shot numbers and gets its high number by fine-tuning on the benchmark.
+12. **The tuned systems' perception is hand-built per benchmark:** crop boxes, the four place centres, attribute vocabularies, ring and grey positions. The generic system (one prompt set for both) keeps most of the MaRs-VQA gain and fails on RAVEN. What is missing is a *generic* way to read fine graded attributes: comparison between panels works for shade, not for size. For comparison, the benchmark paper uses one generic prompt for its zero-shot numbers and gets its high number by fine-tuning on the benchmark.
+12b. **The procedure is imposed.** On true tables the model follows "one attribute, one candidate at a time" well but cannot run it by itself. An agent that plans and keeps to such a procedure (a controller model, or a larger model) is untested.
+12c. **No true-table experiment for MaRs-VQA**, and the balanced answer sets of the RAVEN text study vary only type, size and shade.
 13. **One model.** Nothing was tried with a larger or a different model.
 14. **Cost.** Tens to hundreds of calls per puzzle against one. Many ring and grey calls could be saved by a binary search over the ladder.
 15. **Not done from the proposal:** the 60-item verifier-context ablation, bootstrap confidence intervals over source puzzles, accuracy by difficulty level (the release has no difficulty labels), and the two-reviewer audit of disagreements.
 
-## 6.4 Engineering loose ends
+## 6.5 Engineering loose ends
 
 - The final pipelines are standalone scripts under `version2/probes/`, not methods of `version2/run.py`. They read the Judge's answers from stored v3 runs instead of calling the Judge. Moving them into the harness (`--method v5`) with the Judge called directly would make one command per benchmark.
 - `raven_devS.jsonl` has no builder script; the file itself is the definition.
@@ -60,15 +78,15 @@
 - vLLM answers are not bit-identical between runs under concurrent load, even at temperature 0.
 - The course report draft is not part of this repository.
 
-## 6.5 Suggested order of work
+## 6.6 Suggested order of work
 
-1. Run the proposal's same-budget controls on MaRs-VQA with the final system (cheap, and the main gap in the argument).
+1. Run the proposal's same-budget controls on MaRs-VQA with the final system (cheap, and the main gap in the argument on images; the text study already has one-call, free-reasoning and own-decomposition controls).
 2. RAVEN grid layouts, slot by slot, developed on the grid puzzles of `raven_devA`, checked once on the grid puzzles of the confirmation set.
 3. MaRs-VQA ties and shape identity by comparison; then sub-block panels.
 4. A generic size comparison, or an honest fallback: report the no-marks system with pairwise shade and no size column.
 5. Move the pipelines into the harness and try a second model.
 
-## 6.6 Practical advice
+## 6.7 Practical advice
 
 - Start by re-scoring the stored outputs (`03_reproduce.md` §3.2) and reading a few records: each line of an output file holds the whole table, the supports and the Describer's lines for one puzzle. Most questions about a failure can be answered from that line without running anything.
 - To study perception, use the measured values in `out/raven_v5_truth_dev.json` and the scale-free check in `raven_v6_check.py`; to study reasoning, feed true tables through the Verifier (`raven_v5_verifier_probe.py`, `ruler_end2end.py truth`).
