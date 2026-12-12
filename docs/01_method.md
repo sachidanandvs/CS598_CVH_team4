@@ -180,7 +180,37 @@ The pipeline shape, the general Verifier question and the Judge are shared. Thes
 
 So the method uses more knowledge of each benchmark than a single generic prompt does, and no training. A single prompt set that runs unchanged on both has not been built. See `06_open_problems_and_next_steps.md`.
 
-## 1.6 Cost
+## 1.6 The predict-then-match variant, and the agents by name
+
+Steps 3 and 4 (Verifier, then tally or Selector) can be replaced by a plainer reasoning step. For every column in which the options differ, a **Predictor** is shown the eight known values with "?" in the empty cell and writes the missing value itself:
+
+```
+In a 3x3 puzzle, <what the column holds> follows one rule along every row, the same rule in all three rows (<rule list>).
+Row 1: green | blue | red
+Row 2: blue | red | green
+Row 3: red | green | ?
+What is the missing value (?). Answer with ONLY the value.
+```
+
+It sees no candidate value and no probability is read. A **Selector** call then gets the predicted values and the table rows of all options and returns the matching letter; ties go to the Judge as before. This is closer to how a person works (find the value, then look for it among the options), and it is the basic variant in the course report; the Verifier of step 3 is reported there as "candidate verification". On the two example puzzles of this document the Predictor is right (blue; hexagon, size 3, shade 0). Over a whole benchmark the Verifier is clearly better on images, because it tolerates errors in the table (`05_results.md` §5.9).
+
+The agents, counted by role (a prompt to the same model; every call is a new context; agents never talk to each other, code passes answers on in a fixed order):
+
+| Agent | Answers | MaRs-VQA | RAVEN |
+|---|---|---|---|
+| Layout agent | which arrangement a panel has | yes | |
+| Describer | which objects a panel (or one place of it) contains | yes | yes |
+| Reader | which shape this is | | yes |
+| Comparer | does the shape reach beyond the ring; which half is darker | | yes |
+| Predictor (predict-then-match only) | the missing value of one column | yes | yes |
+| Verifier (candidate scoring only) | do all rows follow one rule with this value | yes | yes |
+| Calculator (candidate scoring only) | sum or difference of two values | | yes |
+| Selector | which option has the predicted values | predict-then-match only | yes |
+| Judge | which of two options completes row 3 (ties, grid layouts) | yes | yes |
+
+The proposal's original design had five agents of a different kind (Proposer, Verifier, Predictor, Matcher, Final check), all looking at whole images; see `04_what_we_tried_and_why.md` A2 and A13.
+
+## 1.7 Cost
 
 | | calls per puzzle | wall time on one H100 |
 |---|---|---|

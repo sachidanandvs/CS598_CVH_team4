@@ -54,9 +54,14 @@ cd ../reasoning_2026-12-12 && python reasoning_report.py test
 
 # Judge alone and direct on any stored run
 cd $CS598_ROOT/version2 && python score.py runs/vcog_raven140_v3
+
+# predict-then-match against the Verifier systems and both direct prompts (MaRs-VQA test, RAVEN-140, confirmation set)
+python $CS598_ROOT/version2/probes/improve_2026-12-12/score_predict_2026-12-12.py
+# same-budget vote, team direct against benchmark direct, team direct on the confirmation set
+python $CS598_ROOT/version2/probes/improve_2026-12-12/score_controls_2026-12-12.py
 ```
 
-Expected headline numbers: MaRs-VQA 65.9 (direct 25.5); RAVEN-140 63.6 / 52.9 / 46.4 (direct 42.9, team direct 51.4); generic system 56.0 and 24.3; text-only study on balanced answer sets 25.4 in one call against 83.7 / 88.1 / 97.2 step by step. All tables are in `05_results.md`.
+Expected headline numbers: MaRs-VQA 65.9 (direct 25.5); RAVEN-140 63.6 / 52.9 / 46.4 (direct 42.9, team direct 51.4); generic system 56.0 and 24.3; text-only study on balanced answer sets 25.4 in one call against 83.7 / 88.1 / 97.2 step by step; predict-then-match 48.4 on MaRs-VQA and 55.7 / 54.3 on RAVEN-140 (tuned / untuned marks); vote 30.5. All tables are in `05_results.md`.
 
 ## 3.3 Level B: get the data
 
@@ -188,6 +193,27 @@ ANS=balanced python reasoning_text_E_frozen_2026-12-12.py test out/rerunE_balanc
 ```
 
 `reasoning_report.py` reads `out/test_<ans>.jsonl` and `out/testE_<ans>.jsonl`; copy or rename your files to score them.
+
+**Step 3d. Predict-then-match, the vote control, and the proposal's loop on MaRs-VQA** (added 2026-12-12; with the cache of step 3 present, the predict-then-match runs make only the Predictor and Selector calls, but re-reading the cached perception calls still takes 5 to 30 minutes per run):
+
+```
+cd $CS598_ROOT/version2/probes/improve_2026-12-12
+QWORKERS=6 CWORKERS=32 python mars_v7_predict_2026-12-12.py test out/rerun_predict_mars_test.jsonl <NAME>
+PERC=calibrated python raven_v7_predict_2026-12-12.py benches/vcog/raven140.jsonl runs/vcog_raven140_v3 out/rerun_predict_cal_test140.jsonl <NAME>
+PERC=uniform    python raven_v7_predict_2026-12-12.py benches/vcog/raven140.jsonl runs/vcog_raven140_v3 out/rerun_predict_uni_test140.jsonl <NAME>
+WORKERS=6 python vote_control_2026-12-12.py test out/rerun_vote_t07.jsonl <NAME> 42 0.7      # 384 requests with n = 42; about 2 minutes
+
+cd $CS598_ROOT/cs598_cvh                      # the proposal's loop on the 384 MaRs-VQA test items; about 10 and 25 minutes with 16 workers
+for m in full full_no_history; do
+  python src/run.py --method $m --manifest data/processed/manifest_mars.jsonl --ids-file data/processed/mars_test384_ids.json \
+         --run runs/rerun_mars384_loop --max-tokens 1536 --workers 16 --base-url http://$EP/v1 --model Qwen/Qwen3-VL-8B-Instruct
+done
+# team-prompt direct on the confirmation set (needs manifest_raven_heldout.jsonl from build_manifest.py)
+python src/run.py --method direct --manifest data/processed/manifest_raven_heldout.jsonl --run runs/rerun_ravendevC_direct \
+       --ids-file ../version2/probes/improve_2026-12-12/out/raven_devC_ids.json --base-url http://$EP/v1 --model Qwen/Qwen3-VL-8B-Instruct
+```
+
+The two scoring scripts of §3.2 read the stored file names; edit the names at the top of each to score your own files.
 
 **Step 4. Score** as in §3.2, pointing the scoring scripts at your output files (`raven_v6_report.py` has the stored file names built in; edit the `runs = {...}` line or copy your files over a copy of the stored ones).
 

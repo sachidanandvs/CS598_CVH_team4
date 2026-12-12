@@ -107,6 +107,22 @@ To separate reasoning from perception completely, 1,050 RAVEN puzzles (all seven
 
 [`2026-12-12_reasoning_on_true_tables.md`]
 
+### A13. Predict-then-match, a same-budget vote, and the proposal's loop on MaRs-VQA (2026-12-12, afternoon)
+
+Three questions came up while the course report was written.
+
+**"Is the Verifier's score needed? Why not let an agent work out the missing value and then look for it among the options?"** That is predict-then-match (`01_method.md` §1.6). On true tables it had already been tried on development puzzles and was close to candidate scoring (75.9 against 81.0 on 58 puzzles). On images it is far above direct answering on MaRs-VQA (48.4 against 25.5 / 29.9) but 17.5 points below the Verifier system; on RAVEN it reaches 55.7 with tuned marks (Verifier 63.6) and 54.3 with untuned marks (Verifier 52.9).
+
+**Lesson.** Breaking the puzzle down is what lifts the model off chance; the plain "predict, then match" step is enough for that. Scoring each candidate value is a second, separate gain, and it is a gain in robustness: the Predictor writes a value that no option has in 15–27 % of the columns, and one wrong column sinks an option, while the Verifier's graded supports let a clear column outweigh a noisy one. With tuned marks on RAVEN the tables are clean enough for the Verifier's arithmetic check to pay off; with untuned marks they are not, and the two steps tie.
+
+**"Is the gain just 42 times more calls?"** A majority vote over 42 sampled team-prompt direct answers scores 30.5 on MaRs-VQA, against 29.9 for one call; it changes 6 of 384 answers. So no. It is a weak control (letter-only answers barely vary), and the proposal's stronger controls (the same steps in one conversation, a vote over chain-of-thought answers) are still not run on the table pipelines.
+
+**"Is the proposal's five-agent loop really worse than one call?"** Not on MaRs-VQA: 35.7 with rule memory and 35.9 without, against 25.5 and 29.9 for the two direct prompts. It is worse only on the CogSense-Bench matrix items (A2). It still ends in a tie for most puzzles (52 % and 84 %), and it is 13 points below predict-then-match and 30 below the Verifier system.
+
+**Lesson.** The loop also predicts and then matches, but over whole images and with rules as free text. Spreading the *reasoning steps* over several agents is not what helps; decomposing the *puzzle* (one panel, one attribute at a time, into a table) is.
+
+[`2026-12-12_predict_then_match_and_controls.md`]
+
 ## Part B. Design choices in the final system and the evidence for each
 
 ### Shared

@@ -21,13 +21,16 @@
 
 - **RAVEN-140** has been run with seven frozen systems (Judge alone, first table pipeline, tuned marks, code-mark variant, untuned marks, no marks, the generic system). All are reported. Each further variant run on it weakens it as a test set.
 - **The RAVEN development pool has no untouched items left.** The 247-item confirmation set has been run with four frozen systems (tuned marks with and without the code mark, untuned marks, no marks), but only in aggregate; the per-puzzle errors of its grid-layout puzzles have not been inspected, so those 116 puzzles can still serve as a check for a grid-layout method if nobody looks at them first.
-- **MaRs-VQA test (384)** has been run with the Judge, the earlier pipeline, the final system and the generic system.
+- **MaRs-VQA test (384)** has been run with the Judge, the earlier pipeline, the final system and the generic system; on 2026-12-12 also with predict-then-match, the same-budget vote (two temperatures) and the proposal's loop (two variants).
+- **RAVEN-140 and the confirmation set** were each run twice more on 2026-12-12 (predict-then-match with tuned and with untuned marks); the confirmation set also with team-prompt direct.
 - **The text-only study** used puzzles 0–169 of each layout's 2,000-puzzle test file; the rest, and the train and validation files, are untouched.
 - A fresh RAVEN test set would have to be generated with the RAVEN generator; the benchmark release has only 560 items.
 
 ## 6.3 What the data support, and what they do not
 
 **Supported**
+- Decomposing the puzzle into a table is what lifts the model off chance on MaRs-VQA, even with the plainest reasoning step (predict-then-match 48.4 against 25.5 / 29.9); scoring candidate values adds robustness to errors in the table (65.9).
+- Spreading reasoning steps over agents without a table is not enough (the proposal's loop: 35.7 on MaRs-VQA).
 - With correct attribute values, the model solves RAVEN puzzles when it checks one attribute and one candidate at a time (84 % with no hints, 88 % when it also builds the table itself, 97 % with a Calculator), against 25 % in one call.
 - It does not need to be told the attributes or the rules.
 - The same procedure on images, with no benchmark-specific help, lifts MaRs-VQA from 25.5 % to 56.0 %.
@@ -37,7 +40,9 @@
 **Not supported**
 - That the model organises the procedure itself. Its own decomposition scores 35 %, and its free step-by-step reasoning, though right 93 % of the time when it ends, loops without an answer in most puzzles. The procedure is imposed by code.
 - Anything about MaRs-VQA reasoning with perfect perception: MaRs-VQA has no generator metadata, so there is no true-table experiment for it.
-- That the gain comes from independent contexts as such: no same-budget control was run on the image systems.
+- That the gain comes from independent contexts as such. One same-budget control exists (a vote over 42 direct answers on MaRs-VQA: 30.5, no gain), but it is weak; the same steps in one conversation and a chain-of-thought vote were not run on the image systems.
+- That the model shows human-like visual cognition. Accuracy stays below the human figures, and which attributes to read, where to look and which rules to test are supplied by the decomposition.
+- "At least twice the direct score" for predict-then-match: it is 1.9 times the benchmark-prompt direct on MaRs-VQA and far less on RAVEN.
 - Generality beyond one model and these two benchmarks.
 
 ## 6.4 Open problems, largest first
@@ -60,7 +65,7 @@
 
 ### Both, and the study as a whole
 
-11. **The proposal's controls were never run on the final system:** the same steps in one conversation, the structured chain-of-thought prompt, and a vote over as many sampled answers as the system makes calls. Without them the study shows what the decomposition achieves, not that independent contexts (as opposed to extra computation) are the cause. The team code has these methods (`cs598_cvh/src/baselines.py`, `pipeline.py`) for the first design only.
+11. **Most of the proposal's controls are still not run on the final system.** Done on 2026-12-12: a vote over as many sampled direct answers as the MaRs-VQA system makes calls (30.5, no gain; `05_results.md` §5.9). Not done: the same steps in one conversation, the structured chain-of-thought prompt, a vote over chain-of-thought answers, and any control on RAVEN. The team code has these methods (`cs598_cvh/src/baselines.py`, `pipeline.control`), but they were written for the proposal's loop, not for the table pipelines.
 12. **The tuned systems' perception is hand-built per benchmark:** crop boxes, the four place centres, attribute vocabularies, ring and grey positions. The generic system (one prompt set for both) keeps most of the MaRs-VQA gain and fails on RAVEN. What is missing is a *generic* way to read fine graded attributes: comparison between panels works for shade, not for size. For comparison, the benchmark paper uses one generic prompt for its zero-shot numbers and gets its high number by fine-tuning on the benchmark.
 12b. **The procedure is imposed.** On true tables the model follows "one attribute, one candidate at a time" well but cannot run it by itself. An agent that plans and keeps to such a procedure (a controller model, or a larger model) is untested.
 12c. **No true-table experiment for MaRs-VQA**, and the balanced answer sets of the RAVEN text study vary only type, size and shade.
@@ -76,11 +81,12 @@
 - `cs598_cvh/eval/score.py` fails on run folders that lack the `full` method; read `preds_*.jsonl` directly in that case.
 - The team proposer writes prose before its JSON and is cut off in 10–23 % of calls at 1536 tokens.
 - vLLM answers are not bit-identical between runs under concurrent load, even at temperature 0.
-- The course report draft is not part of this repository.
+- The course report is not part of this repository. Its terms differ from the ones used here; the mapping is in `05_results.md` §5.1.
+- The predict-then-match scripts carry "v7" in their file names, like the generic system; they are unrelated (`02_code_map.md` §2.1).
 
 ## 6.6 Suggested order of work
 
-1. Run the proposal's same-budget controls on MaRs-VQA with the final system (cheap, and the main gap in the argument on images; the text study already has one-call, free-reasoning and own-decomposition controls).
+1. Run the remaining same-budget controls on MaRs-VQA with the final system (the direct-answer vote is done; a single-conversation version of the table pipeline and a chain-of-thought vote are not).
 2. RAVEN grid layouts, slot by slot, developed on the grid puzzles of `raven_devA`, checked once on the grid puzzles of the confirmation set.
 3. MaRs-VQA ties and shape identity by comparison; then sub-block panels.
 4. A generic size comparison, or an honest fallback: report the no-marks system with pairwise shade and no size column.

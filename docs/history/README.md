@@ -14,6 +14,7 @@ They are kept as written, with three edits: machine-specific paths were replaced
 | v5b | final RAVEN system (tuned reference marks, no code mark) |
 | v6 uniform / v6 pairs | RAVEN with untuned marks / with no marks |
 | v7, generic | one system with one prompt set for both benchmarks (`probes/generic_2026-12-12/`) |
+| `*_v7_predict_*` | predict-then-match: the v5m / v5b / v6 tables with a Predictor in place of the Verifier (`probes/improve_2026-12-12/`); unrelated to the generic v7 |
 | conditions A0, A, Acot, D, C, C0, E, B | the text-only reasoning study on true attribute tables (`probes/reasoning_2026-12-12/`) |
 | devA, devS, devC | RAVEN development sets (120 random, 53 single-shape) and the 247-item confirmation set |
 | "the user" | the team member who directed the work; "rules" refers to the list in `../06_open_problems_and_next_steps.md` §6.1 |

@@ -10,7 +10,7 @@ What every folder and script is for, which scripts produce the reported numbers,
 - **Probes** are small experiments on development items only. **Diagnostics** measure something (often with the offline measuring tool) and are never part of a method.
 - **Resumable outputs.** A pipeline script appends one JSON line per puzzle to its output file and skips puzzles already in it. To re-run from scratch, write to a new file name.
 - **Cache.** Every model call is stored in `version2/cache/` keyed by prompt text, image bytes and sampling settings. Re-running a finished experiment makes no model calls. The cache is not in the repository.
-- **Names used in file names and notes.** v1 = theory loop; v3 = eliminate + pairwise duels (the "Judge"); v4m / v4r = first table pipelines for MaRs / RAVEN; v5m = final MaRs-VQA system; v5b = final RAVEN system (tuned reference marks, no code mark); v6 = the two reduced RAVEN variants (untuned marks, no marks).
+- **Names used in file names and notes.** v1 = theory loop; v3 = eliminate + pairwise duels (the "Judge"); v4m / v4r = first table pipelines for MaRs / RAVEN; v5m = final MaRs-VQA system; v5b = final RAVEN system (tuned reference marks, no code mark); v6 = the two reduced RAVEN variants (untuned marks, no marks); v7 = the generic system (`generic_v7*.py`). **Label clash:** the files `mars_v7_predict_*` and `raven_v7_predict_*` are the predict-then-match variant of the v5m / v5b / v6 systems and have nothing to do with the generic v7.
 
 ## 2.2 Top level
 
@@ -68,8 +68,13 @@ What every folder and script is for, which scripts produce the reported numbers,
 | generic system, MaRs-VQA 56.0 / RAVEN 24.3 | `generic_2026-12-12/generic_v7_frozen_2026-12-12.py <bench> <v3 run> <out> <server>` (`SUBSET=test` for MaRs-VQA) | the v3 runs |
 | text-only reasoning study (25.4 … 97.2) | `reasoning_2026-12-12/reasoning_text_frozen_2026-12-12.py test out/<name>.jsonl <server>` with `ANS=balanced|original`; `reasoning_text_E_frozen_2026-12-12.py` for the own-table condition | the RAVEN metadata files in `data_raven_hf/` |
 | earlier MaRs-VQA 60.4, RAVEN 27.1 | `matrix_2026-12-11/mars_v4m_frozen_2026-12-11.py`, `raven_v4_frozen_2026-12-11.py` | the v3 runs |
+| predict-then-match, MaRs-VQA 48.4 | `improve_2026-12-12/mars_v7_predict_2026-12-12.py test out/<name>.jsonl <server>` (a copy of the frozen v5m script with the reasoning step replaced) | `runs/vcog_mars480_v3` |
+| predict-then-match, RAVEN 55.7 / 54.3 | `improve_2026-12-12/raven_v7_predict_2026-12-12.py <bench> <v3 run> <out> <server>` with `PERC=calibrated|uniform|pairs`; imports the frozen v5b and v6 scripts | `runs/vcog_raven140_v3` |
+| same-budget vote, MaRs-VQA 30.5 | `improve_2026-12-12/vote_control_2026-12-12.py test out/<name>.jsonl <server> 42 0.7` | – |
+| proposal's loop on MaRs-VQA test, 35.7 / 35.9 | `cs598_cvh/src/run.py --method full` and `--method full_no_history` with `--ids-file data/processed/mars_test384_ids.json --max-tokens 1536` | – |
+| team-prompt direct on the confirmation set, 41.7 | `cs598_cvh/src/run.py --method direct --manifest data/processed/manifest_raven_heldout.jsonl --ids-file <raven_devC ids>` | – |
 
-Scoring scripts: `improve_2026-12-11/mars_v5_report.py`, `improve_2026-12-11/raven_v5_score.py`, `improve_2026-12-11/raven_v5_baselines.py`, `improve_2026-12-12/raven_v6_report.py`.
+Scoring scripts: `improve_2026-12-11/mars_v5_report.py`, `improve_2026-12-11/raven_v5_score.py`, `improve_2026-12-11/raven_v5_baselines.py`, `improve_2026-12-12/raven_v6_report.py`, `improve_2026-12-12/score_predict_2026-12-12.py` (predict-then-match against the Verifier systems and both direct prompts, all splits), `improve_2026-12-12/score_controls_2026-12-12.py` (the vote, team direct against benchmark direct, team direct on the confirmation set).
 
 Environment switches of the pipelines (defaults are the frozen settings):
 
@@ -118,9 +123,18 @@ Environment switches of the pipelines (defaults are the frozen settings):
 | `raven_v5b_frozen_2026-12-11.py` | **final RAVEN system** (no code mark) |
 | `raven_v5_score.py`, `raven_v5_baselines.py` | scoring by layout; comparison with team direct and options-only |
 
-### `probes/improve_2026-12-12/` — the two reduced RAVEN variants
+### `probes/improve_2026-12-12/` — the two reduced RAVEN variants, predict-then-match, and the vote control
 
 `raven_v6.py`, `raven_v6_frozen_2026-12-12.py`, `raven_v6_check.py` (order agreement with measured values), `raven_v6_report.py`, `pairs_tally_explore.py`.
+
+Added in the afternoon of 2026-12-12 (each frozen before its test run; the date in the file name marks that):
+
+| Script | Role |
+|---|---|
+| `mars_v7_predict_2026-12-12.py` | MaRs-VQA predict-then-match: the frozen v5m script with one change, a `predict()` call per column in place of the Verifier calls, followed by the v4m Selector call |
+| `raven_v7_predict_2026-12-12.py` | RAVEN predict-then-match: tables from the frozen v5b (`PERC=calibrated`) or v6 (`uniform`, `pairs`) code, a Predictor per column, the v5b Selector and Judge |
+| `vote_control_2026-12-12.py` | majority vote over `N` sampled team-prompt direct answers (MaRs-VQA; builds the prompt with the team code so it is identical to the `direct` method) |
+| `score_predict_2026-12-12.py`, `score_controls_2026-12-12.py` | scoring from the stored outputs, no model needed |
 
 ### `probes/generic_2026-12-12/` — one system for both benchmarks
 
@@ -153,7 +167,7 @@ Environment switches of the pipelines (defaults are the frozen settings):
 | `src/imgcheck.py` | `full_v2img`, a later image-only variant of that loop |
 | `src/run.py`, `eval/score.py`, `eval/score_v2img.py` | runner and scorers |
 | `symbolic/perceive.py`, `symbolic/solver.py` | **offline measuring tool and rule solver. Diagnostic only**: used to get ground-truth sizes and shades of development panels, never inside a method |
-| `runs/` | configs, scores and direct predictions of the team-code runs |
+| `runs/` | configs, scores and predictions of the team-code runs, including `vcog_mars384_loop_t1536/` (the proposal's loop on the MaRs-VQA test items) and `vcog_ravendevC_direct/` (team-prompt direct on the confirmation set) |
 | `tests/` | unit tests of the team code |
 
 ## 2.7 Which script reads which stored file
@@ -164,4 +178,6 @@ Environment switches of the pipelines (defaults are the frozen settings):
 | `mars_v5*.py` | `cs598_cvh/data/processed/key.jsonl` (gold, source puzzle, distractor type) |
 | `raven_v5_baselines.py`, `raven_v6_report.py` | `cs598_cvh/runs/vcog_raven140_direct/preds_direct.jsonl`, `matrix_2026-12-11/out/blind_raven140.json` |
 | `raven_v5_check.py`, `raven_v6_check.py` | `improve_2026-12-11/out/raven_v5_truth_dev.json` (measured values, from `raven_v5_calib.py`) |
+| `score_predict_2026-12-12.py`, `score_controls_2026-12-12.py` | their own outputs in `improve_2026-12-12/out/`, the Verifier outputs (`mars_v5m_test.jsonl`, `raven_v5b_*.jsonl`, `uniform_*.jsonl`, `pairs_devC.jsonl`), `runs/vcog_*_v3/records.jsonl`, `cs598_cvh/runs/vcog_*_direct/preds_direct.jsonl`, `cs598_cvh/data/processed/key.jsonl` |
+| `vote_control_2026-12-12.py` | `cs598_cvh/src/` (prompt and parsing), `cs598_cvh/data/processed/manifest_mars.jsonl`, `key.jsonl` |
 | `ruler_*.py`, `whole_grid_probe.py` | `improve_2026-12-11/out/truth_cogsense_single.json`, `runs/full_v3`, `matrix_2026-12-11/out/step3*_cogsense*.json*` |

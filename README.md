@@ -9,16 +9,23 @@ CS598 course project (University of Illinois Urbana-Champaign), proposal title *
 **Answer so far.**
 - *Reasoning.* Given correct attribute values as text, the model solves 84–97 % of RAVEN puzzles when it checks one attribute and one candidate at a time, against 25 % in one call. It does not need to be told the attributes or the rules; it does need the procedure imposed from outside.
 - *Images.* The same procedure with no benchmark-specific help lifts MaRs-VQA from 25.5 % to 56.0 %. On RAVEN it fails (24.3 %): the model cannot read fine size and shade levels. Benchmark-specific views recover that (63.6 %), and about half of that gain depends on reference marks tuned to the renderer.
+- *Predicting instead of scoring.* On the same tables, an agent that simply writes the missing value of each attribute and lets a Selector match the option ("predict-then-match") reaches 48.4 % on MaRs-VQA and 55.7 % on RAVEN. Scoring every candidate value with the Verifier is what lifts these to 65.9 % and 63.6 %: it tolerates errors in the table. With untuned marks the two are level on RAVEN (54.3 / 52.9).
+- *Controls.* A majority vote over 42 direct answers per puzzle (the pipeline's call budget) gets 30.5 % on MaRs-VQA, the same as one call. The proposal's five-agent loop, which reasons over whole images, gets 35.7 %.
 
 | System (same model everywhere) | MaRs-VQA, 384 held-out items | RAVEN, 140-item sample |
 |---|---|---|
 | chance | 25.0 | 12.5 |
 | one call, benchmark prompt ("direct") | 25.5 | 42.9 |
 | one call, our best direct prompt | 29.9 | 51.4 |
-| **agents, per-benchmark perception** | **65.9** | **63.6** with tuned reference marks |
+| 42 direct answers per puzzle, majority vote (same call budget) | 30.5 | not run |
+| the proposal's five-agent loop (rules in words, whole images) | 35.7 | not run |
+| agents, per-benchmark perception, **predict-then-match** | 48.4 | 55.7 with tuned marks, 54.3 with untuned marks |
+| **agents, per-benchmark perception, candidate scoring (Verifier)** | **65.9** | **63.6** with tuned reference marks |
 | | | 52.9 with untuned, evenly spaced marks |
 | | | 46.4 with no drawn marks |
 | agents, one generic system for both benchmarks | 56.0 | 24.3 |
+| for reference, from the benchmark paper (all 480 / 560 items, its own protocol): human | 81.00 | 84.41 |
+| for reference, from the benchmark paper: Qwen2-VL-7B fine-tuned on MaRs-VQA | 72.71 | 31.96 |
 
 Reasoning alone, with perfect perception (1,006 RAVEN puzzles written out as text from the generator's own attribute values; answer sets rebuilt so the options alone give nothing; chance 12.5):
 
@@ -39,6 +46,8 @@ All numbers are accuracy in percent from one run of a script frozen before it sa
 3. A **Verifier** is asked, for one column and one candidate value at a time, whether the three rows follow one rule with that value in the empty cell. It sees only that text.
 4. The best-supported values pick the option.
 5. A tie-break **Judge** decides between options the table cannot tell apart.
+
+In the **predict-then-match** variant, steps 3 and 4 are replaced by a **Predictor** that writes the missing value of each column itself (it sees no candidate) and a **Selector** that picks the option with the predicted values. The course report presents predict-then-match as the basic variant and step 3 ("candidate verification") as the improvement.
 
 Code may change what the model sees (crop, blank out, draw a fixed mark) and may count its answers. Code never measures pixels, decides a rule, or picks an option.
 
@@ -76,6 +85,8 @@ python version2/probes/improve_2026-12-12/raven_v6_report.py test140
 python version2/probes/reasoning_2026-12-12/reasoning_report.py test            # needs pyarrow
 python version2/probes/improve_2026-12-11/mars_v5_report.py version2/probes/improve_2026-12-11/out/mars_v5m_test.jsonl \
        version2/probes/matrix_2026-12-11/out/mars_v4m_test_order_0.jsonl
+python version2/probes/improve_2026-12-12/score_predict_2026-12-12.py           # predict-then-match against the Verifier and direct
+python version2/probes/improve_2026-12-12/score_controls_2026-12-12.py          # same-budget vote, team direct on the confirmation set
 ```
 
 ## Data and licences
