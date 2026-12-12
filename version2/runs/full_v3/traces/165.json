@@ -1,0 +1,541 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B"
+ ],
+ "eliminated": {
+  "C": "hands typing on a keyboard",
+  "D": "hands typing on a keyboard",
+  "E": "hands typing on a keyboard",
+  "F": "hands typing on a keyboard",
+  "G": "hands typing on a keyboard",
+  "H": "hands typing on a keyboard"
+ },
+ "duel_p": {
+  "A>B": 0.9999999999622486,
+  "B>A": 2.430023162589259e-05
+ },
+ "duel_score": {
+  "A": 0.9999878498653114,
+  "B": 1.215013468858217e-05
+ },
+ "ranking": [
+  "A",
+  "B"
+ ],
+ "top_margin": 0.9999878498653114,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "hands typing on a keyboard",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087289303
+     ],
+     [
+      "example 2",
+      0.962673237622269
+     ],
+     [
+      "example 3",
+      0.998830490832315
+     ],
+     [
+      "example 4",
+      0.9999869928769919
+     ],
+     [
+      "example 5",
+      0.999991060308817
+     ],
+     [
+      "example 6",
+      0.9999930377479118
+     ]
+    ],
+    "valid": true,
+    "support": 0.9997486580989932,
+    "option_p": {
+     "A": 0.9999898700135476,
+     "B": 0.8519530042885166,
+     "C": 2.7535688774685226e-05,
+     "D": 0.0007096737427802845,
+     "E": 5.4222173922984876e-06,
+     "F": 3.5356256794103226e-05,
+     "G": 6.144171689070754e-06,
+     "H": 0.000123394620668726
+    }
+   },
+   {
+    "theory": "person using a computer keyboard",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999832985865408
+     ],
+     [
+      "example 2",
+      0.9994472228140512
+     ],
+     [
+      "example 3",
+      0.9997388097168182
+     ],
+     [
+      "example 4",
+      0.9999898700126053
+     ],
+     [
+      "example 5",
+      0.9999945777826641
+     ],
+     [
+      "example 6",
+      0.9999898700131671
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999392852223592,
+    "option_p": {
+     "A": 0.9999898700135182,
+     "B": 0.9997388099749187,
+     "C": 0.2689418030590825,
+     "D": 0.9706878338643062,
+     "E": 0.9046506692659563,
+     "F": 0.9770226557793953,
+     "G": 0.9399134697439917,
+     "H": 0.9241419194404542
+    }
+   },
+   {
+    "theory": "fingers pressing keyboard keys",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999869928764655
+     ],
+     [
+      "example 2",
+      0.9995694439464702
+     ],
+     [
+      "example 3",
+      0.9992903300203341
+     ],
+     [
+      "example 4",
+      0.9999945777821361
+     ],
+     [
+      "example 5",
+      0.9999785550613132
+     ],
+     [
+      "example 6",
+      0.9999910603091213
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999041259951011,
+    "option_p": {
+     "A": 0.9999646437800604,
+     "B": 0.9933071534283427,
+     "C": 0.003172688988552774,
+     "D": 0.09534985862893922,
+     "E": 6.605216462364517e-05,
+     "F": 0.005220131715570551,
+     "G": 7.484619278149813e-05,
+     "H": 0.0009110522351021281
+    }
+   },
+   {
+    "theory": "someone working at a laptop",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.1192030485142902
+     ],
+     [
+      "example 2",
+      0.09535041313156803
+     ],
+     [
+      "example 3",
+      0.9968273199177146
+     ],
+     [
+      "example 4",
+      0.9997965731536388
+     ],
+     [
+      "example 5",
+      0.9999945777824425
+     ],
+     [
+      "example 6",
+      0.9999921107425214
+     ]
+    ],
+    "valid": false,
+    "support": 0.8231627260221215,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "person using a computer keyboard",
+     "fingers pressing keyboard keys",
+     "hands typing on a keyboard"
+    ],
+    "P": {
+     "A": 0.9006566318424758,
+     "B": 0.09662887315464971,
+     "C": 8.907996545159853e-06,
+     "D": 0.0007956461503883401,
+     "E": 0.00022696396831088704,
+     "F": 0.0010173276062631843,
+     "G": 0.0003741962428022266,
+     "H": 0.0002914530385647326
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.9006566318424758,
+   "B": 0.09662887315464971,
+   "C": 8.907996545159853e-06,
+   "D": 0.0007956461503883401,
+   "E": 0.00022696396831088704,
+   "F": 0.0010173276062631843,
+   "G": 0.0003741962428022266,
+   "H": 0.0002914530385647326
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 2694,
+   "ct": 35,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 186,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 153,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 228,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 804,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 1102,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 186,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 153,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 228,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 804,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 1102,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 185,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 152,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 227,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 803,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 1101,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 186,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 153,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 228,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 804,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 1102,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 336,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 162,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 386,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 436,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 336,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 161,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1224,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 385,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 435,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 336,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 162,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 386,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 436,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 336,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 4632,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4632,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

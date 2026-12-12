@@ -1,0 +1,1221 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "E",
+  "F",
+  "G"
+ ],
+ "eliminated": {
+  "B": "A triangle and a circle",
+  "C": "A triangle and a circle",
+  "D": "A triangle and a circle",
+  "H": "A triangle and a circle"
+ },
+ "duel_p": {
+  "A>E": 0.9933071489735557,
+  "A>F": 0.0179862094357019,
+  "A>G": 0.9999982396559506,
+  "E>A": 0.22270012850745968,
+  "E>F": 0.8807970811069351,
+  "E>G": 0.9999921107346041,
+  "F>A": 0.022977367693815597,
+  "F>E": 0.9999921107383718,
+  "F>G": 0.9999999530883283,
+  "G>A": 0.0011695102694071848,
+  "G>E": 0.14804719615221756,
+  "G>F": 0.0019267344014004513
+ },
+ "duel_score": {
+  "A": 2.3822222957972627,
+  "E": 1.481071432242427,
+  "F": 2.0611297032882394,
+  "G": 0.07557656867207108
+ },
+ "ranking": [
+  "A",
+  "F",
+  "E",
+  "G"
+ ],
+ "top_margin": 0.49750442087094315,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "A triangle and a circle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999151890416363
+     ],
+     [
+      "example 2",
+      0.994779876683662
+     ],
+     [
+      "example 3",
+      0.8807972588342821
+     ],
+     [
+      "example 4",
+      0.0031726989433113802
+     ],
+     [
+      "example 5",
+      0.9241419086237965
+     ],
+     [
+      "example 6",
+      0.9998415639188304
+     ]
+    ],
+    "valid": true,
+    "support": 0.9598951594204415,
+    "option_p": {
+     "A": 0.9984988195417117,
+     "B": 0.022977425968515982,
+     "C": 0.0002611903250432298,
+     "D": 0.0009110532836301244,
+     "E": 0.9998415639059643,
+     "F": 0.9999485577877294,
+     "G": 0.9990889509794237,
+     "H": 0.0002611902989550968
+    }
+   },
+   {
+    "theory": "A triangle resting on a circle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9980732657985
+     ],
+     [
+      "example 2",
+      0.9959298635973604
+     ],
+     [
+      "example 3",
+      0.0019267370287381163
+     ],
+     [
+      "example 4",
+      0.04742598769359685
+     ],
+     [
+      "example 5",
+      0.9241418587262038
+     ],
+     [
+      "example 6",
+      0.8175746326935989
+     ]
+    ],
+    "valid": false,
+    "support": 0.756629121701852,
+    "option_p": null
+   },
+   {
+    "theory": "A triangle and circle in minimalist composition",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9770226465054919
+     ],
+     [
+      "example 2",
+      0.9975273780850957
+     ],
+     [
+      "example 3",
+      0.9706877994256903
+     ],
+     [
+      "example 4",
+      0.0011695129473190927
+     ],
+     [
+      "example 5",
+      0.8175746804163728
+     ],
+     [
+      "example 6",
+      0.9999151890391486
+     ]
+    ],
+    "valid": true,
+    "support": 0.9525455386943598,
+    "option_p": {
+     "A": 0.9984988188057881,
+     "B": 0.0007096717582255591,
+     "C": 0.0011695119427536464,
+     "D": 0.0005527796867455936,
+     "E": 0.9999038976145495,
+     "F": 0.9999724643128011,
+     "G": 0.9933071563705916,
+     "H": 0.000911051850964042
+    }
+   },
+   {
+    "theory": "A triangle and circle as geometric forms",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087290147
+     ],
+     [
+      "example 2",
+      0.9980732668758759
+     ],
+     [
+      "example 3",
+      0.9914225266757243
+     ],
+     [
+      "example 4",
+      0.0011695141926268654
+     ],
+     [
+      "example 5",
+      0.9984988187417568
+     ],
+     [
+      "example 6",
+      0.9999151890401416
+     ]
+    ],
+    "valid": true,
+    "support": 0.9975703020125026,
+    "option_p": {
+     "A": 0.9994472217859434,
+     "B": 0.008577511734211727,
+     "C": 0.006692858932207388,
+     "D": 0.0001584362471758197,
+     "E": 0.9999546021486454,
+     "F": 0.9999417087295268,
+     "G": 0.9997965731649504,
+     "H": 7.484626110619195e-05
+    }
+   },
+   {
+    "theory": "A triangle with a circle above it",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      4.7850944545612726e-06
+     ],
+     [
+      "example 2",
+      0.010986954445937891
+     ],
+     [
+      "example 3",
+      0.008577504050478897
+     ],
+     [
+      "example 4",
+      0.0004305585186847166
+     ],
+     [
+      "example 5",
+      0.0007096703571402185
+     ],
+     [
+      "example 6",
+      0.014063636623051904
+     ]
+    ],
+    "valid": false,
+    "support": 0.0069536647990587255,
+    "option_p": null
+   },
+   {
+    "theory": "A circle with a triangle below it",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.014063633964526383
+     ],
+     [
+      "example 2",
+      0.022977388064386924
+     ],
+     [
+      "example 3",
+      0.002472628544078944
+     ],
+     [
+      "example 4",
+      0.029312323054929913
+     ],
+     [
+      "example 5",
+      0.03732694490775956
+     ],
+     [
+      "example 6",
+      0.0009110509732969506
+     ]
+    ],
+    "valid": false,
+    "support": 0.021230583707136343,
+    "option_p": null
+   },
+   {
+    "theory": "A circle and triangle in vertical alignment",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9890130612755421
+     ],
+     [
+      "example 2",
+      0.3775408751298
+     ],
+     [
+      "example 3",
+      0.00043055820579889837
+     ],
+     [
+      "example 4",
+      0.02297746337956228
+     ],
+     [
+      "example 5",
+      0.7310587524214205
+     ],
+     [
+      "example 6",
+      0.9990889494404922
+     ]
+    ],
+    "valid": false,
+    "support": 0.6239358203293635,
+    "option_p": null
+   },
+   {
+    "theory": "A triangle positioned beneath a circle",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9859363786764475
+     ],
+     [
+      "example 2",
+      0.8807971252041865
+     ],
+     [
+      "example 3",
+      0.1192030787867154
+     ],
+     [
+      "example 4",
+      0.5000006798157335
+     ],
+     [
+      "example 5",
+      0.005220131281586669
+     ],
+     [
+      "example 6",
+      0.010986949838240856
+     ]
+    ],
+    "valid": false,
+    "support": 0.49938484246426473,
+    "option_p": null
+   },
+   {
+    "theory": "A triangle with a circle suspended above its apex",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      2.7535687587441438e-05
+     ],
+     [
+      "example 2",
+      0.0019267353327613182
+     ],
+     [
+      "example 3",
+      0.0024726263904785205
+     ],
+     [
+      "example 4",
+      0.0002611903272445808
+     ],
+     [
+      "example 5",
+      0.1824256981458211
+     ],
+     [
+      "example 6",
+      0.008577495697573937
+     ]
+    ],
+    "valid": false,
+    "support": 0.03913274917877589,
+    "option_p": null
+   },
+   {
+    "theory": "A circular frame enclosing a triangle below it",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.14804726879075908
+     ],
+     [
+      "example 2",
+      0.11920299315367865
+     ],
+     [
+      "example 3",
+      0.0005527793435287524
+     ],
+     [
+      "example 4",
+      0.022977414796319366
+     ],
+     [
+      "example 5",
+      0.06008670928924016
+     ],
+     [
+      "example 6",
+      0.00192673615489882
+     ]
+    ],
+    "valid": false,
+    "support": 0.0704482244369792,
+    "option_p": null
+   },
+   {
+    "theory": "A triangle and circle in a hanging arrangement",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.37754102334750256
+     ],
+     [
+      "example 2",
+      0.0005527789960036792
+     ],
+     [
+      "example 3",
+      4.5397855586213496e-05
+     ],
+     [
+      "example 4",
+      8.481104513104132e-05
+     ],
+     [
+      "example 5",
+      0.09534960292370982
+     ],
+     [
+      "example 6",
+      0.0229774182928566
+     ]
+    ],
+    "valid": false,
+    "support": 0.09930112692104073,
+    "option_p": null
+   },
+   {
+    "theory": "A triangle and circle forming a yin-yang-like balance",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.00012339469756042617
+     ],
+     [
+      "example 2",
+      0.0024726238702869447
+     ],
+     [
+      "example 3",
+      0.0004305575984637127
+     ],
+     [
+      "example 4",
+      3.535625424645962e-05
+     ],
+     [
+      "example 5",
+      0.0003353503398947594
+     ],
+     [
+      "example 6",
+      0.0005527791987419189
+     ]
+    ],
+    "valid": false,
+    "support": 0.0007829411409895524,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "A triangle and circle as geometric forms",
+     "A triangle and a circle",
+     "A triangle and circle in minimalist composition"
+    ],
+    "P": {
+     "A": 0.04708093580521186,
+     "B": 5.440095090444441e-07,
+     "C": 1.1765837732464316e-07,
+     "D": 2.624752557528752e-08,
+     "E": 0.3986166818477703,
+     "F": 0.46297556432960674,
+     "G": 0.09132611079995158,
+     "H": 1.9302047581816874e-08
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "A triangle and circle as geometric forms",
+     "A triangle and a circle",
+     "A triangle and circle in minimalist composition"
+    ],
+    "P": {
+     "A": 0.04708093580521186,
+     "B": 5.440095090444441e-07,
+     "C": 1.1765837732464316e-07,
+     "D": 2.624752557528752e-08,
+     "E": 0.3986166818477703,
+     "F": 0.46297556432960674,
+     "G": 0.09132611079995158,
+     "H": 1.9302047581816874e-08
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "A triangle and circle as geometric forms",
+     "A triangle and a circle",
+     "A triangle and circle in minimalist composition"
+    ],
+    "P": {
+     "A": 0.04708093580521186,
+     "B": 5.440095090444441e-07,
+     "C": 1.1765837732464316e-07,
+     "D": 2.624752557528752e-08,
+     "E": 0.3986166818477703,
+     "F": 0.46297556432960674,
+     "G": 0.09132611079995158,
+     "H": 1.9302047581816874e-08
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.04708093580521186,
+   "B": 5.440095090444441e-07,
+   "C": 1.1765837732464316e-07,
+   "D": 2.624752557528752e-08,
+   "E": 0.3986166818477703,
+   "F": 0.46297556432960674,
+   "G": 0.09132611079995158,
+   "H": 1.9302047581816874e-08
+  },
+  "loop_answer": "F",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 40,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2392,
+   "ct": 42,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2535,
+   "ct": 52,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

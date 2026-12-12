@@ -1,0 +1,380 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.32082129433083023,
+  "A>C": 0.4378234991142019,
+  "A>D": 0.09534947389651462,
+  "B>A": 0.3208212943308302,
+  "B>C": 0.26894141551050293,
+  "B>D": 0.11920293140927593,
+  "C>A": 0.43782349911420193,
+  "C>B": 0.5621765008857982,
+  "C>D": 0.32082130731838393,
+  "D>A": 0.7310585669110202,
+  "D>B": 0.6224593312018546,
+  "D>C": 0.37754066879814546
+ },
+ "duel_score": {
+  "A": 1.1821454534927471,
+  "B": 1.101754257416063,
+  "C": 1.6182578619477668,
+  "D": 2.097842427143423
+ },
+ "ranking": [
+  "D",
+  "C",
+  "A",
+  "B"
+ ],
+ "top_margin": 0.5283596807398808,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "For each colored cell in the input, place a block of the same color in the output at the position corresponding to the cell's row and column index, but shifted to the top-left corner of the output grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.04742587359708965
+     ],
+     [
+      "example 2",
+      0.09534946249884563
+     ],
+     [
+      "example 3",
+      0.07585817332120201
+     ]
+    ],
+    "valid": false,
+    "support": 0.0728778364723791,
+    "option_p": null
+   },
+   {
+    "theory": "Take the bounding box of all colored cells in the input and place that exact shape, preserving color, into the top-left corner of the output grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8519528000963867
+     ],
+     [
+      "example 2",
+      0.6224593312524778
+     ],
+     [
+      "example 3",
+      0.851952800101372
+     ]
+    ],
+    "valid": true,
+    "support": 0.7754549771500788,
+    "option_p": {
+     "A": 0.5000000002156029,
+     "B": 0.37754066912770595,
+     "C": 0.8175744854240778,
+     "D": 0.5621765011225457
+    }
+   },
+   {
+    "theory": "Extract the shape formed by all non-white cells from the input and place it in the top-left of the output grid, maintaining its original orientation and color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.14804719996993365
+     ],
+     [
+      "example 2",
+      0.03732688951357716
+     ],
+     [
+      "example 3",
+      0.11920291741186481
+     ]
+    ],
+    "valid": false,
+    "support": 0.10152566896512522,
+    "option_p": null
+   },
+   {
+    "theory": "Copy the entire input grid's colored pattern to the top-left of the output grid, ignoring any empty space beyond the shape's extent.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0009110513605078862
+     ],
+     [
+      "example 2",
+      0.0019267342968707073
+     ],
+     [
+      "example 3",
+      0.005220125649725473
+     ]
+    ],
+    "valid": false,
+    "support": 0.002685970435701356,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Take the bounding box of all colored cells in the input and place that exact shape, preserving color, into the top-left corner of the output grid."
+    ],
+    "P": {
+     "A": 0.13564388363864074,
+     "B": 0.08227217427375143,
+     "C": 0.6079137478600369,
+     "D": 0.1741701942275709
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [
+     "Take the bounding box of all colored cells in the input and place that exact shape, preserving color, into the top-left corner of the output grid."
+    ],
+    "P": {
+     "A": 0.13564388363864074,
+     "B": 0.08227217427375143,
+     "C": 0.6079137478600369,
+     "D": 0.1741701942275709
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [
+     "Take the bounding box of all colored cells in the input and place that exact shape, preserving color, into the top-left corner of the output grid."
+    ],
+    "P": {
+     "A": 0.13564388363864074,
+     "B": 0.08227217427375143,
+     "C": 0.6079137478600369,
+     "D": 0.1741701942275709
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.13564388363864074,
+   "B": 0.08227217427375143,
+   "C": 0.6079137478600369,
+   "D": 0.1741701942275709
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1395,
+   "ct": 142,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 483,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 465,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 470,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 452,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 561,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 471,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 453,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 557,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 467,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 449,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1494,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1494,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1494,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1494,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1638,
+   "ct": 136,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1638,
+   "ct": 142,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1588,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

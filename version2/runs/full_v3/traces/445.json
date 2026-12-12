@@ -1,0 +1,1150 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "E",
+ "answer_before_round2": "E",
+ "shortlist": [
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "eliminated": {
+  "A": "A pyramid-shaped structure",
+  "F": "A pyramid-shaped structure",
+  "G": "A triangle balancing a circle",
+  "H": "A triangle balancing a circle"
+ },
+ "duel_p": {
+  "B>C": 0.0019267347757098506,
+  "B>D": 0.0005527785253669354,
+  "B>E": 9.610243720171021e-05,
+  "C>B": 0.1480471999111614,
+  "C>D": 0.014063627663096902,
+  "C>E": 0.002472623032016246,
+  "D>B": 0.5,
+  "D>C": 0.09534945975773548,
+  "D>E": 0.0005527785330848936,
+  "E>B": 0.999088948800672,
+  "E>C": 0.9399133500363828,
+  "E>D": 0.047425870821420434
+ },
+ "duel_score": {
+  "B": 0.6777197335132226,
+  "C": 1.0636969530182232,
+  "D": 1.7669299806404681,
+  "E": 2.4916533328280863
+ },
+ "ranking": [
+  "E",
+  "D",
+  "C",
+  "B"
+ ],
+ "top_margin": 0.5234365461441677,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "A triangle balancing a circle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9046506110890176
+     ],
+     [
+      "example 2",
+      0.18242561014499883
+     ],
+     [
+      "example 3",
+      0.9914225172285092
+     ],
+     [
+      "example 4",
+      0.9046506120492634
+     ],
+     [
+      "example 5",
+      0.9975273770693767
+     ],
+     [
+      "example 6",
+      0.9859363772998475
+     ]
+    ],
+    "valid": true,
+    "support": 0.9568374989472028,
+    "option_p": {
+     "A": 0.817574582041715,
+     "B": 0.22270043885407206,
+     "C": 0.9241418797583297,
+     "D": 0.6791789176886777,
+     "E": 0.851952948022058,
+     "F": 0.817574573404977,
+     "G": 0.010986955262230664,
+     "H": 0.0109869567621022
+    }
+   },
+   {
+    "theory": "A pyramid-shaped structure",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9859363805875655
+     ],
+     [
+      "example 2",
+      0.9968273172063931
+     ],
+     [
+      "example 3",
+      0.9770226413167965
+     ],
+     [
+      "example 4",
+      0.3775409179955775
+     ],
+     [
+      "example 5",
+      0.622459575546979
+     ],
+     [
+      "example 6",
+      0.9975273782790027
+     ]
+    ],
+    "valid": true,
+    "support": 0.9159546585873473,
+    "option_p": {
+     "A": 0.0009110520052492237,
+     "B": 0.6224596273211689,
+     "C": 0.32082149999365167,
+     "D": 0.8175746713171235,
+     "E": 0.9770226451836019,
+     "F": 0.0011695121902400634,
+     "G": 0.777300088053708,
+     "H": 1.3007123518149728e-05
+    }
+   },
+   {
+    "theory": "A triangular napkin with cutlery",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      2.4300230873658693e-05
+     ],
+     [
+      "example 2",
+      5.715002395485694e-07
+     ],
+     [
+      "example 3",
+      8.315279212855567e-07
+     ],
+     [
+      "example 4",
+      9.422445843893138e-07
+     ],
+     [
+      "example 5",
+      0.9999785550627276
+     ],
+     [
+      "example 6",
+      2.102433888276361e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.2000010401132693,
+    "option_p": null
+   },
+   {
+    "theory": "A cone-shaped object atop a sphere",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0019267364067795775
+     ],
+     [
+      "example 2",
+      0.0007096704633902531
+     ],
+     [
+      "example 3",
+      0.9399133593648828
+     ],
+     [
+      "example 4",
+      0.7310586737834288
+     ],
+     [
+      "example 5",
+      0.010986949131725003
+     ],
+     [
+      "example 6",
+      0.00015843623299869057
+     ]
+    ],
+    "valid": false,
+    "support": 0.3369190778300413,
+    "option_p": null
+   },
+   {
+    "theory": "A triangle-shaped object balancing a sphere",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0019267373027849301
+     ],
+     [
+      "example 2",
+      0.0002611903042474694
+     ],
+     [
+      "example 3",
+      0.9980732666880396
+     ],
+     [
+      "example 4",
+      0.9626731257434836
+     ],
+     [
+      "example 5",
+      0.2227002513326753
+     ],
+     [
+      "example 6",
+      0.9933071520419462
+     ]
+    ],
+    "valid": false,
+    "support": 0.6357361066217859,
+    "option_p": null
+   },
+   {
+    "theory": "A pyramid resting on a circular base",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.43782385126716183
+     ],
+     [
+      "example 2",
+      0.679178768213329
+     ],
+     [
+      "example 3",
+      0.9820137964019272
+     ],
+     [
+      "example 4",
+      0.8519528628978836
+     ],
+     [
+      "example 5",
+      0.0015011829126801075
+     ],
+     [
+      "example 6",
+      0.004070140327996072
+     ]
+    ],
+    "valid": false,
+    "support": 0.5910078838216595,
+    "option_p": null
+   },
+   {
+    "theory": "A triangular prism containing a sphere",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.00020342705565391803
+     ],
+     [
+      "example 2",
+      2.7535687574743194e-05
+     ],
+     [
+      "example 3",
+      0.00033535046305299454
+     ],
+     [
+      "example 4",
+      4.539785120810901e-05
+     ],
+     [
+      "example 5",
+      0.0002611903020289869
+     ],
+     [
+      "example 6",
+      0.9859363766010759
+     ]
+    ],
+    "valid": false,
+    "support": 0.19735634845460398,
+    "option_p": null
+   },
+   {
+    "theory": "A triangular form with a circular element inside",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9046506309368985
+     ],
+     [
+      "example 2",
+      0.2227001867552068
+     ],
+     [
+      "example 3",
+      0.8175745960730659
+     ],
+     [
+      "example 4",
+      0.6791789333409357
+     ],
+     [
+      "example 5",
+      0.09534952460948547
+     ],
+     [
+      "example 6",
+      0.9999546021474587
+     ]
+    ],
+    "valid": false,
+    "support": 0.7248117898507132,
+    "option_p": null
+   },
+   {
+    "theory": "A triangle-shaped object balancing a circular object",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9241418620258097
+     ],
+     [
+      "example 2",
+      0.01098694718230199
+     ],
+     [
+      "example 3",
+      0.998830490288992
+     ],
+     [
+      "example 4",
+      0.9914225173673993
+     ],
+     [
+      "example 5",
+      0.6791788241395582
+     ],
+     [
+      "example 6",
+      0.9914225197399337
+     ]
+    ],
+    "valid": true,
+    "support": 0.9169992427123386,
+    "option_p": {
+     "A": 0.9770226346488204,
+     "B": 0.32082152489716054,
+     "C": 0.3208215057268015,
+     "D": 0.9914225182508056,
+     "E": 0.9980732668371687,
+     "F": 0.9626731271550769,
+     "G": 0.00407014182169661,
+     "H": 0.0031726874966534757
+    }
+   },
+   {
+    "theory": "A pyramid-like structure with a round base",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.06008670971209157
+     ],
+     [
+      "example 2",
+      0.9968273172185835
+     ],
+     [
+      "example 3",
+      0.9820137952534814
+     ],
+     [
+      "example 4",
+      0.9525741424015837
+     ],
+     [
+      "example 5",
+      0.006692857668638624
+     ],
+     [
+      "example 6",
+      0.11920297067365467
+     ]
+    ],
+    "valid": false,
+    "support": 0.622140987051879,
+    "option_p": null
+   },
+   {
+    "theory": "A triangular prism enclosing a sphere",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0002611903243890304
+     ],
+     [
+      "example 2",
+      1.670142968266803e-05
+     ],
+     [
+      "example 3",
+      3.535625445923911e-05
+     ],
+     [
+      "example 4",
+      2.1444958314105716e-05
+     ],
+     [
+      "example 5",
+      0.0001584362329113531
+     ],
+     [
+      "example 6",
+      0.970687785927692
+     ]
+    ],
+    "valid": false,
+    "support": 0.19423284273955316,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "A triangle balancing a circle",
+     "A pyramid-shaped structure"
+    ],
+    "P": {
+     "A": 0.08420145107837344,
+     "B": 0.01945394414264289,
+     "C": 0.23289373583519135,
+     "D": 0.07802090848260426,
+     "E": 0.47101844350212674,
+     "F": 0.08420365672031035,
+     "G": 0.029998311305892828,
+     "H": 0.00020954893285818644
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "A triangle balancing a circle",
+     "A pyramid-shaped structure"
+    ],
+    "P": {
+     "A": 0.08420145107837344,
+     "B": 0.01945394414264289,
+     "C": 0.23289373583519135,
+     "D": 0.07802090848260426,
+     "E": 0.47101844350212674,
+     "F": 0.08420365672031035,
+     "G": 0.029998311305892828,
+     "H": 0.00020954893285818644
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 3,
+    "valid_new": 1,
+    "survivors": [
+     "A triangle balancing a circle",
+     "A triangle-shaped object balancing a circular object",
+     "A pyramid-shaped structure"
+    ],
+    "P": {
+     "A": 0.07682889191164848,
+     "B": 0.01361236495943171,
+     "C": 0.16066767417619096,
+     "D": 0.1049017494702086,
+     "E": 0.5537466383911476,
+     "F": 0.06942691475323531,
+     "G": 0.02066998333482061,
+     "H": 0.00014578300331682806
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.07682889191164848,
+   "B": 0.01361236495943171,
+   "C": 0.16066767417619096,
+   "D": 0.1049017494702086,
+   "E": 0.5537466383911476,
+   "F": 0.06942691475323531,
+   "G": 0.02066998333482061,
+   "H": 0.00014578300331682806
+  },
+  "loop_answer": "E",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 39,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1859,
+   "ct": 43,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1983,
+   "ct": 45,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,483 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "G",
+ "answer_before_round2": "G",
+ "shortlist": [
+  "B",
+  "G"
+ ],
+ "eliminated": {
+  "A": "arrowhead shape with a pointed tip",
+  "C": "arrowhead shape with a pointed tip",
+  "D": "arrowhead shape with a pointed tip",
+  "E": "arrowhead shape with a pointed tip",
+  "F": "arrowhead shape with a pointed tip",
+  "H": "simple geometric figure with no curves"
+ },
+ "duel_p": {
+  "B>G": 0.010986940282761539,
+  "G>B": 0.9914225128201535
+ },
+ "duel_score": {
+  "B": 0.009782213731304057,
+  "G": 0.9902177862686959
+ },
+ "ranking": [
+  "G",
+  "B"
+ ],
+ "top_margin": 0.9902177862686959,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "triangle with a single straight line crossing it",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0011695116568054315
+     ],
+     [
+      "example 2",
+      0.9947798758259948
+     ],
+     [
+      "example 3",
+      0.00055278125605253
+     ],
+     [
+      "example 4",
+      0.9990889490394799
+     ],
+     [
+      "example 5",
+      0.01098695173055461
+     ],
+     [
+      "example 6",
+      0.029312268107224242
+     ]
+    ],
+    "valid": false,
+    "support": 0.4070675112720118,
+    "option_p": null
+   },
+   {
+    "theory": "arrowhead shape with a pointed tip",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8175746700801616
+     ],
+     [
+      "example 2",
+      0.991422517862059
+     ],
+     [
+      "example 3",
+      0.22270076417718568
+     ],
+     [
+      "example 4",
+      0.9933071514840356
+     ],
+     [
+      "example 5",
+      0.9975273780341843
+     ],
+     [
+      "example 6",
+      0.9968273195574582
+     ]
+    ],
+    "valid": true,
+    "support": 0.9593318074035798,
+    "option_p": {
+     "A": 5.8291341686222036e-05,
+     "B": 0.7773004552400818,
+     "C": 0.017986236103133078,
+     "D": 7.889264139979822e-06,
+     "E": 0.0003353502435149798,
+     "F": 5.04347646216996e-07,
+     "G": 0.32082212198833027,
+     "H": 0.1824258501998892
+    }
+   },
+   {
+    "theory": "polygon with three or more straight sides",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.32082168386327675
+     ],
+     [
+      "example 2",
+      0.07585826683793355
+     ],
+     [
+      "example 3",
+      0.003172689992022828
+     ],
+     [
+      "example 4",
+      0.18242571231859683
+     ],
+     [
+      "example 5",
+      0.97068779683379
+     ],
+     [
+      "example 6",
+      0.09534960637637142
+     ]
+    ],
+    "valid": false,
+    "support": 0.32902861324599375,
+    "option_p": null
+   },
+   {
+    "theory": "simple geometric figure with no curves",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9706877788515237
+     ],
+     [
+      "example 2",
+      0.9968273171111875
+     ],
+     [
+      "example 3",
+      0.5621767807982306
+     ],
+     [
+      "example 4",
+      0.9994472214564939
+     ],
+     [
+      "example 5",
+      0.9988304897755628
+     ],
+     [
+      "example 6",
+      0.9996646499861522
+     ]
+    ],
+    "valid": true,
+    "support": 0.9930914914361841,
+    "option_p": {
+     "A": 3.9278633968498455e-07,
+     "B": 0.9914225272426173,
+     "C": 1.3709578585081712e-06,
+     "D": 0.3208214638385133,
+     "E": 6.475945653211502e-07,
+     "F": 0.0005527786923567497,
+     "G": 0.22270029042132886,
+     "H": 2.1444958345391424e-05
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "simple geometric figure with no curves",
+     "arrowhead shape with a pointed tip"
+    ],
+    "P": {
+     "A": 1.1357009647464891e-05,
+     "B": 0.9186565206856702,
+     "C": 0.001995029109937067,
+     "D": 0.0022118582692549765,
+     "E": 3.699764709982118e-05,
+     "F": 1.3468084656716814e-05,
+     "G": 0.05277553283913681,
+     "H": 0.024299236354596975
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 1.1357009647464891e-05,
+   "B": 0.9186565206856702,
+   "C": 0.001995029109937067,
+   "D": 0.0022118582692549765,
+   "E": 3.699764709982118e-05,
+   "F": 1.3468084656716814e-05,
+   "G": 0.05277553283913681,
+   "H": 0.024299236354596975
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 43,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,1221 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "C",
+  "D",
+  "G"
+ ],
+ "eliminated": {
+  "B": "has a leaf and a polygonal outline",
+  "E": "has a leaf and a polygonal outline",
+  "F": "has a leaf and a polygonal outline",
+  "H": "has a leaf and a polygonal outline"
+ },
+ "duel_p": {
+  "A>C": 0.9988304895803243,
+  "A>D": 0.22270013882530887,
+  "A>G": 0.37754066879814546,
+  "C>A": 0.817574478416099,
+  "C>D": 0.010986941831115971,
+  "C>G": 0.0066928511750400125,
+  "D>A": 0.9999989322973849,
+  "D>C": 0.9999921107383596,
+  "D>G": 0.9770226311353566,
+  "G>A": 0.9959298618442951,
+  "G>C": 0.9995694429172851,
+  "G>D": 0.006692849518817849
+ },
+ "duel_score": {
+  "A": 0.8927840123229998,
+  "C": 0.41843111409314293,
+  "D": 2.868316871997929,
+  "G": 1.820468001585928
+ },
+ "ranking": [
+  "D",
+  "G",
+  "A",
+  "C"
+ ],
+ "top_margin": 0.9851648908082694,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "contains a leaf and a triangle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9996646506191046
+     ],
+     [
+      "example 2",
+      0.9706878437385147
+     ],
+     [
+      "example 3",
+      0.9988304919958785
+     ],
+     [
+      "example 4",
+      0.9997388099481945
+     ],
+     [
+      "example 5",
+      0.9975273842566663
+     ],
+     [
+      "example 6",
+      0.26894205575856833
+     ]
+    ],
+    "valid": true,
+    "support": 0.9932898361116717,
+    "option_p": null
+   },
+   {
+    "theory": "has a leaf and a polygonal outline",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9992903306269494
+     ],
+     [
+      "example 2",
+      0.9890130742610882
+     ],
+     [
+      "example 3",
+      0.9995694433289172
+     ],
+     [
+      "example 4",
+      0.9984988187897103
+     ],
+     [
+      "example 5",
+      0.9947798836693629
+     ],
+     [
+      "example 6",
+      0.9399134785329715
+     ]
+    ],
+    "valid": true,
+    "support": 0.9962303101352056,
+    "option_p": {
+     "A": 0.9770226744260511,
+     "B": 0.04742608892841924,
+     "C": 0.9890130715240566,
+     "D": 0.9626731778786625,
+     "E": 0.002472630187653282,
+     "F": 6.605216288568436e-05,
+     "G": 0.9626731762910731,
+     "H": 0.0031726900827569048
+    }
+   },
+   {
+    "theory": "features a simple leaf and a broken-line triangle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087840444
+     ],
+     [
+      "example 2",
+      0.9990889499152725
+     ],
+     [
+      "example 3",
+      0.9999546021916237
+     ],
+     [
+      "example 4",
+      0.9999417087855534
+     ],
+     [
+      "example 5",
+      0.999664650304463
+     ],
+     [
+      "example 6",
+      0.9947798802114286
+     ]
+    ],
+    "valid": true,
+    "support": 0.9997183239961915,
+    "option_p": {
+     "A": 0.9984988201702896,
+     "B": 0.09534970222514996,
+     "C": 0.9988304905977935,
+     "D": 0.9933071578991052,
+     "E": 0.002472626088469073,
+     "F": 0.0015011846999870905,
+     "G": 0.999569443700618,
+     "H": 0.01406364664280556
+    }
+   },
+   {
+    "theory": "includes a closed leaf shape and a dashed triangular path",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999724643132425
+     ],
+     [
+      "example 2",
+      0.9933071544117832
+     ],
+     [
+      "example 3",
+      0.9975273787329805
+     ],
+     [
+      "example 4",
+      0.9933071513214016
+     ],
+     [
+      "example 5",
+      0.9992903306197993
+     ],
+     [
+      "example 6",
+      0.9980732672088548
+     ]
+    ],
+    "valid": true,
+    "support": 0.997634119057332,
+    "option_p": {
+     "A": 0.9914225248366905,
+     "B": 0.0015011850734861318,
+     "C": 0.9947798782000626,
+     "D": 0.7310587768239925,
+     "E": 0.3208214859704895,
+     "F": 0.02931227200488973,
+     "G": 0.995929865090237,
+     "H": 0.0015011850734861318
+    }
+   },
+   {
+    "theory": "leaf with a zigzag-edged triangle",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9914225238113104
+     ],
+     [
+      "example 2",
+      0.008577502177711718
+     ],
+     [
+      "example 3",
+      0.8807972021588228
+     ],
+     [
+      "example 4",
+      0.002472625478956683
+     ],
+     [
+      "example 5",
+      0.9706878102415352
+     ],
+     [
+      "example 6",
+      0.06008679403303963
+     ]
+    ],
+    "valid": false,
+    "support": 0.582314366484484,
+    "option_p": null
+   },
+   {
+    "theory": "triangle outline with a convex leaf",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9947798804979384
+     ],
+     [
+      "example 2",
+      0.6224596741715704
+     ],
+     [
+      "example 3",
+      0.9706877974698102
+     ],
+     [
+      "example 4",
+      0.9984988187380835
+     ],
+     [
+      "example 5",
+      0.9399134644829009
+     ],
+     [
+      "example 6",
+      0.060086718054773856
+     ]
+    ],
+    "valid": true,
+    "support": 0.9052679270720606,
+    "option_p": null
+   },
+   {
+    "theory": "leaf positioned below a dotted triangle",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9998766056194273
+     ],
+     [
+      "example 2",
+      0.9984988197879436
+     ],
+     [
+      "example 3",
+      0.005220133877217344
+     ],
+     [
+      "example 4",
+      0.18242561173393598
+     ],
+     [
+      "example 5",
+      0.00522014879977615
+     ],
+     [
+      "example 6",
+      0.9984988197385892
+     ]
+    ],
+    "valid": false,
+    "support": 0.6369040011359345,
+    "option_p": null
+   },
+   {
+    "theory": "triangle made of mixed line segments with a leaf",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9984988190531647
+     ],
+     [
+      "example 2",
+      0.9046505891041915
+     ],
+     [
+      "example 3",
+      0.9933071545145479
+     ],
+     [
+      "example 4",
+      0.9525741667196458
+     ],
+     [
+      "example 5",
+      0.9914225252659952
+     ],
+     [
+      "example 6",
+      0.18242566365285937
+     ]
+    ],
+    "valid": true,
+    "support": 0.968090650931509,
+    "option_p": null
+   },
+   {
+    "theory": "leaf with a triangle composed of mixed dot and zigzag segments",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9947798778740108
+     ],
+     [
+      "example 2",
+      0.017986253179981693
+     ],
+     [
+      "example 3",
+      0.9947798804895006
+     ],
+     [
+      "example 4",
+      0.0009110523064521899
+     ],
+     [
+      "example 5",
+      0.9626731775178702
+     ],
+     [
+      "example 6",
+      0.1824258607360084
+     ]
+    ],
+    "valid": false,
+    "support": 0.6305290099594744,
+    "option_p": null
+   },
+   {
+    "theory": "leaf positioned to the right of a triangle with two straight and one dotted side",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0031726894922991774
+     ],
+     [
+      "example 2",
+      0.07585828664771421
+     ],
+     [
+      "example 3",
+      0.022977400336979283
+     ],
+     [
+      "example 4",
+      0.9933071545002711
+     ],
+     [
+      "example 5",
+      0.9820138169284426
+     ],
+     [
+      "example 6",
+      0.047425948696661176
+     ]
+    ],
+    "valid": false,
+    "support": 0.4243165214220137,
+    "option_p": null
+   },
+   {
+    "theory": "leaf with a triangle having a zigzag base and a dotted top",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9933071589290079
+     ],
+     [
+      "example 2",
+      0.03732696340709623
+     ],
+     [
+      "example 3",
+      0.9914225248401092
+     ],
+     [
+      "example 4",
+      0.0015011847267475838
+     ],
+     [
+      "example 5",
+      0.7310589892016796
+     ],
+     [
+      "example 6",
+      0.06008676546005499
+     ]
+    ],
+    "valid": false,
+    "support": 0.5626404803675895,
+    "option_p": null
+   },
+   {
+    "theory": "leaf and triangle with a shared vertex in the upper-left quadrant",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.022977466331619907
+     ],
+     [
+      "example 2",
+      0.03732702179413963
+     ],
+     [
+      "example 3",
+      0.03732698749838067
+     ],
+     [
+      "example 4",
+      0.005220133941152933
+     ],
+     [
+      "example 5",
+      0.022977478927802775
+     ],
+     [
+      "example 6",
+      0.09534974138627089
+     ]
+    ],
+    "valid": false,
+    "support": 0.043191739187642776,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "features a simple leaf and a broken-line triangle",
+     "includes a closed leaf shape and a dashed triangular path",
+     "has a leaf and a polygonal outline"
+    ],
+    "P": {
+     "A": 0.20188168547462518,
+     "B": 9.916705305776271e-05,
+     "C": 0.34813337400180755,
+     "D": 0.06044692711392103,
+     "E": 0.00028851109412827985,
+     "F": 1.8452406839366214e-05,
+     "G": 0.38912406292481766,
+     "H": 7.819930803045449e-06
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "features a simple leaf and a broken-line triangle",
+     "includes a closed leaf shape and a dashed triangular path",
+     "has a leaf and a polygonal outline"
+    ],
+    "P": {
+     "A": 0.20188168547462518,
+     "B": 9.916705305776271e-05,
+     "C": 0.34813337400180755,
+     "D": 0.06044692711392103,
+     "E": 0.00028851109412827985,
+     "F": 1.8452406839366214e-05,
+     "G": 0.38912406292481766,
+     "H": 7.819930803045449e-06
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "features a simple leaf and a broken-line triangle",
+     "includes a closed leaf shape and a dashed triangular path",
+     "has a leaf and a polygonal outline"
+    ],
+    "P": {
+     "A": 0.20188168547462518,
+     "B": 9.916705305776271e-05,
+     "C": 0.34813337400180755,
+     "D": 0.06044692711392103,
+     "E": 0.00028851109412827985,
+     "F": 1.8452406839366214e-05,
+     "G": 0.38912406292481766,
+     "H": 7.819930803045449e-06
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.20188168547462518,
+   "B": 9.916705305776271e-05,
+   "C": 0.34813337400180755,
+   "D": 0.06044692711392103,
+   "E": 0.00028851109412827985,
+   "F": 1.8452406839366214e-05,
+   "G": 0.38912406292481766,
+   "H": 7.819930803045449e-06
+  },
+  "loop_answer": "G",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 48,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2657,
+   "ct": 44,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2717,
+   "ct": 67,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 302,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 302,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 302,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 302,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 302,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 302,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

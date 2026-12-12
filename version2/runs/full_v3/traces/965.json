@@ -1,0 +1,352 @@
+{
+ "family": "generic",
+ "mode": "theories_confident",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "A": 0.0
+ },
+ "ranking": [
+  "A"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "The cone is rotated further in the same direction as in step 2, showing a more pronounced tilt.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9914225147575471
+     ]
+    ],
+    "valid": true,
+    "support": 0.9914225147575471,
+    "option_p": {
+     "A": 0.9992903296959629,
+     "B": 0.9706877673622574,
+     "C": 0.9399133507509688,
+     "D": 0.9933071487693323
+    }
+   },
+   {
+    "theory": "The cone's base is still in contact with the ground, maintaining its upright position.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.8519528038777148
+     ]
+    ],
+    "valid": true,
+    "support": 0.8519528038777148,
+    "option_p": {
+     "A": 0.9820137883704145,
+     "B": 0.9984988180386575,
+     "C": 0.7310585863686884,
+     "D": 0.01798621200453683
+    }
+   },
+   {
+    "theory": "The lighting and shadow remain consistent with previous steps, indicating no change in environment or camera angle.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9968273169725927
+     ]
+    ],
+    "valid": true,
+    "support": 0.9968273169725927,
+    "option_p": {
+     "A": 0.9990889486475403,
+     "B": 0.9984988180225026,
+     "C": 0.6791787145372681,
+     "D": 0.5621765092046264
+    }
+   },
+   {
+    "theory": "The cone appears to be in the same orientation as in step 2, with no significant change in its visual appearance.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.1192029180517504
+     ]
+    ],
+    "valid": false,
+    "support": 0.1192029180517504,
+    "option_p": null
+   },
+   {
+    "theory": "The cone is tilted further in the same rotational direction as in step 2, showing a more extreme angle.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9984988180077672
+     ]
+    ],
+    "valid": true,
+    "support": 0.9984988180077672,
+    "option_p": {
+     "A": 0.99883048970121,
+     "B": 0.9525741265829848,
+     "C": 0.9046505401859436,
+     "D": 0.9947798743940256
+    }
+   },
+   {
+    "theory": "The cone's base is no longer in contact with the ground, indicating it has been lifted or is airborne.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.029312232849278266
+     ]
+    ],
+    "valid": false,
+    "support": 0.029312232849278266,
+    "option_p": null
+   },
+   {
+    "theory": "The cone appears to be rotating on its axis, showing a different side compared to step 2.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.6224593331536612
+     ]
+    ],
+    "valid": true,
+    "support": 0.6224593331536612,
+    "option_p": null
+   },
+   {
+    "theory": "The cone has undergone a transformation in texture or material, such as becoming shiny or metallic.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      9.610239214101153e-05
+     ]
+    ],
+    "valid": false,
+    "support": 9.610239214101153e-05,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "The lighting and shadow remain consistent with previous steps, indicating no change in environment or camera angle.",
+     "The cone is rotated further in the same direction as in step 2, showing a more pronounced tilt.",
+     "The cone's base is still in contact with the ground, maintaining its upright position."
+    ],
+    "P": {
+     "A": 0.6150081716421258,
+     "B": 0.342991478373178,
+     "C": 0.005088518021944951,
+     "D": 0.03691183196275117
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "The cone is tilted further in the same rotational direction as in step 2, showing a more extreme angle.",
+     "The lighting and shadow remain consistent with previous steps, indicating no change in environment or camera angle.",
+     "The cone is rotated further in the same direction as in step 2, showing a more pronounced tilt."
+    ],
+    "P": {
+     "A": 0.7635782435424351,
+     "B": 0.13943163150443524,
+     "C": 0.006570188243704207,
+     "D": 0.09041993670942558
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.7635782435424351,
+   "B": 0.13943163150443524,
+   "C": 0.006570188243704207,
+   "D": 0.09041993670942558
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 18538,
+   "ct": 92,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11334,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11330,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11332,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11337,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13114,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13114,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13114,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13114,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13116,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13116,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13116,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13116,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13112,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13112,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13112,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13112,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 18724,
+   "ct": 87,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11331,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13117,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13117,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13117,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13117,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

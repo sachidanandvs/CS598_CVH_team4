@@ -1,0 +1,364 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.06008665648572012,
+  "A>C": 0.0758581847220642,
+  "A>D": 0.09534945590170514,
+  "B>A": 0.43782349911420193,
+  "B>C": 0.22270013366638422,
+  "B>D": 0.2689414213699951,
+  "C>A": 0.32082130731838393,
+  "C>B": 0.07585818472206421,
+  "C>D": 0.22270014914315836,
+  "D>A": 0.22270013366638422,
+  "D>B": 0.07585817584273653,
+  "D>C": 0.07585818681131791
+ },
+ "duel_score": {
+  "A": 1.12497467850526,
+  "B": 1.8588310185500303,
+  "C": 1.62248156799192,
+  "D": 1.39371273495279
+ },
+ "ranking": [
+  "B",
+  "C",
+  "D",
+  "A"
+ ],
+ "top_margin": 0.57342097447216,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "For each colored region, extend it vertically downward to fill the entire column from its current row to the bottom of the grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9933071487359483
+     ],
+     [
+      "example 2",
+      0.022977372430142706
+     ],
+     [
+      "example 3",
+      0.5000000001215205
+     ]
+    ],
+    "valid": false,
+    "support": 0.5054281737625371,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored block, create a vertical stack of identical blocks aligned to the left, starting from the top row and extending downward.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9525741264981867
+     ],
+     [
+      "example 2",
+      0.0031726830721598184
+     ],
+     [
+      "example 3",
+      0.022977372449637136
+     ]
+    ],
+    "valid": false,
+    "support": 0.32624139400666124,
+    "option_p": null
+   },
+   {
+    "theory": "Each colored region is expanded downward to form a solid vertical column of the same color, starting from its original row and extending to the bottom.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743652555
+     ],
+     [
+      "example 2",
+      0.029312232726455296
+     ],
+     [
+      "example 3",
+      0.6224593313454626
+     ]
+    ],
+    "valid": false,
+    "support": 0.5488504794790577,
+    "option_p": null
+   },
+   {
+    "theory": "Extend every colored region vertically downward to fill its entire column from its current position to the bottom of the grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9914225147459782
+     ],
+     [
+      "example 2",
+      0.06008665040427336
+     ],
+     [
+      "example 3",
+      0.5000000001072414
+     ]
+    ],
+    "valid": false,
+    "support": 0.5171697217524976,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored region, extend it vertically downward to fill its entire column from its current row to the bottom of the grid.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9933071487360151
+     ],
+     [
+      "example 2",
+      0.017986211881799195
+     ],
+     [
+      "example 3",
+      0.3775406689340124
+     ]
+    ],
+    "valid": false,
+    "support": 0.46294467651727556,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 1,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 112,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2176,
+   "ct": 111,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2220,
+   "ct": 111,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

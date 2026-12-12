@@ -1,0 +1,557 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "eliminated": {
+  "A": "a diamond and a curved triangle",
+  "B": "a diamond and a curved triangle",
+  "H": "a diamond and a curved triangle"
+ },
+ "duel_p": {
+  "C>D": 0.9999999804443287,
+  "C>E": 0.9999999748899882,
+  "C>F": 0.9999724643121964,
+  "C>G": 0.9984988177917736,
+  "D>C": 0.0040701385218977395,
+  "D>E": 0.7310585786300049,
+  "D>F": 0.7310585727705127,
+  "D>G": 0.0019267342437965154,
+  "E>C": 0.0002611902674332815,
+  "E>D": 0.02297737183352882,
+  "E>F": 0.01798621048848123,
+  "E>G": 0.0001233945412559061,
+  "F>C": 0.010986940050002393,
+  "F>D": 0.9914225130419103,
+  "F>E": 0.995929862565355,
+  "F>G": 0.006692849698370886,
+  "G>C": 0.731058584489497,
+  "G>D": 0.999954602109809,
+  "G>E": 0.9999869928684451,
+  "G>F": 0.9968273167952285
+ },
+ "duel_score": {
+  "C": 3.6260471920547284,
+  "D": 1.2268797783683174,
+  "E": 0.15718637908845307,
+  "F": 1.62959380049461,
+  "G": 3.360292849993891
+ },
+ "ranking": [
+  "C",
+  "G",
+  "F",
+  "D",
+  "E"
+ ],
+ "top_margin": 0.6337201166511383,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "two connected geometric shapes",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.037326907705461015
+     ],
+     [
+      "example 2",
+      0.43782365375238513
+     ],
+     [
+      "example 3",
+      0.81757475646143
+     ],
+     [
+      "example 4",
+      0.03732691030866191
+     ],
+     [
+      "example 5",
+      0.8175746278113433
+     ],
+     [
+      "example 6",
+      0.18242564619100443
+     ]
+    ],
+    "valid": false,
+    "support": 0.45854511890496497,
+    "option_p": null
+   },
+   {
+    "theory": "a square and a crescent moon",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.562176960662067
+     ],
+     [
+      "example 2",
+      0.43782417295995024
+     ],
+     [
+      "example 3",
+      0.622460362474573
+     ],
+     [
+      "example 4",
+      0.07585834352100265
+     ],
+     [
+      "example 5",
+      0.5621771475900972
+     ],
+     [
+      "example 6",
+      0.09534968135530152
+     ]
+    ],
+    "valid": false,
+    "support": 0.4559976650083978,
+    "option_p": null
+   },
+   {
+    "theory": "a diamond and a curved triangle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.7310588626195826
+     ],
+     [
+      "example 2",
+      0.9820138244615114
+     ],
+     [
+      "example 3",
+      0.9626732430640785
+     ],
+     [
+      "example 4",
+      0.3775410220673344
+     ],
+     [
+      "example 5",
+      0.8807973626765256
+     ],
+     [
+      "example 6",
+      0.09534967183379935
+     ]
+    ],
+    "valid": true,
+    "support": 0.7868168629778065,
+    "option_p": {
+     "A": 0.09534955034435716,
+     "B": 0.0066928633457394,
+     "C": 0.3208220405225633,
+     "D": 0.9525741827756963,
+     "E": 0.32082165400613627,
+     "F": 0.9975273794479647,
+     "G": 0.9626731496121398,
+     "H": 0.0179862485878655
+    }
+   },
+   {
+    "theory": "a box and a flying bird",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.7310589783121761
+     ],
+     [
+      "example 2",
+      0.26894210421260595
+     ],
+     [
+      "example 3",
+      0.037327160348250635
+     ],
+     [
+      "example 4",
+      0.04742602436805653
+     ],
+     [
+      "example 5",
+      0.06008682879028444
+     ],
+     [
+      "example 6",
+      0.622459864888753
+     ]
+    ],
+    "valid": false,
+    "support": 0.34599476011437524,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "a diamond and a curved triangle"
+    ],
+    "P": {
+     "A": 0.000234022936834193,
+     "B": 1.4960598958342631e-05,
+     "C": 0.001048820559752981,
+     "D": 0.044596888864750495,
+     "E": 0.0010488186992896244,
+     "F": 0.8957522944257633,
+     "G": 0.05726352677741039,
+     "H": 4.066713724056637e-05
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.000234022936834193,
+   "B": 1.4960598958342631e-05,
+   "C": 0.001048820559752981,
+   "D": 0.044596888864750495,
+   "E": 0.0010488186992896244,
+   "F": 0.8957522944257633,
+   "G": 0.05726352677741039,
+   "H": 4.066713724056637e-05
+  },
+  "loop_answer": "F",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 38,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

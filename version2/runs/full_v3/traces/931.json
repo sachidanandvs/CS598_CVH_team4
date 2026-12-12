@@ -1,0 +1,668 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.029312229479407065,
+  "A>C": 0.014063624822111409,
+  "A>D": 0.022977371917159397,
+  "B>A": 0.18242551936144574,
+  "B>C": 0.2689414272294874,
+  "B>D": 0.11920292984474948,
+  "C>A": 0.06008665017400762,
+  "C>B": 0.04742587486052853,
+  "C>D": 0.09534945975773548,
+  "D>A": 0.18242552380635632,
+  "D>B": 0.07585818785594477,
+  "D>C": 0.18242551491653522
+ },
+ "duel_score": {
+  "A": 1.3207077664384341,
+  "B": 1.7089867921199011,
+  "C": 1.368715708912069,
+  "D": 1.601589732529596
+ },
+ "ranking": [
+  "B",
+  "D",
+  "C",
+  "A"
+ ],
+ "top_margin": 0.5216723709944023,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "For each row that has a colored cell, extend that color horizontally to fill the entire row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9994472214475671
+     ],
+     [
+      "example 2",
+      0.9399133496176723
+     ],
+     [
+      "example 3",
+      0.14804719991830592
+     ]
+    ],
+    "valid": false,
+    "support": 0.6958025903278484,
+    "option_p": null
+   },
+   {
+    "theory": "If a row contains any colored cell, change all cells in that row to the color of the leftmost colored cell in that row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743645819
+     ],
+     [
+      "example 2",
+      0.731058578637133
+     ],
+     [
+      "example 3",
+      0.9990889486413109
+     ]
+    ],
+    "valid": true,
+    "support": 0.9083091338810085,
+    "option_p": {
+     "A": 0.9914225147560619,
+     "B": 0.996827316937047,
+     "C": 0.9859363736096272,
+     "D": 0.9959298622237118
+    }
+   },
+   {
+    "theory": "For each row with a colored cell, replace all cells in that row with the color of the rightmost colored cell in that row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743646559
+     ],
+     [
+      "example 2",
+      0.5621765009039532
+     ],
+     [
+      "example 3",
+      0.9998766053808369
+     ]
+    ],
+    "valid": true,
+    "support": 0.852277660216482,
+    "option_p": {
+     "A": 0.9914225147550079,
+     "B": 0.9968273169350677,
+     "C": 0.9820137881912989,
+     "D": 0.9947798743742257
+    }
+   },
+   {
+    "theory": "For each row with a colored cell, replace all cells in that row with the color of the first colored cell in that row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9980732657061075
+     ],
+     [
+      "example 2",
+      0.8807970826750396
+     ],
+     [
+      "example 3",
+      0.999964643745068
+     ]
+    ],
+    "valid": true,
+    "support": 0.9596116640420718,
+    "option_p": {
+     "A": 0.9947798743713971,
+     "B": 0.9980732657090399,
+     "C": 0.9933071487505054,
+     "D": 0.9968273169359239
+    }
+   },
+   {
+    "theory": "For each row with a colored cell, replace all cells in that row with the color of the cell that appears in the rightmost column of that row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9241418267736803
+     ],
+     [
+      "example 2",
+      0.26894142139342414
+     ],
+     [
+      "example 3",
+      0.9992903296951995
+     ]
+    ],
+    "valid": false,
+    "support": 0.7307911926207679,
+    "option_p": null
+   },
+   {
+    "theory": "For each row with a colored cell, replace all cells in that row with the color of the cell that appears in the leftmost column of that row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9626731105156744
+     ],
+     [
+      "example 2",
+      0.43782349912926816
+     ],
+     [
+      "example 3",
+      0.9999038976078607
+     ]
+    ],
+    "valid": true,
+    "support": 0.8001335024176011,
+    "option_p": null
+   },
+   {
+    "theory": "For each row with a colored cell, replace all cells in that row with the color of the cell that appears in the topmost row of that column.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.37754066890576976
+     ],
+     [
+      "example 2",
+      0.22270014408914568
+     ],
+     [
+      "example 3",
+      0.9994472214476181
+     ]
+    ],
+    "valid": false,
+    "support": 0.5332293448141778,
+    "option_p": null
+   },
+   {
+    "theory": "For each row with a colored cell, replace all cells in that row with the color of the cell that appears in the bottommost row of that column.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.1824255239171003
+     ],
+     [
+      "example 2",
+      0.18242552837526313
+     ],
+     [
+      "example 3",
+      0.9980732657064624
+     ]
+    ],
+    "valid": false,
+    "support": 0.4543081059996086,
+    "option_p": null
+   },
+   {
+    "theory": "For each row that has a colored cell, extend the color horizontally to fill the entire row, but only if the row contains exactly one colored cell.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9996646499683347
+     ],
+     [
+      "example 2",
+      0.9525741264942271
+     ],
+     [
+      "example 3",
+      0.9959298622167383
+     ]
+    ],
+    "valid": true,
+    "support": 0.9827228795597667,
+    "option_p": {
+     "A": 0.9975273770592745,
+     "B": 0.9990889486422021,
+     "C": 0.994779874374059,
+     "D": 0.9980732657088504
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "For each row with a colored cell, replace all cells in that row with the color of the first colored cell in that row.",
+     "If a row contains any colored cell, change all cells in that row to the color of the leftmost colored cell in that row.",
+     "For each row with a colored cell, replace all cells in that row with the color of the rightmost colored cell in that row."
+    ],
+    "P": {
+     "A": 0.1623765572122859,
+     "B": 0.44138525598490697,
+     "C": 0.10467552427693826,
+     "D": 0.29156266252586877
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "For each row with a colored cell, replace all cells in that row with the color of the first colored cell in that row.",
+     "If a row contains any colored cell, change all cells in that row to the color of the leftmost colored cell in that row.",
+     "For each row with a colored cell, replace all cells in that row with the color of the rightmost colored cell in that row."
+    ],
+    "P": {
+     "A": 0.1623765572122859,
+     "B": 0.44138525598490697,
+     "C": 0.10467552427693826,
+     "D": 0.29156266252586877
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 1,
+    "valid_new": 1,
+    "survivors": [
+     "For each row that has a colored cell, extend the color horizontally to fill the entire row, but only if the row contains exactly one colored cell.",
+     "For each row with a colored cell, replace all cells in that row with the color of the first colored cell in that row.",
+     "If a row contains any colored cell, change all cells in that row to the color of the leftmost colored cell in that row."
+    ],
+    "P": {
+     "A": 0.16844590399876583,
+     "B": 0.4578834060797304,
+     "C": 0.10234791750542312,
+     "D": 0.2713227724160806
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.16844590399876583,
+   "B": 0.4578834060797304,
+   "C": 0.10234791750542312,
+   "D": 0.2713227724160806
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 104,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2264,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2264,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2264,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2264,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2827,
+   "ct": 135,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2973,
+   "ct": 134,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2268,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2268,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2268,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2268,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

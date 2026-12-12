@@ -1,0 +1,575 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.1824255304737224,
+  "A>C": 0.09534945525903342,
+  "A>D": 0.09534946361376598,
+  "B>A": 0.06008664849088439,
+  "B>C": 0.09534946425643773,
+  "B>D": 0.07585817793199001,
+  "C>A": 0.07585817584273653,
+  "C>B": 0.22270014914315836,
+  "C>D": 0.09534945654437683,
+  "D>A": 0.320821300824607,
+  "D>B": 0.4378234991142019,
+  "D>C": 0.37754066879814546
+ },
+ "duel_score": {
+  "A": 1.4581791620941469,
+  "B": 1.1941725559741148,
+  "C": 1.4128340966083277,
+  "D": 1.9348141853234107
+ },
+ "ranking": [
+  "D",
+  "A",
+  "C",
+  "B"
+ ],
+ "top_margin": 0.6127359186054205,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Expand the input grid by repeating each row and column pattern to fill the output grid with the same colors in a tiled manner.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9914225147461616
+     ],
+     [
+      "example 2",
+      0.9890130584238491
+     ],
+     [
+      "example 3",
+      0.32082130744846055
+     ]
+    ],
+    "valid": true,
+    "support": 0.7670856268728238,
+    "option_p": {
+     "A": 0.9626731105608499,
+     "B": 0.9988304897003847,
+     "C": 0.9947798743697152,
+     "D": 0.9995694429076101
+    }
+   },
+   {
+    "theory": "Duplicate the input grid horizontally and vertically to create a larger grid with the same color pattern repeated.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9706877672948906
+     ],
+     [
+      "example 2",
+      0.9399133496256173
+     ],
+     [
+      "example 3",
+      0.14804719996194265
+     ]
+    ],
+    "valid": false,
+    "support": 0.6862161056274836,
+    "option_p": null
+   },
+   {
+    "theory": "Scale the input grid by a factor of 2 in both dimensions, tiling the original pattern to fill the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.997527377057184
+     ],
+     [
+      "example 2",
+      0.9990889486412922
+     ],
+     [
+      "example 3",
+      0.07585817324537689
+     ]
+    ],
+    "valid": false,
+    "support": 0.6908248329812844,
+    "option_p": null
+   },
+   {
+    "theory": "Create a 2x2 tiling of the input grid to form the output grid, repeating the input pattern in each quadrant.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.6791786928741632
+     ],
+     [
+      "example 2",
+      0.18242551506227933
+     ],
+     [
+      "example 3",
+      0.00150118199567793
+     ]
+    ],
+    "valid": false,
+    "support": 0.28770179664404016,
+    "option_p": null
+   },
+   {
+    "theory": "Replace each cell in the input with a 2x2 block of the same color, but shift the pattern in each row to create a staggered effect.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.994779874366485
+     ],
+     [
+      "example 2",
+      0.9947798743659619
+     ],
+     [
+      "example 3",
+      0.6791786928923567
+     ]
+    ],
+    "valid": true,
+    "support": 0.8895794805416012,
+    "option_p": {
+     "A": 0.9626731106090678,
+     "B": 0.9992903296957898,
+     "C": 0.9968273169359574,
+     "D": 0.999796572953593
+    }
+   },
+   {
+    "theory": "For each row in the input, repeat the row to form a new row in the output, then shift the color pattern horizontally by one position for each subsequent row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9525741265053408
+     ],
+     [
+      "example 2",
+      0.6224593313006722
+     ],
+     [
+      "example 3",
+      0.3208213074287146
+     ]
+    ],
+    "valid": true,
+    "support": 0.6319515884115758,
+    "option_p": {
+     "A": 0.8175744853811707,
+     "B": 0.9959298622218342,
+     "C": 0.9770226276664752,
+     "D": 0.9988304897019131
+    }
+   },
+   {
+    "theory": "Tile the input grid into a larger grid by placing the input in each 2x2 quadrant of the output, but rotate each quadrant 90 degrees clockwise.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.119202917478297
+     ],
+     [
+      "example 2",
+      0.029312232746800976
+     ],
+     [
+      "example 3",
+      0.006692851275607927
+     ]
+    ],
+    "valid": false,
+    "support": 0.0517360005002353,
+    "option_p": null
+   },
+   {
+    "theory": "Interleave the input rows and columns to create a checkerboard pattern where each cell in the output is colored based on its position relative to the input's color.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.03732688960797001
+     ],
+     [
+      "example 2",
+      0.01798621193041024
+     ],
+     [
+      "example 3",
+      0.004070137800165527
+     ]
+    ],
+    "valid": false,
+    "support": 0.019794413112848592,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Expand the input grid by repeating each row and column pattern to fill the output grid with the same colors in a tiled manner."
+    ],
+    "P": {
+     "A": 0.007603311298300141,
+     "B": 0.25178709725648746,
+     "C": 0.05618129768083804,
+     "D": 0.6844282937643743
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Replace each cell in the input with a 2x2 block of the same color, but shift the pattern in each row to create a staggered effect.",
+     "Expand the input grid by repeating each row and column pattern to fill the output grid with the same colors in a tiled manner.",
+     "For each row in the input, repeat the row to form a new row in the output, then shift the color pattern horizontally by one position for each subsequent row."
+    ],
+    "P": {
+     "A": 0.0049898864440891125,
+     "B": 0.223735687852744,
+     "C": 0.04832300799905278,
+     "D": 0.7229514177041141
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.0049898864440891125,
+   "B": 0.223735687852744,
+   "C": 0.04832300799905278,
+   "D": 0.7229514177041141
+  },
+  "loop_answer": "D",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 105,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2159,
+   "ct": 132,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2270,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2270,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2270,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2270,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2271,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2271,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2271,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2271,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C"
+ ],
+ "eliminated": {
+  "A": "Three symmetrical items aligned horizontally",
+  "B": "Three symmetrical items aligned horizontally",
+  "D": "Three symmetrical items aligned horizontally",
+  "E": "Three symmetrical items aligned horizontally",
+  "F": "Three symmetrical items aligned horizontally",
+  "G": "Three symmetrical items aligned horizontally",
+  "H": "Three symmetrical items aligned horizontally"
+ },
+ "duel_p": {},
+ "duel_score": {
+  "C": 0.0
+ },
+ "ranking": [
+  "C"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Three identical objects in a row",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9770226310203409
+     ],
+     [
+      "example 2",
+      2.26032510508745e-06
+     ],
+     [
+      "example 3",
+      0.3208213317757823
+     ],
+     [
+      "example 4",
+      0.37754073085899414
+     ],
+     [
+      "example 5",
+      0.3775407120151983
+     ],
+     [
+      "example 6",
+      0.001926734969482072
+     ]
+    ],
+    "valid": false,
+    "support": 0.4109704281279596,
+    "option_p": null
+   },
+   {
+    "theory": "Three symmetrical items aligned horizontally",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9933071489918867
+     ],
+     [
+      "example 2",
+      0.9914225146727775
+     ],
+     [
+      "example 3",
+      0.9706877724887222
+     ],
+     [
+      "example 4",
+      0.9997388096909003
+     ],
+     [
+      "example 5",
+      0.999876605377288
+     ],
+     [
+      "example 6",
+      0.014063635731745853
+     ]
+    ],
+    "valid": true,
+    "support": 0.9910065702443148,
+    "option_p": {
+     "A": 0.0009110515799144997,
+     "B": 0.02297737653671384,
+     "C": 0.18242561723251557,
+     "D": 0.005220126693493445,
+     "E": 0.00091105158161705,
+     "F": 0.005220127056484219,
+     "G": 0.0031726841762637747,
+     "H": 0.01798622374763111
+    }
+   },
+   {
+    "theory": "Three items with matching shape and color",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9933071488064514
+     ],
+     [
+      "example 2",
+      0.004070138988347787
+     ],
+     [
+      "example 3",
+      0.9947798737257313
+     ],
+     [
+      "example 4",
+      9.610238993588761e-05
+     ],
+     [
+      "example 5",
+      0.9998415637566532
+     ],
+     [
+      "example 6",
+      0.9988304896731366
+     ]
+    ],
+    "valid": false,
+    "support": 0.7981658429900641,
+    "option_p": null
+   },
+   {
+    "theory": "Three objects arranged in a triangular formation",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9706877754836296
+     ],
+     [
+      "example 2",
+      0.04742590866657101
+     ],
+     [
+      "example 3",
+      0.8519528583901992
+     ],
+     [
+      "example 4",
+      0.0011695106784706715
+     ],
+     [
+      "example 5",
+      0.010986945525521798
+     ],
+     [
+      "example 6",
+      0.9399133749140804
+     ]
+    ],
+    "valid": false,
+    "support": 0.5641933725960004,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Three symmetrical items aligned horizontally"
+    ],
+    "P": {
+     "A": 0.0032513197818354227,
+     "B": 0.08385263159008807,
+     "C": 0.7955718812213136,
+     "D": 0.01871004919546077,
+     "E": 0.003251319787916948,
+     "F": 0.01871005050332446,
+     "G": 0.011348221082489876,
+     "H": 0.06530452683757086
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.0032513197818354227,
+   "B": 0.08385263159008807,
+   "C": 0.7955718812213136,
+   "D": 0.01871004919546077,
+   "E": 0.003251319787916948,
+   "F": 0.01871005050332446,
+   "G": 0.011348221082489876,
+   "H": 0.06530452683757086
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 41,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

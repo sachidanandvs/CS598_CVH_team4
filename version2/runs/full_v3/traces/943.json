@@ -1,0 +1,709 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.07585818524437761,
+  "A>C": 0.11920292828022305,
+  "A>D": 0.022977371080853633,
+  "B>A": 0.2689414272294874,
+  "B>C": 0.6224593312018545,
+  "B>D": 0.37754066879814546,
+  "C>A": 0.022977369659133905,
+  "C>B": 0.03732688332823795,
+  "C>D": 0.0758581727088564,
+  "D>A": 0.22270013882530884,
+  "D>B": 0.09534946875514017,
+  "D>C": 0.6224593312018546
+ },
+ "duel_score": {
+  "A": 1.351709774445762,
+  "B": 2.0302034449508657,
+  "C": 0.886020417506148,
+  "D": 1.732066363097224
+ },
+ "ranking": [
+  "B",
+  "D",
+  "A",
+  "C"
+ ],
+ "top_margin": 0.6410956000215027,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Remove the rightmost column of filled cells.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9959298622162919
+     ],
+     [
+      "example 2",
+      0.904650537674972
+     ],
+     [
+      "example 3",
+      0.9959298622161681
+     ],
+     [
+      "example 4",
+      0.817574485098793
+     ]
+    ],
+    "valid": true,
+    "support": 0.9285211868015563,
+    "option_p": null
+   },
+   {
+    "theory": "Remove the bottom row of filled cells.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9988304896996328
+     ],
+     [
+      "example 2",
+      0.9859363735773491
+     ],
+     [
+      "example 3",
+      0.9992903296951214
+     ],
+     [
+      "example 4",
+      0.9859363735771028
+     ]
+    ],
+    "valid": true,
+    "support": 0.9924983916373016,
+    "option_p": {
+     "A": 0.9988304896996288,
+     "B": 0.9975273770571527,
+     "C": 0.994779874364876,
+     "D": 0.9990889486412822
+    }
+   },
+   {
+    "theory": "Remove the last filled cell in each row from right to left.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9959298622162533
+     ],
+     [
+      "example 2",
+      0.993307148735221
+     ],
+     [
+      "example 3",
+      0.996827316930727
+     ],
+     [
+      "example 4",
+      0.9399133496214914
+     ]
+    ],
+    "valid": true,
+    "support": 0.9814944193759232,
+    "option_p": {
+     "A": 0.9975273770571409,
+     "B": 0.9890130584231874,
+     "C": 0.9859363735783541,
+     "D": 0.9980732657062008
+    }
+   },
+   {
+    "theory": "Remove the rightmost filled cell in each row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9994472214475587
+     ],
+     [
+      "example 2",
+      0.998830489699597
+     ],
+     [
+      "example 3",
+      0.99908894864126
+     ],
+     [
+      "example 4",
+      0.9933071487352284
+     ]
+    ],
+    "valid": true,
+    "support": 0.997668452130911,
+    "option_p": {
+     "A": 0.9995694429072919,
+     "B": 0.998498818006324,
+     "C": 0.9984988180063407,
+     "D": 0.999664649968332
+    }
+   },
+   {
+    "theory": "Remove the rightmost filled cell in each row, but only if it is not part of a 2x2 block.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9241418267862332
+     ],
+     [
+      "example 2",
+      0.8807970826880271
+     ],
+     [
+      "example 3",
+      0.9525741264885339
+     ],
+     [
+      "example 4",
+      0.7772998614081549
+     ]
+    ],
+    "valid": true,
+    "support": 0.8837032243427373,
+    "option_p": null
+   },
+   {
+    "theory": "Remove the bottommost filled cell in each column.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9995694429072789
+     ],
+     [
+      "example 2",
+      0.9984988180062379
+     ],
+     [
+      "example 3",
+      0.9988304896995988
+     ],
+     [
+      "example 4",
+      0.9933071487352547
+     ]
+    ],
+    "valid": true,
+    "support": 0.9975514748370926,
+    "option_p": {
+     "A": 0.9995694429072914,
+     "B": 0.9994472214475758,
+     "C": 0.9988304896996532,
+     "D": 0.9997965729534287
+    }
+   },
+   {
+    "theory": "Remove the filled cell that is furthest to the right in each row, but only if it is not the only filled cell in that row.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743645482
+     ],
+     [
+      "example 2",
+      0.9914225147447924
+     ],
+     [
+      "example 3",
+      0.9975273770569927
+     ],
+     [
+      "example 4",
+      0.9626731105170786
+     ]
+    ],
+    "valid": true,
+    "support": 0.986600719170853,
+    "option_p": null
+   },
+   {
+    "theory": "Remove the filled cell that is furthest to the bottom in each column, but only if it is not the only filled cell in that column.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743646252
+     ],
+     [
+      "example 2",
+      0.9914225147448155
+     ],
+     [
+      "example 3",
+      0.995929862216111
+     ],
+     [
+      "example 4",
+      0.9706877672899374
+     ]
+    ],
+    "valid": true,
+    "support": 0.9882050046538723,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Remove the rightmost filled cell in each row.",
+     "Remove the bottom row of filled cells.",
+     "Remove the last filled cell in each row from right to left."
+    ],
+    "P": {
+     "A": 0.3524931247279629,
+     "B": 0.11444904575200254,
+     "C": 0.08044765403642459,
+     "D": 0.45261017548361004
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 1,
+    "valid_new": 1,
+    "survivors": [
+     "Remove the rightmost filled cell in each row.",
+     "Remove the bottom row of filled cells.",
+     "Remove the last filled cell in each row from right to left."
+    ],
+    "P": {
+     "A": 0.3524931247279629,
+     "B": 0.11444904575200254,
+     "C": 0.08044765403642459,
+     "D": 0.45261017548361004
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 3,
+    "valid_new": 3,
+    "survivors": [
+     "Remove the rightmost filled cell in each row.",
+     "Remove the bottommost filled cell in each column.",
+     "Remove the bottom row of filled cells."
+    ],
+    "P": {
+     "A": 0.30649176052080435,
+     "B": 0.1470545539942179,
+     "C": 0.08725556687900095,
+     "D": 0.45919811860597687
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.30649176052080435,
+   "B": 0.1470545539942179,
+   "C": 0.08725556687900095,
+   "D": 0.45919811860597687
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1839,
+   "ct": 51,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 485,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 521,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 485,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 413,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 484,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 520,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 484,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 412,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 489,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 525,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 489,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 417,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 486,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 522,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 486,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 414,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2062,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2062,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2062,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2062,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2060,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2060,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2060,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2060,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2065,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2065,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2065,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2065,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2504,
+   "ct": 61,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 501,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 537,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 501,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 429,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2504,
+   "ct": 89,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 486,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 522,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 486,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 414,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 541,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 433,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 541,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 433,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2062,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2062,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2062,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2062,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2320,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

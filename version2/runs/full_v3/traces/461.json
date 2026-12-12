@@ -1,0 +1,1350 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "H",
+ "answer_before_round2": "H",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "H"
+ ],
+ "eliminated": {
+  "F": "Chain-link accessory",
+  "G": "Chain-link accessory"
+ },
+ "duel_p": {
+  "A>B": 0.0003353501604976031,
+  "A>C": 0.9999999397643012,
+  "A>D": 0.3775406687981454,
+  "A>E": 0.002472623255985034,
+  "A>H": 0.0007096705676012359,
+  "B>A": 0.9999832985801901,
+  "B>C": 0.9999999976644075,
+  "B>D": 0.9999724643024226,
+  "B>E": 0.02297736823741426,
+  "B>H": 0.010986941608476759,
+  "C>A": 0.0009110513864068748,
+  "C>B": 2.753570074587476e-05,
+  "C>D": 0.0002611902335692353,
+  "C>E": 3.535626292984803e-05,
+  "C>H": 1.3007129937246587e-05,
+  "D>A": 0.9706877712095655,
+  "D>B": 0.00043055713059979723,
+  "D>C": 0.9999952149043738,
+  "D>E": 0.005220124755327411,
+  "D>H": 0.0011695100636548068,
+  "E>A": 0.9999982396572084,
+  "E>B": 0.9999832985741941,
+  "E>C": 0.9999999976644075,
+  "E>D": 0.9999994956527724,
+  "E>H": 0.14804719991116141,
+  "H>A": 0.9999998724809267,
+  "H>B": 0.9999952149066478,
+  "H>C": 0.999999997938845,
+  "H>D": 0.9999991684719727,
+  "H>E": 0.8175744850834648
+ },
+ "duel_score": {
+  "A": 1.2047390096161168,
+  "B": 3.016574056960113,
+  "C": 0.0006264963886270514,
+  "D": 1.7998650953023194,
+  "E": 4.149874136932311,
+  "H": 4.828321204800512
+ },
+ "ranking": [
+  "H",
+  "E",
+  "B",
+  "D",
+  "A",
+  "C"
+ ],
+ "top_margin": 0.8347636425861517,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Object suspended by chains",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729550388
+     ],
+     [
+      "example 2",
+      0.029312260187727666
+     ],
+     [
+      "example 3",
+      0.0002034271150949603
+     ],
+     [
+      "example 4",
+      0.0758582382715083
+     ],
+     [
+      "example 5",
+      0.029312244104584263
+     ],
+     [
+      "example 6",
+      0.9999724643133513
+     ]
+    ],
+    "valid": false,
+    "support": 0.42685035596644205,
+    "option_p": null
+   },
+   {
+    "theory": "Chain-link accessory",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.6791788086233717
+     ],
+     [
+      "example 2",
+      0.9997388097013418
+     ],
+     [
+      "example 3",
+      0.9999646437435624
+     ],
+     [
+      "example 4",
+      0.9968273185014314
+     ],
+     [
+      "example 5",
+      0.9999038976108678
+     ],
+     [
+      "example 6",
+      0.962673118355604
+     ]
+    ],
+    "valid": true,
+    "support": 0.9918215575825615,
+    "option_p": {
+     "A": 0.8519528478226053,
+     "B": 0.994779876085132,
+     "C": 0.4378237041689534,
+     "D": 0.9999546021463308,
+     "E": 0.9820137967414105,
+     "F": 0.01406363680292609,
+     "G": 0.04742590873796597,
+     "H": 0.9706877815915408
+    }
+   },
+   {
+    "theory": "Person holding a chain",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.00020342704071303004
+     ],
+     [
+      "example 2",
+      0.00055277917894706
+     ],
+     [
+      "example 3",
+      5.043476477899436e-07
+     ],
+     [
+      "example 4",
+      0.9999546021466085
+     ],
+     [
+      "example 5",
+      0.0009110521766163935
+     ],
+     [
+      "example 6",
+      0.999447221443327
+     ]
+    ],
+    "valid": false,
+    "support": 0.40021381639724235,
+    "option_p": null
+   },
+   {
+    "theory": "Chain as structural element",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9890130621168802
+     ],
+     [
+      "example 2",
+      0.9947798757853826
+     ],
+     [
+      "example 3",
+      0.9984988179147466
+     ],
+     [
+      "example 4",
+      0.9626731281298752
+     ],
+     [
+      "example 5",
+      0.9990889489487753
+     ],
+     [
+      "example 6",
+      0.9997965729521551
+     ]
+    ],
+    "valid": true,
+    "support": 0.9962354555435879,
+    "option_p": {
+     "A": 0.9984988180563865,
+     "B": 0.9998766053784235,
+     "C": 0.9820137961039151,
+     "D": 0.9990889489728072,
+     "E": 0.9997965729530982,
+     "F": 0.9988304897917333,
+     "G": 0.8175745513113861,
+     "H": 0.9996646499603248
+    }
+   },
+   {
+    "theory": "Chains forming a suspension system",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9980732656863628
+     ],
+     [
+      "example 2",
+      0.0758583056700024
+     ],
+     [
+      "example 3",
+      0.00043055727985906645
+     ],
+     [
+      "example 4",
+      0.1824256283299745
+     ],
+     [
+      "example 5",
+      0.008577492317919854
+     ],
+     [
+      "example 6",
+      0.9990889490279906
+     ]
+    ],
+    "valid": false,
+    "support": 0.45280472820645007,
+    "option_p": null
+   },
+   {
+    "theory": "Object attached to a chain",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729574779
+     ],
+     [
+      "example 2",
+      0.9241418921946583
+     ],
+     [
+      "example 3",
+      0.11920295969500082
+     ],
+     [
+      "example 4",
+      0.8175745768679709
+     ],
+     [
+      "example 5",
+      0.994779876229234
+     ],
+     [
+      "example 6",
+      0.9990889489723443
+     ]
+    ],
+    "valid": true,
+    "support": 0.947076373444337,
+    "option_p": null
+   },
+   {
+    "theory": "Chain-link item in focus",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8519528631203087
+     ],
+     [
+      "example 2",
+      0.9995694430681804
+     ],
+     [
+      "example 3",
+      0.9999832985707322
+     ],
+     [
+      "example 4",
+      0.9994472214892752
+     ],
+     [
+      "example 5",
+      0.9998766053873819
+     ],
+     [
+      "example 6",
+      0.9859363742249007
+     ]
+    ],
+    "valid": true,
+    "support": 0.996962588548094,
+    "option_p": {
+     "A": 0.9890130589373883,
+     "B": 0.9980732657147718,
+     "C": 0.9947798740013916,
+     "D": 0.999954602150484,
+     "E": 0.9984988180852568,
+     "F": 0.43782357864859894,
+     "G": 0.8519528344556574,
+     "H": 0.9975273779565208
+    }
+   },
+   {
+    "theory": "Chain-based support structure",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9988304897829533
+     ],
+     [
+      "example 2",
+      0.01798622932185934
+     ],
+     [
+      "example 3",
+      0.2689415201971948
+     ],
+     [
+      "example 4",
+      0.9241418635863
+     ],
+     [
+      "example 5",
+      0.022977386949451038
+     ],
+     [
+      "example 6",
+      0.9999546021500845
+     ]
+    ],
+    "valid": false,
+    "support": 0.6429691725331967,
+    "option_p": null
+   },
+   {
+    "theory": "Chain-link item attached to a bag",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.001926735545654994
+     ],
+     [
+      "example 2",
+      0.9999546021473513
+     ],
+     [
+      "example 3",
+      2.1444958590436825e-05
+     ],
+     [
+      "example 4",
+      0.0009110518437034613
+     ],
+     [
+      "example 5",
+      0.9999724643128514
+     ],
+     [
+      "example 6",
+      0.00015843623449990024
+     ]
+    ],
+    "valid": false,
+    "support": 0.40058465801681226,
+    "option_p": null
+   },
+   {
+    "theory": "Chain-link item attached to a musical instrument",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9947798759103765
+     ],
+     [
+      "example 2",
+      2.7535687552932282e-05
+     ],
+     [
+      "example 3",
+      5.043476479127208e-07
+     ],
+     [
+      "example 4",
+      3.535625449440514e-05
+     ],
+     [
+      "example 5",
+      6.1441774926210976e-06
+     ],
+     [
+      "example 6",
+      1.0129987330060217e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.1989718084034493,
+    "option_p": null
+   },
+   {
+    "theory": "Chain-link item attached to a person",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0009110517362179723
+     ],
+     [
+      "example 2",
+      0.6224594752054389
+     ],
+     [
+      "example 3",
+      0.005220126976892545
+     ],
+     [
+      "example 4",
+      0.9995694430620278
+     ],
+     [
+      "example 5",
+      0.04742590562880319
+     ],
+     [
+      "example 6",
+      0.9980732656620601
+     ]
+    ],
+    "valid": false,
+    "support": 0.5345496433070445,
+    "option_p": null
+   },
+   {
+    "theory": "Chain-link item attached to a swing",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.017986225183605993
+     ],
+     [
+      "example 2",
+      0.04742593272333109
+     ],
+     [
+      "example 3",
+      1.0677029947046895e-06
+     ],
+     [
+      "example 4",
+      0.14804730013806933
+     ],
+     [
+      "example 5",
+      5.8291271367445796e-05
+     ],
+     [
+      "example 6",
+      0.9992903297376979
+     ]
+    ],
+    "valid": false,
+    "support": 0.24256161581081437,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Chain as structural element",
+     "Chain-link accessory"
+    ],
+    "P": {
+     "A": 0.018282783816231867,
+     "B": 0.2285219349721559,
+     "C": 0.0015154768778345507,
+     "D": 0.5104720141147874,
+     "E": 0.1356731480738799,
+     "F": 0.023120950880627177,
+     "G": 0.00012371800008784223,
+     "H": 0.08228997326439548
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Chain-link item in focus",
+     "Chain as structural element",
+     "Chain-link accessory"
+    ],
+    "P": {
+     "A": 0.014680983576117737,
+     "B": 0.16628977100587114,
+     "C": 0.006407886375173985,
+     "D": 0.6221222545058556,
+     "E": 0.10886381172565443,
+     "F": 0.015360800571060998,
+     "G": 0.0002452174650276362,
+     "H": 0.06602927477523843
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Chain-link item in focus",
+     "Chain as structural element",
+     "Chain-link accessory"
+    ],
+    "P": {
+     "A": 0.014680983576117737,
+     "B": 0.16628977100587114,
+     "C": 0.006407886375173985,
+     "D": 0.6221222545058556,
+     "E": 0.10886381172565443,
+     "F": 0.015360800571060998,
+     "G": 0.0002452174650276362,
+     "H": 0.06602927477523843
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.014680983576117737,
+   "B": 0.16628977100587114,
+   "C": 0.006407886375173985,
+   "D": 0.6221222545058556,
+   "E": 0.10886381172565443,
+   "F": 0.015360800571060998,
+   "G": 0.0002452174650276362,
+   "H": 0.06602927477523843
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 30,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1854,
+   "ct": 35,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1949,
+   "ct": 44,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

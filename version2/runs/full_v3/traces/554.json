@@ -1,0 +1,1335 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "G",
+ "answer_before_round2": "G",
+ "shortlist": [
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "eliminated": {
+  "A": "zigzagged arc with a straight line segment",
+  "B": "incomplete circle with zigzag break and L-shaped line",
+  "C": "incomplete circle with zigzag break and L-shaped line",
+  "H": "incomplete circle with a zigzag break"
+ },
+ "duel_p": {
+  "D>E": 9.610244793117456e-05,
+  "D>F": 0.0009110511035897662,
+  "D>G": 4.5397857470322915e-05,
+  "E>D": 0.9999999677581106,
+  "E>F": 0.999738809568893,
+  "E>G": 0.3208213138121609,
+  "F>D": 0.9999999827421847,
+  "F>E": 0.9525741248028791,
+  "F>G": 0.09534946232842247,
+  "G>D": 0.9999999715466594,
+  "G>E": 0.8807970826714614,
+  "G>F": 0.9998415637290169
+ },
+ "duel_score": {
+  "D": 0.000526314681018214,
+  "E": 1.7435463906084465,
+  "F": 1.5237160727359933,
+  "G": 2.732211221974542
+ },
+ "ranking": [
+  "G",
+  "E",
+  "F",
+  "D"
+ ],
+ "top_margin": 0.7799878844296503,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "L-shaped stroke with a broken circular arc",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9770226494870125
+     ],
+     [
+      "example 2",
+      0.7310589063329882
+     ],
+     [
+      "example 3",
+      0.9820138028968936
+     ],
+     [
+      "example 4",
+      0.9046506338040863
+     ],
+     [
+      "example 5",
+      0.9890130672980562
+     ],
+     [
+      "example 6",
+      0.5621767849580176
+     ]
+    ],
+    "valid": true,
+    "support": 0.9167518119638073,
+    "option_p": null
+   },
+   {
+    "theory": "zigzagged arc with a straight line segment",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9706878181473001
+     ],
+     [
+      "example 2",
+      0.9890130692384833
+     ],
+     [
+      "example 3",
+      0.8807971947626969
+     ],
+     [
+      "example 4",
+      0.9399134333143179
+     ],
+     [
+      "example 5",
+      0.9968273189907433
+     ],
+     [
+      "example 6",
+      0.9984988188543518
+     ]
+    ],
+    "valid": true,
+    "support": 0.9789880917090393,
+    "option_p": {
+     "A": 0.04742591564807001,
+     "B": 0.22270036636757132,
+     "C": 0.1480473923730225,
+     "D": 0.9241418964925374,
+     "E": 0.9975273793919879,
+     "F": 0.9914225250742164,
+     "G": 0.8519529864163222,
+     "H": 0.37754106136698407
+    }
+   },
+   {
+    "theory": "incomplete circle with a cornered line",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.994779887557659
+     ],
+     [
+      "example 2",
+      0.9933071618563958
+     ],
+     [
+      "example 3",
+      0.9706878134229451
+     ],
+     [
+      "example 4",
+      0.9820138263334339
+     ],
+     [
+      "example 5",
+      0.9980732680358061
+     ],
+     [
+      "example 6",
+      0.9914225244601789
+     ]
+    ],
+    "valid": true,
+    "support": 0.9919193336486947,
+    "option_p": {
+     "A": 0.7773000088348148,
+     "B": 0.3775409418698386,
+     "C": 0.6791790614402272,
+     "D": 0.9980732683490735,
+     "E": 0.9626731829077211,
+     "F": 0.7773002941039281,
+     "G": 0.9241419607072223,
+     "H": 0.8807972896265783
+    }
+   },
+   {
+    "theory": "curved path with a sharp turn",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9525742446807709
+     ],
+     [
+      "example 2",
+      0.9525742293402457
+     ],
+     [
+      "example 3",
+      0.9399134418255463
+     ],
+     [
+      "example 4",
+      0.9399134815054867
+     ],
+     [
+      "example 5",
+      0.22270057326866208
+     ],
+     [
+      "example 6",
+      0.9890130662665118
+     ]
+    ],
+    "valid": true,
+    "support": 0.9547976927237123,
+    "option_p": {
+     "A": 0.9241418703475719,
+     "B": 0.8519529636092047,
+     "C": 0.4378242081092592,
+     "D": 0.9859363890818389,
+     "E": 0.9241419906952874,
+     "F": 0.9706878304396382,
+     "G": 0.5621770310135212,
+     "H": 0.9046506896242662
+    }
+   },
+   {
+    "theory": "zigzagged arc with a single straight segment",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.6791790578377936
+     ],
+     [
+      "example 2",
+      0.9399134067563013
+     ],
+     [
+      "example 3",
+      0.3775410258738498
+     ],
+     [
+      "example 4",
+      0.5000004309524169
+     ],
+     [
+      "example 5",
+      0.9525741737138396
+     ],
+     [
+      "example 6",
+      0.9820138012268761
+     ]
+    ],
+    "valid": true,
+    "support": 0.8107361740974455,
+    "option_p": null
+   },
+   {
+    "theory": "incomplete circle with a zigzag break",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.998498819158324
+     ],
+     [
+      "example 2",
+      0.9914225214678265
+     ],
+     [
+      "example 3",
+      0.9770226460562235
+     ],
+     [
+      "example 4",
+      0.9820138074525343
+     ],
+     [
+      "example 5",
+      0.9996646503045622
+     ],
+     [
+      "example 6",
+      0.9994472217184589
+     ]
+    ],
+    "valid": true,
+    "support": 0.9942094040203411,
+    "option_p": {
+     "A": 0.9988304902399586,
+     "B": 0.777299995123215,
+     "C": 0.9947798782223397,
+     "D": 0.9770226559400562,
+     "E": 0.9859363859505857,
+     "F": 0.8519530572955204,
+     "G": 0.9820138032722623,
+     "H": 0.07585827256862178
+    }
+   },
+   {
+    "theory": "curved path with a wavy interruption",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9706878122162498
+     ],
+     [
+      "example 2",
+      0.9770226532335557
+     ],
+     [
+      "example 3",
+      0.22270039048033777
+     ],
+     [
+      "example 4",
+      0.5621769712263603
+     ],
+     [
+      "example 5",
+      0.9626731565819574
+     ],
+     [
+      "example 6",
+      0.9933071519998046
+     ]
+    ],
+    "valid": true,
+    "support": 0.8931735490515855,
+    "option_p": null
+   },
+   {
+    "theory": "arc with a sharp cornered extension",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8807972818502403
+     ],
+     [
+      "example 2",
+      0.8519531407938317
+     ],
+     [
+      "example 3",
+      0.6224598396714489
+     ],
+     [
+      "example 4",
+      0.9046507079672457
+     ],
+     [
+      "example 5",
+      0.2689418967983269
+     ],
+     [
+      "example 6",
+      0.8807971875758692
+     ]
+    ],
+    "valid": true,
+    "support": 0.8281316315717271,
+    "option_p": null
+   },
+   {
+    "theory": "incomplete circle with zigzag break and L-shaped line",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.998498819118124
+     ],
+     [
+      "example 2",
+      0.9975273787205694
+     ],
+     [
+      "example 3",
+      0.9914225220589628
+     ],
+     [
+      "example 4",
+      0.9968273195006281
+     ],
+     [
+      "example 5",
+      0.99984156391887
+     ],
+     [
+      "example 6",
+      0.9992903303116388
+     ]
+    ],
+    "valid": true,
+    "support": 0.9983970823139661,
+    "option_p": {
+     "A": 0.01406363328082281,
+     "B": 0.01798622894901605,
+     "C": 0.0031726870319296937,
+     "D": 0.9770226560394961,
+     "E": 0.9959298667964158,
+     "F": 0.924141964747436,
+     "G": 0.9859363789880519,
+     "H": 0.14804734104458458
+    }
+   },
+   {
+    "theory": "zigzagged arc with straight line attached at bottom",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.7310589264894106
+     ],
+     [
+      "example 2",
+      0.9770226464210421
+     ],
+     [
+      "example 3",
+      0.3208215778334152
+     ],
+     [
+      "example 4",
+      0.6224597176881866
+     ],
+     [
+      "example 5",
+      0.9241418793972412
+     ],
+     [
+      "example 6",
+      0.9890130677062428
+     ]
+    ],
+    "valid": true,
+    "support": 0.8487392475404247,
+    "option_p": null
+   },
+   {
+    "theory": "curved outline with triangular zigzag and cornered line",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9914225277520291
+     ],
+     [
+      "example 2",
+      0.9933071570467948
+     ],
+     [
+      "example 3",
+      0.22270051893011
+     ],
+     [
+      "example 4",
+      0.9890130732404023
+     ],
+     [
+      "example 5",
+      0.9626731546413886
+     ],
+     [
+      "example 6",
+      0.9975273788438245
+     ]
+    ],
+    "valid": true,
+    "support": 0.9867886583048879,
+    "option_p": null
+   },
+   {
+    "theory": "broken semicircle with angular stroke below",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.8175746955033794
+     ],
+     [
+      "example 2",
+      0.9525741787397243
+     ],
+     [
+      "example 3",
+      0.6224595596830512
+     ],
+     [
+      "example 4",
+      0.8175746697492452
+     ],
+     [
+      "example 5",
+      0.9968273182149983
+     ],
+     [
+      "example 6",
+      0.9980732668161771
+     ]
+    ],
+    "valid": true,
+    "support": 0.9165248258047048,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "incomplete circle with a cornered line",
+     "zigzagged arc with a straight line segment",
+     "curved path with a sharp turn"
+    ],
+    "P": {
+     "A": 0.02746191699506182,
+     "B": 0.012480615186819144,
+     "C": 0.00305686312333868,
+     "D": 0.47941671134496333,
+     "E": 0.2954026630913018,
+     "F": 0.14353093453145055,
+     "G": 0.013961078280843777,
+     "H": 0.024689217446220837
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "incomplete circle with a zigzag break",
+     "incomplete circle with a cornered line",
+     "zigzagged arc with a straight line segment"
+    ],
+    "P": {
+     "A": 0.24198970759431337,
+     "B": 0.0015085595688677316,
+     "C": 0.05488317307921769,
+     "D": 0.32566527433047043,
+     "E": 0.2732889182550371,
+     "F": 0.07196621950020232,
+     "G": 0.025944428074937145,
+     "H": 0.0047537195969543115
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "incomplete circle with zigzag break and L-shaped line",
+     "incomplete circle with a zigzag break",
+     "incomplete circle with a cornered line"
+    ],
+    "P": {
+     "A": 0.23438107447086648,
+     "B": 0.0013140824492581873,
+     "C": 0.05306451127689191,
+     "D": 0.3474964844405711,
+     "E": 0.2584082763384191,
+     "F": 0.014746033193352642,
+     "G": 0.08617259128955153,
+     "H": 0.0044169465410889746
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.23438107447086648,
+   "B": 0.0013140824492581873,
+   "C": 0.05306451127689191,
+   "D": 0.3474964844405711,
+   "E": 0.2584082763384191,
+   "F": 0.014746033193352642,
+   "G": 0.08617259128955153,
+   "H": 0.0044169465410889746
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 47,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2404,
+   "ct": 47,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2704,
+   "ct": 55,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

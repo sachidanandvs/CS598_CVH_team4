@@ -1,0 +1,293 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B",
+  "C"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "B>C": 0.8807970826714614,
+  "C>B": 0.014063627249862614
+ },
+ "duel_score": {
+  "B": 0.9333667277107994,
+  "C": 0.06663327228920063
+ },
+ "ranking": [
+  "B",
+  "C"
+ ],
+ "top_margin": 0.9333667277107994,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "The cube has a shiny, metallic surface with light reflections.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.00012339461912493261
+     ]
+    ],
+    "valid": false,
+    "support": 0.00012339461912493261,
+    "option_p": null
+   },
+   {
+    "theory": "A small black sphere is present next to the cube.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.03732688978946562
+     ]
+    ],
+    "valid": false,
+    "support": 0.03732688978946562,
+    "option_p": null
+   },
+   {
+    "theory": "The cube is rotated or tilted compared to its initial position.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.22270014057290535
+     ]
+    ],
+    "valid": false,
+    "support": 0.22270014057290535,
+    "option_p": null
+   },
+   {
+    "theory": "The cube is partially or fully obscured by another object.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.03732689007844155
+     ]
+    ],
+    "valid": false,
+    "support": 0.03732689007844155,
+    "option_p": null
+   },
+   {
+    "theory": "The cube has a matte, non-reflective surface.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9706877688488152
+     ]
+    ],
+    "valid": true,
+    "support": 0.9706877688488152,
+    "option_p": {
+     "A": 0.0031726830880362588,
+     "B": 0.9997965729594546,
+     "C": 0.9997965729611685,
+     "D": 0.9994472214784819
+    }
+   },
+   {
+    "theory": "The cube remains in its original position without any movement.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.14804720060912566
+     ]
+    ],
+    "valid": false,
+    "support": 0.14804720060912566,
+    "option_p": null
+   },
+   {
+    "theory": "The cube is fully visible and not partially cut off by the frame.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.4378235017702274
+     ]
+    ],
+    "valid": false,
+    "support": 0.4378235017702274,
+    "option_p": null
+   },
+   {
+    "theory": "The scene contains only the cube and no additional objects.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.11920291840954575
+     ]
+    ],
+    "valid": false,
+    "support": 0.11920291840954575,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "The cube has a matte, non-reflective surface."
+    ],
+    "P": {
+     "A": 2.734916416063237e-07,
+     "B": 0.4223186473827105,
+     "C": 0.42231865094165494,
+     "D": 0.155362428183993
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [
+     "The cube has a matte, non-reflective surface."
+    ],
+    "P": {
+     "A": 2.734916416063237e-07,
+     "B": 0.4223186473827105,
+     "C": 0.42231865094165494,
+     "D": 0.155362428183993
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 2.734916416063237e-07,
+   "B": 0.4223186473827105,
+   "C": 0.42231865094165494,
+   "D": 0.155362428183993
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 18538,
+   "ct": 57,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11325,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11324,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11325,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11324,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 18680,
+   "ct": 53,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11325,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11324,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11327,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11324,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13107,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13107,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13107,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13107,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 18773,
+   "ct": 59,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 14903,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 14903,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

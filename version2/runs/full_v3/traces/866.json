@@ -1,0 +1,325 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B",
+  "C"
+ ],
+ "eliminated": {
+  "A": "Replace every blue cell with a red cell in the exact same position.",
+  "D": "Recolor all blue cells red."
+ },
+ "duel_p": {
+  "B>C": 0.9999869928735322,
+  "C>B": 5.422218039589216e-06
+ },
+ "duel_score": {
+  "B": 0.9999907853277462,
+  "C": 9.214672253732292e-06
+ },
+ "ranking": [
+  "B",
+  "C"
+ ],
+ "top_margin": 0.9999907853277462,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Recolor all blue cells red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999785550413717
+     ],
+     [
+      "example 2",
+      0.9999998555019791
+     ],
+     [
+      "example 3",
+      0.9999999317439628
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999927807624379,
+    "option_p": {
+     "A": 0.26894142292731305,
+     "B": 0.8175744857012874,
+     "C": 0.9990889486416825,
+     "D": 0.029312232819775935
+    }
+   },
+   {
+    "theory": "Copy the pattern of blue cells to the output grid, but shift it down by one row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9992903296952014
+     ],
+     [
+      "example 2",
+      0.9997388096898341
+     ],
+     [
+      "example 3",
+      0.43782349916478
+     ]
+    ],
+    "valid": true,
+    "support": 0.8122842128499385,
+    "option_p": null
+   },
+   {
+    "theory": "Replace every blue cell with a red cell in the exact same position.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999993524054334
+     ],
+     [
+      "example 2",
+      0.9999999677581336
+     ],
+     [
+      "example 3",
+      0.9999999907625504
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999997703087059,
+    "option_p": {
+     "A": 0.047425873606656954,
+     "B": 0.9706877673186525,
+     "C": 0.9997965729534662,
+     "D": 7.484626298671529e-05
+    }
+   },
+   {
+    "theory": "Transform the input grid by changing the color of all non-white cells to red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997388096899206
+     ],
+     [
+      "example 2",
+      0.9999986290421394
+     ],
+     [
+      "example 3",
+      0.9999996072136593
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999123486485731,
+    "option_p": {
+     "A": 0.00857748526649136,
+     "B": 0.9046505378436854,
+     "C": 0.731058578663039,
+     "D": 2.1444958641248912e-05
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Replace every blue cell with a red cell in the exact same position.",
+     "Recolor all blue cells red.",
+     "Transform the input grid by changing the color of all non-white cells to red."
+    ],
+    "P": {
+     "A": 0.000350726978896522,
+     "B": 0.2624295543512772,
+     "C": 0.7372078442106027,
+     "D": 1.187445922365438e-05
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.000350726978896522,
+   "B": 0.2624295543512772,
+   "C": 0.7372078442106027,
+   "D": 1.187445922365438e-05
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 67,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 663,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 663,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 663,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2245,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2245,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2245,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2245,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

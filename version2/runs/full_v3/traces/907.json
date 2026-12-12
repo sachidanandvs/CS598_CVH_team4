@@ -1,0 +1,546 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C"
+ ],
+ "eliminated": {
+  "A": "Draw a red cross centered at the midpoint between the two red cells, with the arms extending to the edges of the grid, and fill the central rectangle formed by the cross with blue.",
+  "B": "Draw a red cross centered at the midpoint between the two red cells, with the arms extending to the edges of the grid, and fill the central rectangle formed by the cross with blue.",
+  "D": "Draw a red cross centered at the midpoint between the two red cells, with the arms extending to the edges of the grid, and fill the central rectangle formed by the cross with blue."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "C": 0.0
+ },
+ "ranking": [
+  "C"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Draw a red cross centered at the midpoint between the two red cells, with the arms extending to the edges of the grid, and fill the central rectangle formed by the cross with blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.97702263031273
+     ],
+     [
+      "example 2",
+      0.9859363735843206
+     ]
+    ],
+    "valid": true,
+    "support": 0.9814795019485253,
+    "option_p": {
+     "A": 0.0007096703054821899,
+     "B": 0.00522012565460103,
+     "C": 0.9046505381590338,
+     "D": 0.0005527785530343748
+    }
+   },
+   {
+    "theory": "For each red cell, extend horizontal and vertical lines to the grid boundaries; the overlapping region forms a blue rectangle, and the rest of the cross is red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.999290329695237
+     ],
+     [
+      "example 2",
+      0.9975273770573143
+     ]
+    ],
+    "valid": true,
+    "support": 0.9984088533762756,
+    "option_p": {
+     "A": 0.9933071487577861,
+     "B": 0.14804720068791655,
+     "C": 0.8519528013044991,
+     "D": 0.008577485275314043
+    }
+   },
+   {
+    "theory": "Create a red cross spanning the entire grid, centered between the two red input cells, and color the central overlapping area blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9046505377618114
+     ],
+     [
+      "example 2",
+      0.9820137881412169
+     ]
+    ],
+    "valid": true,
+    "support": 0.9433321629515141,
+    "option_p": null
+   },
+   {
+    "theory": "Connect the two red cells with a red cross that spans the grid, and color the central rectangle formed by the intersection blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729534348
+     ],
+     [
+      "example 2",
+      0.9997388096898386
+     ]
+    ],
+    "valid": true,
+    "support": 0.9997676913216367,
+    "option_p": {
+     "A": 0.9046505378416682,
+     "B": 0.22270013935808647,
+     "C": 0.989013058465736,
+     "D": 0.00857748526365394
+    }
+   },
+   {
+    "theory": "Color the cross formed by connecting the two red cells to the grid boundaries red, and color the central overlapping rectangle blue, but only if the cross arms are aligned with the grid and the central rectangle is exactly 3 cells wide and 3 cells tall.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9399133513607095
+     ],
+     [
+      "example 2",
+      0.970687770767182
+     ]
+    ],
+    "valid": true,
+    "support": 0.9553005610639458,
+    "option_p": null
+   },
+   {
+    "theory": "The output must have the central blue rectangle exactly 3x3, and the surrounding red areas must be exactly 1 cell wide on all sides of the blue rectangle, extending to the grid edges.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0019267342953229758
+     ],
+     [
+      "example 2",
+      0.0600866504785845
+     ]
+    ],
+    "valid": false,
+    "support": 0.031006692386953735,
+    "option_p": null
+   },
+   {
+    "theory": "The blue region must be a 3x3 square, and the red region must form a cross that touches the top, bottom, left, and right edges of the grid, with no gaps in the red arms.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.09534946267198544
+     ],
+     [
+      "example 2",
+      0.8175744856945041
+     ]
+    ],
+    "valid": false,
+    "support": 0.45646197418324475,
+    "option_p": null
+   },
+   {
+    "theory": "Only if the red cells are positioned such that the cross arms extend to the grid edges and the central blue rectangle is 3x3, then color the arms red and the center blue; otherwise, the output is invalid.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      2.7535687820499866e-05
+     ],
+     [
+      "example 2",
+      1.3007123813314298e-05
+     ]
+    ],
+    "valid": false,
+    "support": 2.0271405816907083e-05,
+    "option_p": null
+   },
+   {
+    "theory": "The red cells must be exactly 3 rows apart vertically, and the output must have a 3x3 blue center with red arms extending to the grid edges, colored red.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0005527785557686073
+     ],
+     [
+      "example 2",
+      0.0004305570947411225
+     ]
+    ],
+    "valid": false,
+    "support": 0.0004916678252548649,
+    "option_p": null
+   },
+   {
+    "theory": "The output must have a 3x3 blue center and red arms extending to the grid edges, and the red arms must be exactly 1 cell wide and aligned with the vertical and horizontal grid lines.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.00522012565653712
+     ],
+     [
+      "example 2",
+      0.0040701378022393484
+     ]
+    ],
+    "valid": false,
+    "support": 0.004645131729388234,
+    "option_p": null
+   },
+   {
+    "theory": "Only if the red cells are positioned to form a 3x3 blue center with red arms extending to the grid edges, and the red arms must be exactly 1 cell wide, then the output is valid.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      3.7266388397881963e-06
+     ],
+     [
+      "example 2",
+      2.902311985131805e-06
+     ]
+    ],
+    "valid": false,
+    "support": 3.3144754124600007e-06,
+    "option_p": null
+   },
+   {
+    "theory": "The blue region must be a 3x3 square centered between the two red cells, and the red arms must extend from the red cells to the grid boundaries, forming a cross with no gaps, and must be exactly 1 cell wide.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.047425873092390505
+     ],
+     [
+      "example 2",
+      0.1192029286192168
+     ]
+    ],
+    "valid": false,
+    "support": 0.08331440085580366,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Connect the two red cells with a red cross that spans the grid, and color the central rectangle formed by the intersection blue.",
+     "For each red cell, extend horizontal and vertical lines to the grid boundaries; the overlapping region forms a blue rectangle, and the rest of the cross is red.",
+     "Draw a red cross centered at the midpoint between the two red cells, with the arms extending to the edges of the grid, and fill the central rectangle formed by the cross with blue."
+    ],
+    "P": {
+     "A": 0.3613959780485364,
+     "B": 0.0015463371488599047,
+     "C": 0.6369903972110571,
+     "D": 6.728759154650695e-05
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Connect the two red cells with a red cross that spans the grid, and color the central rectangle formed by the intersection blue.",
+     "For each red cell, extend horizontal and vertical lines to the grid boundaries; the overlapping region forms a blue rectangle, and the rest of the cross is red.",
+     "Draw a red cross centered at the midpoint between the two red cells, with the arms extending to the edges of the grid, and fill the central rectangle formed by the cross with blue."
+    ],
+    "P": {
+     "A": 0.3613959780485364,
+     "B": 0.0015463371488599047,
+     "C": 0.6369903972110571,
+     "D": 6.728759154650695e-05
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Connect the two red cells with a red cross that spans the grid, and color the central rectangle formed by the intersection blue.",
+     "For each red cell, extend horizontal and vertical lines to the grid boundaries; the overlapping region forms a blue rectangle, and the rest of the cross is red.",
+     "Draw a red cross centered at the midpoint between the two red cells, with the arms extending to the edges of the grid, and fill the central rectangle formed by the cross with blue."
+    ],
+    "P": {
+     "A": 0.3613959780485364,
+     "B": 0.0015463371488599047,
+     "C": 0.6369903972110571,
+     "D": 6.728759154650695e-05
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.3613959780485364,
+   "B": 0.0015463371488599047,
+   "C": 0.6369903972110571,
+   "D": 6.728759154650695e-05
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1347,
+   "ct": 130,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 693,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 693,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1646,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1646,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1646,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1646,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2168,
+   "ct": 191,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 707,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 707,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 696,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 696,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 701,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 701,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2350,
+   "ct": 180,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 697,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 697,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 699,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 699,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

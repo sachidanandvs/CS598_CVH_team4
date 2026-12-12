@@ -1,0 +1,325 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B",
+  "C"
+ ],
+ "eliminated": {
+  "A": "Fill all cells except those in the second and fourth rows with blue.",
+  "D": "Fill all cells except those in the second and fourth rows with blue."
+ },
+ "duel_p": {
+  "B>C": 0.9999999881388912,
+  "C>B": 0.00020342690209876452
+ },
+ "duel_score": {
+  "B": 0.9998982806183963,
+  "C": 0.00010171938160374872
+ },
+ "ranking": [
+  "B",
+  "C"
+ ],
+ "top_margin": 0.9998982806183963,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Fill all cells except those in the second and fourth rows with blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9995694429073293
+     ],
+     [
+      "example 2",
+      0.9980732657062098
+     ],
+     [
+      "example 3",
+      0.9914225147451795
+     ]
+    ],
+    "valid": true,
+    "support": 0.9963550744529063,
+    "option_p": {
+     "A": 0.09534946243683262,
+     "B": 0.9399133496889436,
+     "C": 0.2227001391357065,
+     "D": 0.017986211889681324
+    }
+   },
+   {
+    "theory": "Color all cells blue except those in the even-numbered rows.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9890130584254755
+     ],
+     [
+      "example 2",
+      0.9399133496277043
+     ],
+     [
+      "example 3",
+      0.5000000000602386
+     ]
+    ],
+    "valid": true,
+    "support": 0.8096421360378061,
+    "option_p": null
+   },
+   {
+    "theory": "Set all cells to blue, then leave every second cell in each row white, starting from the second cell.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999724643121807
+     ],
+     [
+      "example 2",
+      0.9999724643121798
+     ],
+     [
+      "example 3",
+      0.9999785550413597
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999744945552401,
+    "option_p": {
+     "A": 0.9241418268333009,
+     "B": 0.9995694429075628,
+     "C": 0.9890130584355521,
+     "D": 0.6224593313834063
+    }
+   },
+   {
+    "theory": "Color the entire grid blue, then make every cell in the even rows white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997388096898484
+     ],
+     [
+      "example 2",
+      0.9995694429073175
+     ],
+     [
+      "example 3",
+      0.9914225147462454
+     ]
+    ],
+    "valid": true,
+    "support": 0.996910255781137,
+    "option_p": {
+     "A": 0.9626731105639853,
+     "B": 0.9706877673068797,
+     "C": 0.9859363736016173,
+     "D": 0.9046505377595218
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Set all cells to blue, then leave every second cell in each row white, starting from the second cell.",
+     "Color the entire grid blue, then make every cell in the even rows white.",
+     "Fill all cells except those in the second and fourth rows with blue."
+    ],
+    "P": {
+     "A": 0.06567642454071954,
+     "B": 0.7245435393549731,
+     "C": 0.18643457844615205,
+     "D": 0.023345457658155284
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.06567642454071954,
+   "B": 0.7245435393549731,
+   "C": 0.18643457844615205,
+   "D": 0.023345457658155284
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 76,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2260,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2260,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2260,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2260,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

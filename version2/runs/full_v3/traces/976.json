@@ -1,0 +1,364 @@
+{
+ "family": "kiva",
+ "mode": "theories_tied_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "B": 0.0
+ },
+ "ranking": [
+  "B"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "rotated 180 degrees",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.4378235134397199
+     ]
+    ],
+    "valid": false,
+    "support": 0.4378235134397199,
+    "option_p": null
+   },
+   {
+    "theory": "flipped vertically",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.26894142847338415
+     ]
+    ],
+    "valid": false,
+    "support": 0.26894142847338415,
+    "option_p": null
+   },
+   {
+    "theory": "reflected over a vertical axis",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.1480472008895085
+     ]
+    ],
+    "valid": false,
+    "support": 0.1480472008895085,
+    "option_p": null
+   },
+   {
+    "theory": "inverted orientation",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.182425524895395
+     ]
+    ],
+    "valid": false,
+    "support": 0.182425524895395,
+    "option_p": null
+   },
+   {
+    "theory": "rotated 90 degrees clockwise",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.07585817502133324
+     ]
+    ],
+    "valid": false,
+    "support": 0.07585817502133324,
+    "option_p": null
+   },
+   {
+    "theory": "flipped horizontally",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.022977373464041297
+     ]
+    ],
+    "valid": false,
+    "support": 0.022977373464041297,
+    "option_p": null
+   },
+   {
+    "theory": "reflected over a horizontal axis",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.0052201258180917
+     ]
+    ],
+    "valid": false,
+    "support": 0.0052201258180917,
+    "option_p": null
+   },
+   {
+    "theory": "rotated 270 degrees clockwise",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.5000000055596238
+     ]
+    ],
+    "valid": true,
+    "support": 0.5000000055596238,
+    "option_p": {
+     "A": 0.777299863134608,
+     "B": 0.9241418282698252,
+     "C": 0.777299875567319
+    }
+   },
+   {
+    "theory": "rotated 90 degrees counterclockwise",
+    "round": 3,
+    "checks": [
+     [
+      "the example",
+      0.029312233914330195
+     ]
+    ],
+    "valid": false,
+    "support": 0.029312233914330195,
+    "option_p": null
+   },
+   {
+    "theory": "translated 180 degrees",
+    "round": 3,
+    "checks": [
+     [
+      "the example",
+      0.0140636278155005
+     ]
+    ],
+    "valid": false,
+    "support": 0.0140636278155005,
+    "option_p": null
+   },
+   {
+    "theory": "reflected over a diagonal axis",
+    "round": 3,
+    "checks": [
+     [
+      "the example",
+      0.022977373728062075
+     ]
+    ],
+    "valid": false,
+    "support": 0.022977373728062075,
+    "option_p": null
+   },
+   {
+    "theory": "rotated 270 degrees counterclockwise",
+    "round": 3,
+    "checks": [
+     [
+      "the example",
+      0.6791786979260518
+     ]
+    ],
+    "valid": true,
+    "support": 0.6791786979260518,
+    "option_p": {
+     "A": 0.6791787161361718,
+     "B": 0.9241418282352639,
+     "C": 0.7310585843035006
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "rotated 270 degrees clockwise"
+    ],
+    "P": {
+     "A": 0.18213796964559104,
+     "B": 0.6357240476273258,
+     "C": 0.1821379827270831
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "rotated 270 degrees counterclockwise",
+     "rotated 270 degrees clockwise"
+    ],
+    "P": {
+     "A": 0.14113748270977095,
+     "B": 0.692635204205139,
+     "C": 0.1662273130850901
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.14113748270977095,
+   "B": 0.692635204205139,
+   "C": 0.1662273130850901
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 244,
+   "ct": 34,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 182,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 178,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 181,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 178,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 359,
+   "ct": 39,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 182,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 178,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 181,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 183,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 191,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 191,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 191,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 428,
+   "ct": 48,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 185,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 182,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 181,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 186,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 194,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

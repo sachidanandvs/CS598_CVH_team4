@@ -1,0 +1,398 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.7772998611746911,
+  "A>C": 0.1824255304737224,
+  "A>D": 0.2689414213699951,
+  "B>A": 0.731058584489497,
+  "B>C": 0.4378234991142019,
+  "B>D": 0.3208213073183839,
+  "C>A": 0.6791787121629466,
+  "C>B": 0.7772998611746912,
+  "C>D": 0.6224593312018546,
+  "D>A": 0.6791787056691698,
+  "D>B": 0.6791786926816161,
+  "D>C": 0.6791787056691698
+ },
+ "duel_score": {
+  "A": 1.0696254053483976,
+  "B": 1.127962487945542,
+  "C": 1.8897550846411992,
+  "D": 1.912657022064861
+ },
+ "ranking": [
+  "D",
+  "C",
+  "B",
+  "A"
+ ],
+ "top_margin": 0.5283596872336576,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Fill all white regions with the surrounding color pattern.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9046505376879089
+     ],
+     [
+      "example 2",
+      0.8807970826988079
+     ],
+     [
+      "example 3",
+      0.9968273169309889
+     ]
+    ],
+    "valid": true,
+    "support": 0.9274249791059019,
+    "option_p": {
+     "A": 0.9914225147482946,
+     "B": 0.9525741265160077,
+     "C": 0.9241418268236935,
+     "D": 0.6224593313996426
+    }
+   },
+   {
+    "theory": "Replace every white cell with the color of the cell directly above it.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9820137881312755
+     ],
+     [
+      "example 2",
+      0.9706877672895576
+     ],
+     [
+      "example 3",
+      0.985936373577197
+     ]
+    ],
+    "valid": true,
+    "support": 0.9795459763326767,
+    "option_p": {
+     "A": 0.9947798743660192,
+     "B": 0.9706877673111276,
+     "C": 0.9241418268509106,
+     "D": 0.7310585788131131
+    }
+   },
+   {
+    "theory": "Invert the colors of all white cells to match the nearest non-white neighbor.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9859363735777278
+     ],
+     [
+      "example 2",
+      0.970687767289886
+     ],
+     [
+      "example 3",
+      0.9947798743646603
+     ]
+    ],
+    "valid": true,
+    "support": 0.9838013384107581,
+    "option_p": {
+     "A": 0.9933071487406266,
+     "B": 0.962673110554762,
+     "C": 0.9399133496855722,
+     "D": 0.6224593314643443
+    }
+   },
+   {
+    "theory": "Remove all white cells and replace them with the average color of their adjacent non-white neighbors.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.7772998612359188
+     ],
+     [
+      "example 2",
+      0.7310585786596027
+     ],
+     [
+      "example 3",
+      0.6791786927255066
+     ]
+    ],
+    "valid": true,
+    "support": 0.7291790442070093,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Invert the colors of all white cells to match the nearest non-white neighbor.",
+     "Replace every white cell with the color of the cell directly above it.",
+     "Fill all white regions with the surrounding color pattern."
+    ],
+    "P": {
+     "A": 0.7829977150788041,
+     "B": 0.13606459535099535,
+     "C": 0.0706634875764259,
+     "D": 0.01027420199377459
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.7829977150788041,
+   "B": 0.13606459535099535,
+   "C": 0.0706634875764259,
+   "D": 0.01027420199377459
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 69,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2248,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2248,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2248,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2248,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

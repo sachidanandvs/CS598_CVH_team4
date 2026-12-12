@@ -1,0 +1,455 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "G",
+ "answer_before_round2": "G",
+ "shortlist": [
+  "F",
+  "G",
+  "H"
+ ],
+ "eliminated": {
+  "A": "A geometric triangle with a circular element inside",
+  "B": "A geometric triangle with a circular element inside",
+  "C": "A geometric triangle with a circular element inside",
+  "D": "A geometric triangle with a circular element inside",
+  "E": "A geometric triangle with a circular element inside"
+ },
+ "duel_p": {
+  "F>G": 0.000261190236905482,
+  "F>H": 0.0758581847220642,
+  "G>F": 0.9999952149043705,
+  "G>H": 0.9999977396751674,
+  "H>F": 0.004070137389342826,
+  "H>G": 7.4846252741203e-05
+ },
+ "duel_score": {
+  "F": 0.5360270113326282,
+  "G": 1.9998284590449456,
+  "H": 0.4641445296224262
+ },
+ "ranking": [
+  "G",
+  "F",
+  "H"
+ ],
+ "top_margin": 0.9998670123337325,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "A triangle framing a sphere",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.5000001421622795
+     ],
+     [
+      "example 2",
+      0.0011695129752248802
+     ],
+     [
+      "example 3",
+      0.999925153813379
+     ],
+     [
+      "example 4",
+      0.0005527789959853885
+     ],
+     [
+      "example 5",
+      0.9999417087286555
+     ],
+     [
+      "example 6",
+      0.7310587129450233
+     ]
+    ],
+    "valid": false,
+    "support": 0.6464190461249124,
+    "option_p": null
+   },
+   {
+    "theory": "A triangular frame enclosing a round object",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9959298641066914
+     ],
+     [
+      "example 2",
+      0.00048785806272369535
+     ],
+     [
+      "example 3",
+      0.9999417087270062
+     ],
+     [
+      "example 4",
+      0.07585823830835094
+     ],
+     [
+      "example 5",
+      0.9999724643137999
+     ],
+     [
+      "example 6",
+      0.5000001384564176
+     ]
+    ],
+    "valid": false,
+    "support": 0.7143404827824532,
+    "option_p": null
+   },
+   {
+    "theory": "A geometric triangle with a circular element inside",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999921107360411
+     ],
+     [
+      "example 2",
+      8.481104522889237e-05
+     ],
+     [
+      "example 3",
+      0.9999417087313769
+     ],
+     [
+      "example 4",
+      0.6224596043025278
+     ],
+     [
+      "example 5",
+      0.9998766055060091
+     ],
+     [
+      "example 6",
+      0.37754095957728645
+     ]
+    ],
+    "valid": true,
+    "support": 0.7999621977706483,
+    "option_p": {
+     "A": 2.6995784085035016e-07,
+     "B": 0.0024726238348045234,
+     "C": 3.9278633898355106e-07,
+     "D": 2.9023119553694237e-06,
+     "E": 0.010986974959964035,
+     "F": 0.6224595495336459,
+     "G": 0.9999599363080969,
+     "H": 0.777300077475456
+    }
+   },
+   {
+    "theory": "A triangular structure containing a ball",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.00020342704105252184
+     ],
+     [
+      "example 2",
+      2.7535690040634797e-05
+     ],
+     [
+      "example 3",
+      0.9998415638990665
+     ],
+     [
+      "example 4",
+      0.0019267367189219429
+     ],
+     [
+      "example 5",
+      0.999954602148439
+     ],
+     [
+      "example 6",
+      0.2689416002691948
+     ]
+    ],
+    "valid": false,
+    "support": 0.454173586015335,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "A geometric triangle with a circular element inside"
+    ],
+    "P": {
+     "A": 9.996848450900299e-09,
+     "B": 2.4777238699017323e-07,
+     "C": 9.996848450900299e-09,
+     "D": 9.996848450900299e-09,
+     "E": 1.1104417971825014e-06,
+     "F": 0.00016480383790503723,
+     "G": 0.9994849181179704,
+     "H": 0.00034888983939504253
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 9.996848450900299e-09,
+   "B": 2.4777238699017323e-07,
+   "C": 9.996848450900299e-09,
+   "D": 9.996848450900299e-09,
+   "E": 1.1104417971825014e-06,
+   "F": 0.00016480383790503723,
+   "G": 0.9994849181179704,
+   "H": 0.00034888983939504253
+  },
+  "loop_answer": "G",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 41,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

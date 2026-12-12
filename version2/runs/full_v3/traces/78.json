@@ -1,0 +1,408 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A"
+ ],
+ "eliminated": {
+  "B": "a rider airborne on a motorcycle",
+  "C": "a rider airborne on a motorcycle",
+  "D": "a rider airborne on a motorcycle",
+  "E": "a rider airborne on a motorcycle",
+  "F": "a rider airborne on a motorcycle",
+  "G": "a rider airborne on a motorcycle",
+  "H": "a rider airborne on a motorcycle"
+ },
+ "duel_p": {},
+ "duel_score": {
+  "A": 0.0
+ },
+ "ranking": [
+  "A"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a rider performing a wheelie on a motorcycle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.999841563908549
+     ],
+     [
+      "example 2",
+      0.9994472221416125
+     ],
+     [
+      "example 3",
+      0.9859363840650197
+     ],
+     [
+      "example 4",
+      0.0015011840805626646
+     ],
+     [
+      "example 5",
+      0.00012339462064966708
+     ],
+     [
+      "example 6",
+      0.1192029881067191
+     ]
+    ],
+    "valid": false,
+    "support": 0.6211858684604926,
+    "option_p": null
+   },
+   {
+    "theory": "a rider airborne on a motorcycle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9626731571105238
+     ],
+     [
+      "example 2",
+      0.9997388099705559
+     ],
+     [
+      "example 3",
+      0.9241419012439008
+     ],
+     [
+      "example 4",
+      0.9999810748555298
+     ],
+     [
+      "example 5",
+      0.9997388099475576
+     ],
+     [
+      "example 6",
+      0.9999945777825453
+     ]
+    ],
+    "valid": true,
+    "support": 0.9924252859333424,
+    "option_p": {
+     "A": 0.999738809713342,
+     "B": 9.931194451696093e-08,
+     "C": 3.927863393149167e-07,
+     "D": 3.7266387310161864e-06,
+     "E": 2.699578378158153e-07,
+     "F": 0.006692859729144467,
+     "G": 4.539785046944779e-05,
+     "H": 2.260325095684027e-06
+    }
+   },
+   {
+    "theory": "a rider executing a stunt on a dirt bike",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      8.481104527351481e-05
+     ],
+     [
+      "example 2",
+      0.991422522926486
+     ],
+     [
+      "example 3",
+      1.1478767828293779e-05
+     ],
+     [
+      "example 4",
+      0.9999646437472823
+     ],
+     [
+      "example 5",
+      0.9997965731583658
+     ],
+     [
+      "example 6",
+      0.9999945777823833
+     ]
+    ],
+    "valid": false,
+    "support": 0.7982526257319582,
+    "option_p": null
+   },
+   {
+    "theory": "a rider mid-air on a motocross bike",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0031726865370163824
+     ],
+     [
+      "example 2",
+      0.9046506614947369
+     ],
+     [
+      "example 3",
+      0.000911052187034973
+     ],
+     [
+      "example 4",
+      0.9999930377477602
+     ],
+     [
+      "example 5",
+      0.9997388097186208
+     ],
+     [
+      "example 6",
+      0.9999984465027886
+     ]
+    ],
+    "valid": false,
+    "support": 0.7815107284001845,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "a rider airborne on a motorcycle"
+    ],
+    "P": {
+     "A": 0.9999980828844585,
+     "B": 2.6128415239951117e-08,
+     "C": 2.6128415239951117e-08,
+     "D": 2.6128415239951117e-08,
+     "E": 2.6128415239951117e-08,
+     "F": 1.7603450501356395e-06,
+     "G": 2.6128415239951117e-08,
+     "H": 2.6128415239951117e-08
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.9999980828844585,
+   "B": 2.6128415239951117e-08,
+   "C": 2.6128415239951117e-08,
+   "D": 2.6128415239951117e-08,
+   "E": 2.6128415239951117e-08,
+   "F": 1.7603450501356395e-06,
+   "G": 2.6128415239951117e-08,
+   "H": 2.6128415239951117e-08
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 2479,
+   "ct": 49,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 160,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 112,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 784,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 950,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 170,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 363,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 157,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 781,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 947,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 167,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 360,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 160,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 112,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 784,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 950,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 170,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 363,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 161,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 113,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 785,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 951,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 171,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 364,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 487,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 275,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 114,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 103,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 125,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 114,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

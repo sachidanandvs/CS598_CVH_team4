@@ -1,0 +1,560 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.679178686187839,
+  "A>C": 0.07585817584273653,
+  "A>D": 0.11920292515117027,
+  "B>A": 0.017986210652978007,
+  "B>C": 0.07585817532042317,
+  "B>D": 0.008577485199875083,
+  "C>A": 0.04742587418734382,
+  "C>B": 0.5621765008857982,
+  "C>D": 0.04742587317756678,
+  "D>A": 0.07585817949893016,
+  "D>B": 0.1192029235866439,
+  "D>C": 0.1824255304737224
+ },
+ "duel_score": {
+  "A": 1.866484761421247,
+  "B": 0.8709318802564976,
+  "C": 1.6614431833069134,
+  "D": 1.6011401750153422
+ },
+ "ranking": [
+  "A",
+  "C",
+  "D",
+  "B"
+ ],
+ "top_margin": 0.5142161508276963,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Fill the entire grid with the color of the most frequent color in the input grid, except for the original colored cells which remain unchanged.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.037326889505606
+     ],
+     [
+      "example 2",
+      0.43782349920727115
+     ],
+     [
+      "example 3",
+      0.43782349917693025
+     ]
+    ],
+    "valid": false,
+    "support": 0.3043246292966025,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, draw a vertical line of the same color extending from that cell to the top edge of the grid, and a horizontal line extending to the left edge of the grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0011695103019236032
+     ],
+     [
+      "example 2",
+      0.0015011819965751968
+     ],
+     [
+      "example 3",
+      0.003172683073325223
+     ]
+    ],
+    "valid": false,
+    "support": 0.0019477917906080076,
+    "option_p": null
+   },
+   {
+    "theory": "Replace every empty cell with the color of the cell directly above it, if it exists; otherwise, use the color of the cell to the left, if it exists; otherwise, leave it empty.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.01798621189266707
+     ],
+     [
+      "example 2",
+      0.008577485269809504
+     ],
+     [
+      "example 3",
+      0.022977372450363673
+     ]
+    ],
+    "valid": false,
+    "support": 0.016513689870946747,
+    "option_p": null
+   },
+   {
+    "theory": "Create a vertical bar of each color from the input, starting from the top of the grid, and extend it downward to fill the entire column, preserving the original color's position in the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.22270013914302045
+     ],
+     [
+      "example 2",
+      0.377540669171806
+     ],
+     [
+      "example 3",
+      0.26894142171800706
+     ]
+    ],
+    "valid": false,
+    "support": 0.28972741001094454,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, draw a horizontal bar of that color extending from the cell to the right edge of the grid, and a vertical bar extending from the cell to the top edge of the grid, filling the entire row and column respectively with that color.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.00857748526223406
+     ],
+     [
+      "example 2",
+      0.008577485260727716
+     ],
+     [
+      "example 3",
+      0.02931223273066634
+     ]
+    ],
+    "valid": false,
+    "support": 0.015489067751209373,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, fill the entire row and entire column containing that cell with the same color, preserving the original cell's position.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9046505376809502
+     ],
+     [
+      "example 2",
+      0.6224593312444131
+     ],
+     [
+      "example 3",
+      0.8807970826875646
+     ]
+    ],
+    "valid": true,
+    "support": 0.8026356505376425,
+    "option_p": {
+     "A": 0.8175744851642519,
+     "B": 0.9241418268387785,
+     "C": 0.9706877673022978,
+     "D": 0.6791786930029821
+    }
+   },
+   {
+    "theory": "For each colored cell in the input, draw a full horizontal line of that color across its row and a full vertical line of that color down its column, covering the entire row and column respectively.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8519528001113746
+     ],
+     [
+      "example 2",
+      0.7772998612135393
+     ],
+     [
+      "example 3",
+      0.8175744851118587
+     ]
+    ],
+    "valid": true,
+    "support": 0.8156090488122576,
+    "option_p": {
+     "A": 0.9046505377368668,
+     "B": 0.9626731105447064,
+     "C": 0.9770226275972477,
+     "D": 0.7772998614268691
+    }
+   },
+   {
+    "theory": "For each colored cell in the input, the entire row and entire column of that cell are filled with the color of that cell, with the original cell remaining unchanged.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.07585817324277302
+     ],
+     [
+      "example 2",
+      0.029312232719909563
+     ],
+     [
+      "example 3",
+      0.14804719993547266
+     ]
+    ],
+    "valid": false,
+    "support": 0.08440586863271841,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "For each colored cell in the input, draw a full horizontal line of that color across its row and a full vertical line of that color down its column, covering the entire row and column respectively.",
+     "For each colored cell in the input, fill the entire row and entire column containing that cell with the same color, preserving the original cell's position."
+    ],
+    "P": {
+     "A": 0.10202882541880737,
+     "B": 0.27734309177047634,
+     "C": 0.5787284063797618,
+     "D": 0.04189967643095443
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [
+     "For each colored cell in the input, draw a full horizontal line of that color across its row and a full vertical line of that color down its column, covering the entire row and column respectively.",
+     "For each colored cell in the input, fill the entire row and entire column containing that cell with the same color, preserving the original cell's position."
+    ],
+    "P": {
+     "A": 0.10202882541880737,
+     "B": 0.27734309177047634,
+     "C": 0.5787284063797618,
+     "D": 0.04189967643095443
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.10202882541880737,
+   "B": 0.27734309177047634,
+   "C": 0.5787284063797618,
+   "D": 0.04189967643095443
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 158,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 719,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 647,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 733,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 697,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 660,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 696,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 731,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 659,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2250,
+   "ct": 167,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 746,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 722,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 731,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 659,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 725,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 653,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2481,
+   "ct": 154,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2596,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,1335 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "E",
+ "answer_before_round2": "E",
+ "shortlist": [
+  "A",
+  "C",
+  "D",
+  "E",
+  "G"
+ ],
+ "eliminated": {
+  "B": "Wayfinding signs with directional arrows",
+  "F": "Wayfinding signs with directional arrows",
+  "H": "Wayfinding signs with directional arrows"
+ },
+ "duel_p": {
+  "A>C": 0.00857748559586935,
+  "A>D": 0.004070138569087536,
+  "A>E": 0.004070136753224619,
+  "A>G": 0.0040701379084304564,
+  "C>A": 0.9999952149060908,
+  "C>D": 0.11920292828022307,
+  "C>E": 0.679178699175393,
+  "C>G": 0.9626731162701729,
+  "D>A": 0.9999977396759757,
+  "D>C": 0.3775406687981454,
+  "D>E": 0.9770226281246559,
+  "D>G": 0.92414182206801,
+  "E>A": 0.9999996533673385,
+  "E>C": 0.9968273166486941,
+  "E>D": 0.9968273170897702,
+  "E>G": 0.9999898700042799,
+  "G>A": 0.999738809647177,
+  "G>C": 0.2689414213699951,
+  "G>D": 0.22270013882530884,
+  "G>E": 0.3775406687981454
+ },
+ "duel_score": {
+  "A": 0.01052824061501495,
+  "C": 2.5545815331095882,
+  "D": 2.9679511679511985,
+  "E": 2.9779160121293318,
+  "G": 1.4890230461948668
+ },
+ "ranking": [
+  "E",
+  "D",
+  "C",
+  "G",
+  "A"
+ ],
+ "top_margin": 0.5099023444825571,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Directional signage with arrows",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999898700128897
+     ],
+     [
+      "example 2",
+      0.9996646499968432
+     ],
+     [
+      "example 3",
+      0.9975273780409877
+     ],
+     [
+      "example 4",
+      0.9933071488653806
+     ],
+     [
+      "example 5",
+      0.9914225200558513
+     ],
+     [
+      "example 6",
+      0.9968273183265824
+     ]
+    ],
+    "valid": true,
+    "support": 0.9974632730485368,
+    "option_p": {
+     "A": 0.9998766053850037,
+     "B": 0.37754080282245417,
+     "C": 0.9999785550623707,
+     "D": 0.999925153808161,
+     "E": 0.9992903297159323,
+     "F": 0.437823646519896,
+     "G": 0.997527378074502,
+     "H": 0.4378236664237867
+    }
+   },
+   {
+    "theory": "Crossroads with directional arrows",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999546021459178
+     ],
+     [
+      "example 2",
+      0.9980732658285446
+     ],
+     [
+      "example 3",
+      0.9959298636492385
+     ],
+     [
+      "example 4",
+      0.0474258898981376
+     ],
+     [
+      "example 5",
+      0.0007096706835562907
+     ],
+     [
+      "example 6",
+      0.9999038976139712
+     ]
+    ],
+    "valid": false,
+    "support": 0.8082575038271619,
+    "option_p": null
+   },
+   {
+    "theory": "Wayfinding signs with directional arrows",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999869928762769
+     ],
+     [
+      "example 2",
+      0.9980732658457201
+     ],
+     [
+      "example 3",
+      0.8519528548799717
+     ],
+     [
+      "example 4",
+      0.2227001797068739
+     ],
+     [
+      "example 5",
+      0.9399133834652156
+     ],
+     [
+      "example 6",
+      0.6224594724193424
+     ]
+    ],
+    "valid": true,
+    "support": 0.8824771938973054,
+    "option_p": {
+     "A": 0.989013062073796,
+     "B": 0.010986949463434502,
+     "C": 0.9997388097113344,
+     "D": 0.9706877744818262,
+     "E": 0.7310586758143297,
+     "F": 0.005220126856372522,
+     "G": 0.26894156527955376,
+     "H": 0.014063638661530006
+    }
+   },
+   {
+    "theory": "Road intersection with directional arrows",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9990889489583664
+     ],
+     [
+      "example 2",
+      0.9046505833415789
+     ],
+     [
+      "example 3",
+      0.014063633292280324
+     ],
+     [
+      "example 4",
+      6.475945656684523e-07
+     ],
+     [
+      "example 5",
+      0.0031726858479994118
+     ],
+     [
+      "example 6",
+      0.9999038976085824
+     ]
+    ],
+    "valid": false,
+    "support": 0.5841759498097615,
+    "option_p": null
+   },
+   {
+    "theory": "Directional arrows on a path junction",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999546021495225
+     ],
+     [
+      "example 2",
+      0.9975273781273373
+     ],
+     [
+      "example 3",
+      0.9859363789259858
+     ],
+     [
+      "example 4",
+      0.014063631728860935
+     ],
+     [
+      "example 5",
+      0.5621768058120741
+     ],
+     [
+      "example 6",
+      0.9995694430934992
+     ]
+    ],
+    "valid": true,
+    "support": 0.9090329216216837,
+    "option_p": null
+   },
+   {
+    "theory": "Arrow-based directional indicators",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999869928759028
+     ],
+     [
+      "example 2",
+      0.9997965729707187
+     ],
+     [
+      "example 3",
+      0.9988304902380367
+     ],
+     [
+      "example 4",
+      0.9933071489306284
+     ],
+     [
+      "example 5",
+      0.9933071540676643
+     ],
+     [
+      "example 6",
+      0.9996646499830866
+     ]
+    ],
+    "valid": true,
+    "support": 0.9983171720270818,
+    "option_p": {
+     "A": 0.9999251538122877,
+     "B": 0.22270026074540264,
+     "C": 0.9999898700124322,
+     "D": 0.9999832985855962,
+     "E": 0.9998415637564457,
+     "F": 0.9770226352931409,
+     "G": 0.9995694430783856,
+     "H": 0.962673127100102
+    }
+   },
+   {
+    "theory": "Visual navigation cues with directional arrows",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.99998987001221
+     ],
+     [
+      "example 2",
+      0.9992903296058195
+     ],
+     [
+      "example 3",
+      0.9626731255451301
+     ],
+     [
+      "example 4",
+      0.9994472214345536
+     ],
+     [
+      "example 5",
+      0.9933071511348674
+     ],
+     [
+      "example 6",
+      0.9994472214592813
+     ]
+    ],
+    "valid": true,
+    "support": 0.9982963587293463,
+    "option_p": {
+     "A": 0.9999251538063284,
+     "B": 0.18242561707549307,
+     "C": 0.9999785550616812,
+     "D": 0.9999546021503546,
+     "E": 0.995929863260426,
+     "F": 0.9914225147449676,
+     "G": 0.9975273769235982,
+     "H": 0.6224594407841932
+    }
+   },
+   {
+    "theory": "Orientation markers with directional arrows",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999646437448062
+     ],
+     [
+      "example 2",
+      0.9947798761527568
+     ],
+     [
+      "example 3",
+      0.562176591567044
+     ],
+     [
+      "example 4",
+      0.9996646499615574
+     ],
+     [
+      "example 5",
+      0.8519529432845577
+     ],
+     [
+      "example 6",
+      0.9890130616724013
+     ]
+    ],
+    "valid": true,
+    "support": 0.9670750349632158,
+    "option_p": null
+   },
+   {
+    "theory": "Neon arrow art installation",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      9.422445886490561e-07
+     ],
+     [
+      "example 2",
+      1.3709578538888365e-06
+     ],
+     [
+      "example 3",
+      2.260325091901323e-06
+     ],
+     [
+      "example 4",
+      2.8453347255161788e-08
+     ],
+     [
+      "example 5",
+      6.144177449034625e-06
+     ],
+     [
+      "example 6",
+      9.610239107714542e-05
+     ]
+    ],
+    "valid": false,
+    "support": 2.1364019212123853e-05,
+    "option_p": null
+   },
+   {
+    "theory": "Textured pavement with embedded directional arrows",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      3.0590233585822766e-07
+     ],
+     [
+      "example 2",
+      2.9023119759371963e-06
+     ],
+     [
+      "example 3",
+      3.535625477517279e-05
+     ],
+     [
+      "example 4",
+      1.1253517541159166e-07
+     ],
+     [
+      "example 5",
+      3.9278634016748305e-07
+     ],
+     [
+      "example 6",
+      0.0019267346605108763
+     ]
+    ],
+    "valid": false,
+    "support": 0.0003931383831876024,
+    "option_p": null
+   },
+   {
+    "theory": "Purple directional arrows on muddy path",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      2.6995784053491683e-07
+     ],
+     [
+      "example 2",
+      2.6995784075107117e-07
+     ],
+     [
+      "example 3",
+      8.315279232354723e-07
+     ],
+     [
+      "example 4",
+      1.9555680693718045e-08
+     ],
+     [
+      "example 5",
+      8.764248476053899e-08
+     ],
+     [
+      "example 6",
+      4.691163793694258e-08
+     ]
+    ],
+    "valid": false,
+    "support": 3.0119954544378837e-07,
+    "option_p": null
+   },
+   {
+    "theory": "Vertical arrow signs on wooden posts",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9999546021466728
+     ],
+     [
+      "example 2",
+      0.9996646499866785
+     ],
+     [
+      "example 3",
+      6.475945653716577e-07
+     ],
+     [
+      "example 4",
+      2.3823696647107433e-07
+     ],
+     [
+      "example 5",
+      1.7603429951216857e-06
+     ],
+     [
+      "example 6",
+      1.760342992022087e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.39992468408278076,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Directional signage with arrows",
+     "Wayfinding signs with directional arrows"
+    ],
+    "P": {
+     "A": 0.18152944968905244,
+     "B": 1.3985917486201615e-05,
+     "C": 0.5624880259049034,
+     "D": 0.21690226836437151,
+     "E": 0.030368014723296838,
+     "F": 1.7137074300011034e-05,
+     "G": 0.008663160050966656,
+     "H": 1.795827562283721e-05
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Arrow-based directional indicators",
+     "Visual navigation cues with directional arrows",
+     "Directional signage with arrows"
+    ],
+    "P": {
+     "A": 0.28478381169945366,
+     "B": 1.1631956791037682e-05,
+     "C": 0.30585022958561975,
+     "D": 0.30585022958561975,
+     "E": 0.07273891085361235,
+     "F": 0.0016295810624405982,
+     "G": 0.028886587392973027,
+     "H": 0.00024901786348979565
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Arrow-based directional indicators",
+     "Visual navigation cues with directional arrows",
+     "Directional signage with arrows"
+    ],
+    "P": {
+     "A": 0.28478381169945366,
+     "B": 1.1631956791037682e-05,
+     "C": 0.30585022958561975,
+     "D": 0.30585022958561975,
+     "E": 0.07273891085361235,
+     "F": 0.0016295810624405982,
+     "G": 0.028886587392973027,
+     "H": 0.00024901786348979565
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.28478381169945366,
+   "B": 1.1631956791037682e-05,
+   "C": 0.30585022958561975,
+   "D": 0.30585022958561975,
+   "E": 0.07273891085361235,
+   "F": 0.0016295810624405982,
+   "G": 0.028886587392973027,
+   "H": 0.00024901786348979565
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 36,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1840,
+   "ct": 37,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2721,
+   "ct": 39,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

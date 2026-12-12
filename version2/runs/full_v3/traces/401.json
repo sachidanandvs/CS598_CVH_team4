@@ -1,0 +1,841 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C",
+  "F",
+  "H"
+ ],
+ "eliminated": {
+  "A": "Looped ribbon or cable",
+  "B": "Coiled rope or ribbon",
+  "D": "Coiled rope or ribbon",
+  "E": "Coiled rope or ribbon",
+  "G": "Coiled rope or ribbon"
+ },
+ "duel_p": {
+  "C>F": 0.9999999634651879,
+  "C>H": 0.9999952149066522,
+  "F>C": 9.610244802206668e-05,
+  "F>H": 0.0024726235241733273,
+  "H>C": 0.0005527785931884964,
+  "H>F": 0.3775406687981454
+ },
+ "duel_score": {
+  "C": 1.9996731486653148,
+  "F": 0.3125140468544311,
+  "H": 0.6878128044802542
+ },
+ "ranking": [
+  "C",
+  "H",
+  "F"
+ ],
+ "top_margin": 0.9997212181567319,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Coiled rope or ribbon",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999546021478523
+     ],
+     [
+      "example 2",
+      0.9770226364451696
+     ],
+     [
+      "example 3",
+      0.5000001113256143
+     ],
+     [
+      "example 4",
+      0.8175746122457109
+     ],
+     [
+      "example 5",
+      0.5000002071197919
+     ],
+     [
+      "example 6",
+      0.0009110517420145337
+     ]
+    ],
+    "valid": true,
+    "support": 0.7589104338568278,
+    "option_p": {
+     "A": 0.32082153325401097,
+     "B": 3.5356254225012886e-05,
+     "C": 0.3208213982350639,
+     "D": 0.0007096706888006103,
+     "E": 1.670142944274061e-05,
+     "F": 0.22270029305993866,
+     "G": 0.01098695528772873,
+     "H": 0.9998415637719056
+    }
+   },
+   {
+    "theory": "Looped ribbon or cable",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9859363735243439
+     ],
+     [
+      "example 2",
+      0.8175745819586772
+     ],
+     [
+      "example 3",
+      0.9968273183632542
+     ],
+     [
+      "example 4",
+      0.9859363767493393
+     ],
+     [
+      "example 5",
+      0.3775409865078551
+     ],
+     [
+      "example 6",
+      0.0011695116158681944
+     ]
+    ],
+    "valid": true,
+    "support": 0.832763127420694,
+    "option_p": {
+     "A": 0.06008671777524513,
+     "B": 3.5356254424011296e-05,
+     "C": 0.9770226343716603,
+     "D": 3.53562545777296e-05,
+     "E": 0.0019267370222760866,
+     "F": 0.11920302798337389,
+     "G": 0.037326940097998015,
+     "H": 0.9046505717907706
+    }
+   },
+   {
+    "theory": "Twisted or spiraled strand",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999832985710982
+     ],
+     [
+      "example 2",
+      0.010986952442377728
+     ],
+     [
+      "example 3",
+      0.9975273777188574
+     ],
+     [
+      "example 4",
+      0.047425963713003824
+     ],
+     [
+      "example 5",
+      0.029312260840331335
+     ],
+     [
+      "example 6",
+      4.785094470127578e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.41704717065713365,
+    "option_p": null
+   },
+   {
+    "theory": "Crossed ribbon or band",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.002472624271041674
+     ],
+     [
+      "example 2",
+      0.9859363778757501
+     ],
+     [
+      "example 3",
+      0.01406363841581686
+     ],
+     [
+      "example 4",
+      0.03732697985760508
+     ],
+     [
+      "example 5",
+      0.2689415840908418
+     ],
+     [
+      "example 6",
+      0.9999938558282683
+     ]
+    ],
+    "valid": false,
+    "support": 0.4612524872136564,
+    "option_p": null
+   },
+   {
+    "theory": "Coiled rope on a wooden spool",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      1.0677029925055525e-06
+     ],
+     [
+      "example 2",
+      4.450852612956338e-07
+     ],
+     [
+      "example 3",
+      6.825603704204797e-08
+     ],
+     [
+      "example 4",
+      1.300712352212279e-05
+     ],
+     [
+      "example 5",
+      1.444980206064969e-07
+     ],
+     [
+      "example 6",
+      3.0590233365111057e-07
+     ]
+    ],
+    "valid": false,
+    "support": 2.9940624260363167e-06,
+    "option_p": null
+   },
+   {
+    "theory": "Curved ribbon held in cupped hands",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      2.5612812740314046e-06
+     ],
+     [
+      "example 2",
+      2.6995784037308055e-07
+     ],
+     [
+      "example 3",
+      2.3823696599287674e-07
+     ],
+     [
+      "example 4",
+      6.1441774311672835e-06
+     ],
+     [
+      "example 5",
+      0.9933071505694596
+     ],
+     [
+      "example 6",
+      2.3823696561582874e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.19866327284459423,
+    "option_p": null
+   },
+   {
+    "theory": "Spiral of glowing fiber optic cable",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      3.0590233577664473e-07
+     ],
+     [
+      "example 2",
+      1.4449802065004614e-07
+     ],
+     [
+      "example 3",
+      0.9914225142897305
+     ],
+     [
+      "example 4",
+      3.5356254173456986e-05
+     ],
+     [
+      "example 5",
+      8.764248482170635e-08
+     ],
+     [
+      "example 6",
+      1.6373770484596274e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.19829169693639304,
+    "option_p": null
+   },
+   {
+    "theory": "Black leather ribbon crossed in X shape",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      3.653482072227433e-08
+     ],
+     [
+      "example 2",
+      1.4449802052282428e-07
+     ],
+     [
+      "example 3",
+      7.734422209367981e-08
+     ],
+     [
+      "example 4",
+      4.7850944560479145e-06
+     ],
+     [
+      "example 5",
+      1.067702994043461e-06
+     ],
+     [
+      "example 6",
+      0.9999938558284357
+     ]
+    ],
+    "valid": false,
+    "support": 0.19999998609362568,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Looped ribbon or cable",
+     "Coiled rope or ribbon"
+    ],
+    "P": {
+     "A": 0.0007540342527219153,
+     "B": 1.138249131863521e-06,
+     "C": 0.4812247415567354,
+     "D": 1.177759370515754e-06,
+     "E": 2.185267942248495e-05,
+     "F": 0.0015500889437371716,
+     "G": 0.0004395121778018515,
+     "H": 0.5160074543810789
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [
+     "Looped ribbon or cable",
+     "Coiled rope or ribbon"
+    ],
+    "P": {
+     "A": 0.0007540342527219153,
+     "B": 1.138249131863521e-06,
+     "C": 0.4812247415567354,
+     "D": 1.177759370515754e-06,
+     "E": 2.185267942248495e-05,
+     "F": 0.0015500889437371716,
+     "G": 0.0004395121778018515,
+     "H": 0.5160074543810789
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Looped ribbon or cable",
+     "Coiled rope or ribbon"
+    ],
+    "P": {
+     "A": 0.0007540342527219153,
+     "B": 1.138249131863521e-06,
+     "C": 0.4812247415567354,
+     "D": 1.177759370515754e-06,
+     "E": 2.185267942248495e-05,
+     "F": 0.0015500889437371716,
+     "G": 0.0004395121778018515,
+     "H": 0.5160074543810789
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.0007540342527219153,
+   "B": 1.138249131863521e-06,
+   "C": 0.4812247415567354,
+   "D": 1.177759370515754e-06,
+   "E": 2.185267942248495e-05,
+   "F": 0.0015500889437371716,
+   "G": 0.0004395121778018515,
+   "H": 0.5160074543810789
+  },
+  "loop_answer": "H",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 36,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2388,
+   "ct": 36,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2388,
+   "ct": 46,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

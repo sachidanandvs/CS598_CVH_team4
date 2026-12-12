@@ -1,0 +1,355 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {
+  "A": "Expand each colored cell in the top row to a 3x3 block directly below it, preserving color."
+ },
+ "duel_p": {
+  "B>C": 0.22270014914315836,
+  "B>D": 0.4378234991142019,
+  "C>B": 0.43782349911420193,
+  "C>D": 0.8519528076067262,
+  "D>B": 0.26894141551050293,
+  "D>C": 0.37754066879814546
+ },
+ "duel_score": {
+  "B": 0.9768793668163276,
+  "C": 1.344767744389812,
+  "D": 0.6783528887938602
+ },
+ "ranking": [
+  "C",
+  "B",
+  "D"
+ ],
+ "top_margin": 0.6075616749855217,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Expand each colored cell in the top row to a 3x3 block directly below it, preserving color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9820137881322472
+     ],
+     [
+      "example 2",
+      0.9770226275858821
+     ],
+     [
+      "example 3",
+      0.9706877672947568
+     ]
+    ],
+    "valid": true,
+    "support": 0.976574727670962,
+    "option_p": {
+     "A": 0.017986211885721835,
+     "B": 0.14804720017540696,
+     "C": 0.9706877673427952,
+     "D": 0.18242551523508976
+    }
+   },
+   {
+    "theory": "For each colored cell in the top row, fill the entire column below it with the same color, starting from the first non-gray cell in that column.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.989013058423216
+     ],
+     [
+      "example 2",
+      0.9859363735784179
+     ],
+     [
+      "example 3",
+      0.9706877672979479
+     ]
+    ],
+    "valid": true,
+    "support": 0.9818790664331939,
+    "option_p": {
+     "A": 0.022977372451212008,
+     "B": 0.26894142178476715,
+     "C": 0.9770226276222449,
+     "D": 0.320821307597136
+    }
+   },
+   {
+    "theory": "Replace each colored cell in the top row with a 3x3 block of the same color, aligned to the left, and fill the corresponding column below with the same color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.320821307795207
+     ],
+     [
+      "example 2",
+      0.43782349958609007
+     ],
+     [
+      "example 3",
+      0.5000000005258098
+     ]
+    ],
+    "valid": false,
+    "support": 0.41954826930236894,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the top row, extend its color downward to form a solid block of 3 rows in the same column, starting from the first non-gray cell below.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9525741264985798
+     ],
+     [
+      "example 2",
+      0.9399133496288427
+     ],
+     [
+      "example 3",
+      0.9046505377125464
+     ]
+    ],
+    "valid": true,
+    "support": 0.9323793379466562,
+    "option_p": {
+     "A": 0.010986941598306942,
+     "B": 0.1192029177954083,
+     "C": 0.9399133498044805,
+     "D": 0.11920291765115393
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "For each colored cell in the top row, fill the entire column below it with the same color, starting from the first non-gray cell in that column.",
+     "Expand each colored cell in the top row to a 3x3 block directly below it, preserving color.",
+     "For each colored cell in the top row, extend its color downward to form a solid block of 3 rows in the same column, starting from the first non-gray cell below."
+    ],
+    "P": {
+     "A": 0.0005876289951727777,
+     "B": 0.007319319322012008,
+     "C": 0.983379027195219,
+     "D": 0.008714024487596386
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.0005876289951727777,
+   "B": 0.007319319322012008,
+   "C": 0.983379027195219,
+   "D": 0.008714024487596386
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 136,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2269,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2269,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2269,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2269,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2260,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2260,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2260,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2260,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2274,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2274,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2274,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2274,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

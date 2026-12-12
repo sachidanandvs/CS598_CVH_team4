@@ -1,0 +1,724 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C"
+ ],
+ "eliminated": {
+  "A": "Isolate the colored shape and reposition it to the top-left of a 5x5 grid, filling the rest with the background color.",
+  "B": "Isolate the colored shape and reposition it to the top-left of a 5x5 grid, filling the rest with the background color.",
+  "D": "Isolate the colored shape and reposition it to the top-left of a 5x5 grid, filling the rest with the background color."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "C": 0.0
+ },
+ "ranking": [
+  "C"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Extract the connected region of non-background cells and place it in the top-left corner of a new grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9959298622168726
+     ],
+     [
+      "example 2",
+      0.9980732657061738
+     ],
+     [
+      "example 3",
+      0.9990889486413718
+     ]
+    ],
+    "valid": true,
+    "support": 0.997697358854806,
+    "option_p": {
+     "A": 0.3208213075416751,
+     "B": 0.43782349970619,
+     "C": 0.7772998614923231,
+     "D": 0.6224593318286217
+    }
+   },
+   {
+    "theory": "Crop the input to the bounding box of the colored region and pad it to a 5x5 grid with the background color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9996646499683316
+     ],
+     [
+      "example 2",
+      0.9968273169308379
+     ],
+     [
+      "example 3",
+      0.9990889486413232
+     ]
+    ],
+    "valid": true,
+    "support": 0.9985269718468309,
+    "option_p": {
+     "A": 0.8175744852328245,
+     "B": 0.7772998613898612,
+     "C": 0.9399133496594335,
+     "D": 0.9046505377811496
+    }
+   },
+   {
+    "theory": "Isolate the colored shape and reposition it to the top-left of a 5x5 grid, filling the rest with the background color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9626731105170202
+     ],
+     [
+      "example 2",
+      0.3208213073567766
+     ],
+     [
+      "example 3",
+      0.9933071487358873
+     ]
+    ],
+    "valid": true,
+    "support": 0.7589338555365615,
+    "option_p": {
+     "A": 0.010986941583828892,
+     "B": 0.017986211880916345,
+     "C": 0.14804720000075605,
+     "D": 0.09534946238666182
+    }
+   },
+   {
+    "theory": "Resize the colored region to fit within a 5x5 grid while preserving its shape and color, placing it in the top-left.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8807970827007419
+     ],
+     [
+      "example 2",
+      0.37754066888223864
+     ],
+     [
+      "example 3",
+      0.9975273770576203
+     ]
+    ],
+    "valid": true,
+    "support": 0.7519550428802003,
+    "option_p": null
+   },
+   {
+    "theory": "Extract the connected region of non-background cells, translate it so its top-left corner is at (0,0), and place it in a 5x5 grid with the background color filling the rest.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9990889486412877
+     ],
+     [
+      "example 2",
+      0.9820137881309239
+     ],
+     [
+      "example 3",
+      0.9975273770574197
+     ]
+    ],
+    "valid": true,
+    "support": 0.9928767046098771,
+    "option_p": null
+   },
+   {
+    "theory": "Crop the input to the bounding box of the colored region, then center this cropped region within a 5x5 grid and fill the remaining cells with the background color.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9992903296951277
+     ],
+     [
+      "example 2",
+      0.9914225147450246
+     ],
+     [
+      "example 3",
+      0.9980732657062829
+     ]
+    ],
+    "valid": true,
+    "support": 0.9962620367154784,
+    "option_p": {
+     "A": 0.7772998614243979,
+     "B": 0.7310585790925804,
+     "C": 0.9241418268730132,
+     "D": 0.9241418268557414
+    }
+   },
+   {
+    "theory": "Isolate the colored shape and reposition it to the top-left corner of a 5x5 grid, with the background color filling the rest.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8519528001082347
+     ],
+     [
+      "example 2",
+      0.2227001388711044
+     ],
+     [
+      "example 3",
+      0.9968273169311282
+     ]
+    ],
+    "valid": false,
+    "support": 0.6904934186368225,
+    "option_p": null
+   },
+   {
+    "theory": "Take the bounding box of the colored region, place it in the top-left of a 5x5 grid, and fill the rest with the background color.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743647156
+     ],
+     [
+      "example 2",
+      0.9706877672888784
+     ],
+     [
+      "example 3",
+      0.9984988180063012
+     ]
+    ],
+    "valid": true,
+    "support": 0.9879888198866317,
+    "option_p": null
+   },
+   {
+    "theory": "Extract the connected region of non-background cells, then rotate it 90 degrees clockwise and place it in the top-left corner of a 5x5 grid, filling the rest with the background color.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9990889486412957
+     ],
+     [
+      "example 2",
+      0.9947798743648771
+     ],
+     [
+      "example 3",
+      0.9984988180064142
+     ]
+    ],
+    "valid": true,
+    "support": 0.997455880337529,
+    "option_p": {
+     "A": 0.43782349979518653,
+     "B": 0.6224593317560712,
+     "C": 0.9046505378772264,
+     "D": 0.6791786998563236
+    }
+   },
+   {
+    "theory": "Crop the input to the bounding box of the colored region, then flip the cropped region horizontally and place it in the top-left of a 5x5 grid, filling the rest with the background color.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743655177
+     ],
+     [
+      "example 2",
+      0.9890130584230686
+     ],
+     [
+      "example 3",
+      0.9947798743658743
+     ]
+    ],
+    "valid": true,
+    "support": 0.9928576023848202,
+    "option_p": null
+   },
+   {
+    "theory": "Isolate the colored shape, translate it so its top-left corner aligns with the top-left corner of a 5x5 grid, and reflect it vertically, filling the rest with the background color.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9770226275877172
+     ],
+     [
+      "example 2",
+      0.7310585787108903
+     ],
+     [
+      "example 3",
+      0.982013788135064
+     ]
+    ],
+    "valid": true,
+    "support": 0.8966983314778906,
+    "option_p": null
+   },
+   {
+    "theory": "Extract the connected region of non-background cells, then mirror it vertically and place it in the top-left corner of a 5x5 grid, filling the rest with the background color.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9914225147467058
+     ],
+     [
+      "example 2",
+      0.9525741264942889
+     ],
+     [
+      "example 3",
+      0.9933071487372402
+     ]
+    ],
+    "valid": true,
+    "support": 0.9791012633260783,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Crop the input to the bounding box of the colored region and pad it to a 5x5 grid with the background color.",
+     "Extract the connected region of non-background cells and place it in the top-left corner of a new grid.",
+     "Isolate the colored shape and reposition it to the top-left of a 5x5 grid, filling the rest with the background color."
+    ],
+    "P": {
+     "A": 0.09569150590287524,
+     "B": 0.10650909982846435,
+     "C": 0.5163678299102101,
+     "D": 0.2814315643584501
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Crop the input to the bounding box of the colored region and pad it to a 5x5 grid with the background color.",
+     "Extract the connected region of non-background cells and place it in the top-left corner of a new grid.",
+     "Crop the input to the bounding box of the colored region, then center this cropped region within a 5x5 grid and fill the remaining cells with the background color."
+    ],
+    "P": {
+     "A": 0.10784666939741226,
+     "B": 0.10544735266658764,
+     "C": 0.4725822598453838,
+     "D": 0.31412371809061623
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Crop the input to the bounding box of the colored region and pad it to a 5x5 grid with the background color.",
+     "Extract the connected region of non-background cells and place it in the top-left corner of a new grid.",
+     "Extract the connected region of non-background cells, then rotate it 90 degrees clockwise and place it in the top-left corner of a 5x5 grid, filling the rest with the background color."
+    ],
+    "P": {
+     "A": 0.08834822200381462,
+     "B": 0.11492232786638035,
+     "C": 0.5647907686691156,
+     "D": 0.2319386814606894
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.08834822200381462,
+   "B": 0.11492232786638035,
+   "C": 0.5647907686691156,
+   "D": 0.2319386814606894
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1665,
+   "ct": 114,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 641,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 479,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 605,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 646,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 484,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 610,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 649,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 487,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 613,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 647,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 485,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 611,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1958,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1958,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1958,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1958,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1953,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1953,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1953,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1953,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1961,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1961,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1961,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1961,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2475,
+   "ct": 142,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 499,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 625,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 654,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 492,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 618,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 488,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 614,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 490,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 616,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1966,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1966,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1966,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1966,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2578,
+   "ct": 171,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 499,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 625,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 499,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 625,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 499,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 625,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 657,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 495,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 621,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1973,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1973,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1973,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1973,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

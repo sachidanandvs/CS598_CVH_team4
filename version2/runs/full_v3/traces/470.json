@@ -1,0 +1,408 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "G",
+ "answer_before_round2": "G",
+ "shortlist": [
+  "G"
+ ],
+ "eliminated": {
+  "A": "thorny plant or animal with symmetrical spikes",
+  "B": "thorny plant or animal with symmetrical spikes",
+  "C": "thorny plant or animal with symmetrical spikes",
+  "D": "thorny plant or animal with symmetrical spikes",
+  "E": "thorny plant or animal with symmetrical spikes",
+  "F": "thorny plant or animal with symmetrical spikes",
+  "H": "thorny plant or animal with symmetrical spikes"
+ },
+ "duel_p": {},
+ "duel_score": {
+  "G": 0.0
+ },
+ "ranking": [
+  "G"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "spiky creature in natural habitat",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9992903296444181
+     ],
+     [
+      "example 2",
+      0.02931224199092573
+     ],
+     [
+      "example 3",
+      0.001169510737742272
+     ],
+     [
+      "example 4",
+      0.9933071486751003
+     ],
+     [
+      "example 5",
+      0.999088949040446
+     ],
+     [
+      "example 6",
+      0.9975273771334039
+     ]
+    ],
+    "valid": false,
+    "support": 0.8037052092968588,
+    "option_p": null
+   },
+   {
+    "theory": "pointed object on sandy surface",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9626731259503527
+     ],
+     [
+      "example 2",
+      0.998830490273122
+     ],
+     [
+      "example 3",
+      0.22270028418677032
+     ],
+     [
+      "example 4",
+      0.04742589934102323
+     ],
+     [
+      "example 5",
+      0.9999921107358106
+     ],
+     [
+      "example 6",
+      0.6224594254629403
+     ]
+    ],
+    "valid": false,
+    "support": 0.7613310873217991,
+    "option_p": null
+   },
+   {
+    "theory": "animal with quills peeking from hole",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      1.0129987311812271e-05
+     ],
+     [
+      "example 2",
+      1.7603429978340428e-06
+     ],
+     [
+      "example 3",
+      0.000552778854564767
+     ],
+     [
+      "example 4",
+      0.97702263348108
+     ],
+     [
+      "example 5",
+      3.535625479375768e-05
+     ],
+     [
+      "example 6",
+      0.999664649956241
+     ]
+    ],
+    "valid": false,
+    "support": 0.39545710970679826,
+    "option_p": null
+   },
+   {
+    "theory": "thorny plant or animal with symmetrical spikes",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9959298635416008
+     ],
+     [
+      "example 2",
+      0.9968273169348284
+     ],
+     [
+      "example 3",
+      0.9890130578635975
+     ],
+     [
+      "example 4",
+      0.0109869454525162
+     ],
+     [
+      "example 5",
+      0.9933071488529879
+     ],
+     [
+      "example 6",
+      0.9706877739851115
+     ]
+    ],
+    "valid": true,
+    "support": 0.9891530322356253,
+    "option_p": {
+     "A": 0.0001584362333158589,
+     "B": 8.315279275404945e-07,
+     "C": 1.275190577943316e-07,
+     "D": 6.475945648171949e-07,
+     "E": 1.5229979503437574e-08,
+     "F": 1.1861120006116387e-08,
+     "G": 0.8807970928073577,
+     "H": 7.338208008951604e-07
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "thorny plant or animal with symmetrical spikes"
+    ],
+    "P": {
+     "A": 2.1443205966189123e-05,
+     "B": 1.3533490623913635e-05,
+     "C": 1.3533490623913635e-05,
+     "D": 1.3533490623913635e-05,
+     "E": 1.3533490623913635e-05,
+     "F": 1.3533490623913635e-05,
+     "G": 0.9998973558502903,
+     "H": 1.3533490623913635e-05
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 2.1443205966189123e-05,
+   "B": 1.3533490623913635e-05,
+   "C": 1.3533490623913635e-05,
+   "D": 1.3533490623913635e-05,
+   "E": 1.3533490623913635e-05,
+   "F": 1.3533490623913635e-05,
+   "G": 0.9998973558502903,
+   "H": 1.3533490623913635e-05
+  },
+  "loop_answer": "G",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 45,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

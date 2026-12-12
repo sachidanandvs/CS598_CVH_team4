@@ -1,0 +1,398 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.2689414096510108,
+  "A>C": 0.09534946232842247,
+  "A>D": 0.14804719427274568,
+  "B>A": 0.2689414096510108,
+  "B>C": 0.14804720179063333,
+  "B>D": 0.18242553269617778,
+  "C>A": 0.18242552602881168,
+  "C>B": 0.3775406687981454,
+  "C>D": 0.2689414272294874,
+  "D>A": 0.18242552825126704,
+  "D>B": 0.14804720367010532,
+  "D>C": 0.22270014398423355
+ },
+ "duel_score": {
+  "A": 1.439272801160545,
+  "B": 1.4024424310092802,
+  "C": 1.6814054069765776,
+  "D": 1.4768793608535975
+ },
+ "ranking": [
+  "C",
+  "D",
+  "A",
+  "B"
+ ],
+ "top_margin": 0.523120641622627,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Replace every single cell inside each enclosed shape with the color of the cell that is immediately adjacent to it (in any direction) outside the shape.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9626731105197212
+     ],
+     [
+      "example 2",
+      0.9525741265025577
+     ],
+     [
+      "example 3",
+      0.9820137860612013
+     ]
+    ],
+    "valid": true,
+    "support": 0.9657536743611601,
+    "option_p": {
+     "A": 0.0009110513610775953,
+     "B": 0.0007096703067162318,
+     "C": 0.000709670306308988,
+     "D": 0.014063626467233005
+    }
+   },
+   {
+    "theory": "For each connected region forming a frame, fill its interior with the color of the nearest non-frame cell outside the region.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8807970827067119
+     ],
+     [
+      "example 2",
+      0.8175744852185647
+     ],
+     [
+      "example 3",
+      0.9770226303060546
+     ]
+    ],
+    "valid": true,
+    "support": 0.8917980660771104,
+    "option_p": {
+     "A": 0.0011695103027384525,
+     "B": 0.0009110513605679775,
+     "C": 0.0011695103024465126,
+     "D": 0.022977372489231138
+    }
+   },
+   {
+    "theory": "In each rectangular frame, change the color of the innermost cells to match the color of the nearest non-frame cell outside the frame.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.817574485148967
+     ],
+     [
+      "example 2",
+      0.8519528001665477
+     ],
+     [
+      "example 3",
+      0.991422514746758
+     ]
+    ],
+    "valid": true,
+    "support": 0.8869832666874243,
+    "option_p": null
+   },
+   {
+    "theory": "For each hollow rectangle, replace the interior cells with the color of the closest cell outside the rectangle that is not part of the frame.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9399133496261874
+     ],
+     [
+      "example 2",
+      0.9241418267953173
+     ],
+     [
+      "example 3",
+      0.9706877674616958
+     ]
+    ],
+    "valid": true,
+    "support": 0.9449143146277335,
+    "option_p": {
+     "A": 0.0019267342988372946,
+     "B": 0.0015011819960876545,
+     "C": 0.0015011819960664505,
+     "D": 0.04742587363506311
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Replace every single cell inside each enclosed shape with the color of the cell that is immediately adjacent to it (in any direction) outside the shape.",
+     "For each hollow rectangle, replace the interior cells with the color of the closest cell outside the rectangle that is not part of the frame.",
+     "For each connected region forming a frame, fill its interior with the color of the nearest non-frame cell outside the region."
+    ],
+    "P": {
+     "A": 0.04511936240782721,
+     "B": 0.03513899111517474,
+     "C": 0.037717733277406344,
+     "D": 0.8820239131995917
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.04511936240782721,
+   "B": 0.03513899111517474,
+   "C": 0.037717733277406344,
+   "D": 0.8820239131995917
+  },
+  "loop_answer": "D",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1719,
+   "ct": 118,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 613,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 608,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 500,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 611,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 503,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 611,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 503,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1997,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1997,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1997,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1997,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1995,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1995,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1995,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1995,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1992,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1992,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1992,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1992,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

@@ -1,0 +1,1153 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "E",
+  "G",
+  "H"
+ ],
+ "eliminated": {
+  "D": "Item hanging from above",
+  "F": "Object suspended by chain"
+ },
+ "duel_p": {
+  "A>B": 0.9999832985841411,
+  "A>C": 0.9999999586006295,
+  "A>E": 0.9959298623973594,
+  "A>G": 0.9999999827421744,
+  "A>H": 0.9997965730528258,
+  "B>A": 0.010986941264397984,
+  "B>C": 0.9999982396569985,
+  "B>E": 0.03732688828117087,
+  "B>G": 0.9999995549150015,
+  "B>H": 0.5,
+  "C>A": 0.00026119041973034766,
+  "C>B": 0.0007096703508042315,
+  "C>E": 0.00020342703318165385,
+  "C>G": 0.6224593382055109,
+  "C>H": 8.93969407612258e-06,
+  "E>A": 0.7772998560157665,
+  "E>B": 0.9996646499738131,
+  "E>C": 0.9999999586006492,
+  "E>G": 0.9999999865595934,
+  "E>H": 0.9859363736411738,
+  "G>A": 0.0003353502490299215,
+  "G>B": 0.0015011819684658803,
+  "G>C": 0.060086651436350065,
+  "G>E": 0.000430557065993446,
+  "G>H": 4.539788425088383e-05,
+  "H>A": 0.9525741231199173,
+  "H>B": 0.9999251537553342,
+  "H>C": 0.9999999950555507,
+  "H>E": 0.9999417087138464,
+  "H>G": 0.9999999961492554
+ },
+ "duel_score": {
+  "A": 4.127126107154144,
+  "B": 2.273263834742505,
+  "C": 0.7817788811765626,
+  "E": 3.864534190649722,
+  "G": 0.21997014001627735,
+  "H": 3.7333268462607885
+ },
+ "ranking": [
+  "A",
+  "E",
+  "H",
+  "B",
+  "C",
+  "G"
+ ],
+ "top_margin": 0.6093150031907965,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Object suspended by chain",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999921107351233
+     ],
+     [
+      "example 2",
+      0.9992903296413983
+     ],
+     [
+      "example 3",
+      0.9997388096885288
+     ],
+     [
+      "example 4",
+      0.320821461450481
+     ],
+     [
+      "example 5",
+      0.9999546021501098
+     ],
+     [
+      "example 6",
+      0.18242571938639737
+     ]
+    ],
+    "valid": true,
+    "support": 0.8639594627331283,
+    "option_p": {
+     "A": 0.9999785550609989,
+     "B": 0.9999646437436622,
+     "C": 0.9994472214915269,
+     "D": 0.14804727553564861,
+     "E": 0.9999785550607082,
+     "F": 3.535625399353723e-05,
+     "G": 0.22270024440306777,
+     "H": 0.9999832985852602
+    }
+   },
+   {
+    "theory": "Item hanging from above",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999832985856197
+     ],
+     [
+      "example 2",
+      0.9626731282845042
+     ],
+     [
+      "example 3",
+      0.9999251538096428
+     ],
+     [
+      "example 4",
+      0.97702263533636
+     ],
+     [
+      "example 5",
+      0.9999898700130784
+     ],
+     [
+      "example 6",
+      0.02297739806768497
+     ]
+    ],
+    "valid": true,
+    "support": 0.987918817205841,
+    "option_p": {
+     "A": 0.9999724643121569,
+     "B": 0.9999546021454467,
+     "C": 0.9947798760145924,
+     "D": 0.0024726249164203217,
+     "E": 0.9999724643113445,
+     "F": 0.00043055727525896317,
+     "G": 0.3208215455588324,
+     "H": 0.9999898700130203
+    }
+   },
+   {
+    "theory": "Chain-linked hanging object",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.99999211073601
+     ],
+     [
+      "example 2",
+      0.9998766053878793
+     ],
+     [
+      "example 3",
+      0.9996646499709825
+     ],
+     [
+      "example 4",
+      0.09534952197555785
+     ],
+     [
+      "example 5",
+      0.9996646499686073
+     ],
+     [
+      "example 6",
+      0.18242564834265196
+     ]
+    ],
+    "valid": false,
+    "support": 0.8363247328812262,
+    "option_p": null
+   },
+   {
+    "theory": "Ceiling-mounted hanging fixture",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9995694428990834
+     ],
+     [
+      "example 2",
+      3.53562546496002e-05
+     ],
+     [
+      "example 3",
+      0.9046505569516421
+     ],
+     [
+      "example 4",
+      0.4378236195391892
+     ],
+     [
+      "example 5",
+      0.9999938558226777
+     ],
+     [
+      "example 6",
+      8.315279247346028e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.6684145662934484,
+    "option_p": null
+   },
+   {
+    "theory": "Cylindrical punching bag hanging from chains",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      1.7603429994510911e-06
+     ],
+     [
+      "example 2",
+      3.0590233579254555e-07
+     ],
+     [
+      "example 3",
+      6.144177507800443e-06
+     ],
+     [
+      "example 4",
+      1.3709578543326219e-06
+     ],
+     [
+      "example 5",
+      1.3709578584728584e-06
+     ],
+     [
+      "example 6",
+      3.9278633852936353e-07
+     ]
+    ],
+    "valid": false,
+    "support": 2.2078445117172756e-06,
+    "option_p": null
+   },
+   {
+    "theory": "Ornate birdcage suspended by chains",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      6.475945640187323e-07
+     ],
+     [
+      "example 2",
+      3.059023357072035e-07
+     ],
+     [
+      "example 3",
+      3.726638819338276e-06
+     ],
+     [
+      "example 4",
+      3.535625446679745e-05
+     ],
+     [
+      "example 5",
+      1.0677029950154805e-06
+     ],
+     [
+      "example 6",
+      1.760342987325532e-06
+     ]
+    ],
+    "valid": false,
+    "support": 8.511706766499094e-06,
+    "option_p": null
+   },
+   {
+    "theory": "Suspended leather lounge chair with chain supports",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      6.475945645902466e-07
+     ],
+     [
+      "example 2",
+      2.2603250960947345e-06
+     ],
+     [
+      "example 3",
+      1.3709578587441124e-06
+     ],
+     [
+      "example 4",
+      8.315279266198711e-07
+     ],
+     [
+      "example 5",
+      1.8553914592504966e-07
+     ],
+     [
+      "example 6",
+      2.3823696596609528e-07
+     ]
+    ],
+    "valid": false,
+    "support": 1.0697284824030118e-06,
+    "option_p": null
+   },
+   {
+    "theory": "Ceiling fan with chain suspension",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0009110518504898527
+     ],
+     [
+      "example 2",
+      2.9023119701749993e-06
+     ],
+     [
+      "example 3",
+      0.00015843623380346563
+     ],
+     [
+      "example 4",
+      0.0005527789958436951
+     ],
+     [
+      "example 5",
+      0.9999898700132437
+     ],
+     [
+      "example 6",
+      3.726638807618768e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.20032317274643768,
+    "option_p": null
+   },
+   {
+    "theory": "Cylindrical punching bag suspended by chains",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      2.9023119785661236e-06
+     ],
+     [
+      "example 2",
+      3.9278634007508277e-07
+     ],
+     [
+      "example 3",
+      1.3007123746594324e-05
+     ],
+     [
+      "example 4",
+      1.7603429972557518e-06
+     ],
+     [
+      "example 5",
+      2.9023119794465724e-06
+     ],
+     [
+      "example 6",
+      5.043476464769355e-07
+     ]
+    ],
+    "valid": false,
+    "support": 4.2152876696679416e-06,
+    "option_p": null
+   },
+   {
+    "theory": "Birdcage with ornate metalwork hanging from chains",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      3.9278633970373506e-07
+     ],
+     [
+      "example 2",
+      1.4449802080612636e-07
+     ],
+     [
+      "example 3",
+      1.0129987294728006e-05
+     ],
+     [
+      "example 4",
+      1.300712372476571e-05
+     ],
+     [
+      "example 5",
+      5.043476480580263e-07
+     ],
+     [
+      "example 6",
+      5.043476466420337e-07
+     ]
+    ],
+    "valid": false,
+    "support": 4.907718530779503e-06,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Item hanging from above",
+     "Object suspended by chain"
+    ],
+    "P": {
+     "A": 0.24544383006075715,
+     "B": 0.24544383006075715,
+     "C": 0.018213137885292975,
+     "D": 1.4942757140293844e-06,
+     "E": 0.24544383006075715,
+     "F": 7.805740424063447e-09,
+     "G": 1.003979022396117e-05,
+     "H": 0.24544383006075715
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Item hanging from above",
+     "Object suspended by chain"
+    ],
+    "P": {
+     "A": 0.24544383006075715,
+     "B": 0.24544383006075715,
+     "C": 0.018213137885292975,
+     "D": 1.4942757140293844e-06,
+     "E": 0.24544383006075715,
+     "F": 7.805740424063447e-09,
+     "G": 1.003979022396117e-05,
+     "H": 0.24544383006075715
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 2,
+    "valid_new": 0,
+    "survivors": [
+     "Item hanging from above",
+     "Object suspended by chain"
+    ],
+    "P": {
+     "A": 0.24544383006075715,
+     "B": 0.24544383006075715,
+     "C": 0.018213137885292975,
+     "D": 1.4942757140293844e-06,
+     "E": 0.24544383006075715,
+     "F": 7.805740424063447e-09,
+     "G": 1.003979022396117e-05,
+     "H": 0.24544383006075715
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.24544383006075715,
+   "B": 0.24544383006075715,
+   "C": 0.018213137885292975,
+   "D": 1.4942757140293844e-06,
+   "E": 0.24544383006075715,
+   "F": 7.805740424063447e-09,
+   "G": 1.003979022396117e-05,
+   "H": 0.24544383006075715
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 32,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2649,
+   "ct": 46,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2816,
+   "ct": 48,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

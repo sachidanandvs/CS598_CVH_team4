@@ -1,0 +1,637 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.09534946232842247,
+  "A>C": 0.14804719615221756,
+  "A>D": 0.09534946104307895,
+  "B>A": 0.18242551936144574,
+  "B>C": 0.3208212943308302,
+  "B>D": 0.22270013366638422,
+  "C>A": 0.22270014398423357,
+  "C>B": 0.18242552602881168,
+  "C>D": 0.1480472055495773,
+  "D>A": 0.32082129433083023,
+  "D>B": 0.22270014398423357,
+  "D>C": 0.320821300824607
+ },
+ "duel_score": {
+  "A": 1.3063995809236049,
+  "B": 1.612735907508596,
+  "C": 1.381741542127484,
+  "D": 1.6991229694403152
+ },
+ "ranking": [
+  "D",
+  "B",
+  "C",
+  "A"
+ ],
+ "top_margin": 0.5000000051589246,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Move the grey cell to the position of the top-leftmost colored cell in the input.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9992903296951293
+     ],
+     [
+      "example 2",
+      0.09534946240991517
+     ],
+     [
+      "example 3",
+      0.962673110519826
+     ]
+    ],
+    "valid": false,
+    "support": 0.6857709675416235,
+    "option_p": null
+   },
+   {
+    "theory": "Shift the entire colored shape down by one row and left by one column.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.1824255149768702
+     ],
+     [
+      "example 2",
+      0.32082130739238107
+     ],
+     [
+      "example 3",
+      0.004070137785752228
+     ]
+    ],
+    "valid": false,
+    "support": 0.16910565338500116,
+    "option_p": null
+   },
+   {
+    "theory": "Duplicate the colored shape and place the copy at the bottom-left corner of the grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743649562
+     ],
+     [
+      "example 2",
+      0.00033535003186269764
+     ],
+     [
+      "example 3",
+      0.004070137789622113
+     ]
+    ],
+    "valid": false,
+    "support": 0.33306178739548037,
+    "option_p": null
+   },
+   {
+    "theory": "Translate the colored block so its top-left corner aligns with the bottom-left corner of the grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.07585817324837844
+     ],
+     [
+      "example 2",
+      0.001501181997167239
+     ],
+     [
+      "example 3",
+      0.010986941586191536
+     ]
+    ],
+    "valid": false,
+    "support": 0.029448765610579075,
+    "option_p": null
+   },
+   {
+    "theory": "Shift the entire colored shape down by one row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.010986941583977769
+     ],
+     [
+      "example 2",
+      0.005220125642552687
+     ],
+     [
+      "example 3",
+      0.0019267342943907234
+     ]
+    ],
+    "valid": false,
+    "support": 0.006044600506973727,
+    "option_p": null
+   },
+   {
+    "theory": "Shift the entire colored shape left by one column.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.022977372424264852
+     ],
+     [
+      "example 2",
+      4.785094494754089e-06
+     ],
+     [
+      "example 3",
+      0.0001584362359961795
+     ]
+    ],
+    "valid": false,
+    "support": 0.007713531251585262,
+    "option_p": null
+   },
+   {
+    "theory": "Move the colored shape to the bottom-left corner of the grid.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.010986941583861164
+     ],
+     [
+      "example 2",
+      7.889264466772682e-06
+     ],
+     [
+      "example 3",
+      0.0011695103007322877
+     ]
+    ],
+    "valid": false,
+    "support": 0.004054780383020075,
+    "option_p": null
+   },
+   {
+    "theory": "Move the colored shape to the top-left corner of the grid.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0005527785529223724
+     ],
+     [
+      "example 2",
+      1.3007123813395247e-05
+     ],
+     [
+      "example 3",
+      0.00033535003174180655
+     ]
+    ],
+    "valid": false,
+    "support": 0.0003003785694925247,
+    "option_p": null
+   },
+   {
+    "theory": "Reflect the entire colored shape across the vertical midline of the grid.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.017986211874616
+     ],
+     [
+      "example 2",
+      0.5621765009448876
+     ],
+     [
+      "example 3",
+      0.0600866503985871
+     ]
+    ],
+    "valid": false,
+    "support": 0.21341645440603021,
+    "option_p": null
+   },
+   {
+    "theory": "Rotate the entire colored shape 180 degrees around its center.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.5621765009903349
+     ],
+     [
+      "example 2",
+      0.5000000003285547
+     ],
+     [
+      "example 3",
+      0.2227001390188891
+     ]
+    ],
+    "valid": false,
+    "support": 0.4282922134459262,
+    "option_p": null
+   },
+   {
+    "theory": "Mirror the colored shape horizontally and then vertically.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.03732688952011674
+     ],
+     [
+      "example 2",
+      0.3208213075044431
+     ],
+     [
+      "example 3",
+      0.06008665046513692
+     ]
+    ],
+    "valid": false,
+    "support": 0.13941161582989892,
+    "option_p": null
+   },
+   {
+    "theory": "Flip the colored shape vertically and then horizontally.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.02931223274331379
+     ],
+     [
+      "example 2",
+      0.2227001389836359
+     ],
+     [
+      "example 3",
+      0.037326889552092846
+     ]
+    ],
+    "valid": false,
+    "support": 0.0964464204263475,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1791,
+   "ct": 81,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 602,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 566,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 599,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 563,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 601,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 565,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 604,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 568,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1981,
+   "ct": 51,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 594,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 558,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 594,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 558,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 597,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 561,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 597,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 561,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2119,
+   "ct": 57,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 598,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 562,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 598,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 562,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 593,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 665,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 557,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 593,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 665,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 557,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

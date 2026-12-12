@@ -1,0 +1,325 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.22270013882530884,
+  "A>C": 0.06008664975322681,
+  "A>D": 0.18242551491653522,
+  "B>A": 0.1192029314092759,
+  "B>C": 0.01098694254963346,
+  "B>D": 0.09534946939781196,
+  "C>A": 0.1192029204575912,
+  "C>B": 0.14804720367010532,
+  "C>D": 0.22270013366638422,
+  "D>A": 0.07585818263281054,
+  "D>B": 0.22270013882530887,
+  "D>C": 0.060086648490884395
+ },
+ "duel_score": {
+  "A": 1.5754741344976966,
+  "B": 1.316045931017999,
+  "C": 1.679395008500168,
+  "D": 1.4290849259841363
+ },
+ "ranking": [
+  "C",
+  "A",
+  "D",
+  "B"
+ ],
+ "top_margin": 0.5295581353521822,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Take the 3x3 grid formed by the top-left, top-right, and bottom-left corners of the input grid and output it as is.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0009110513591403943
+     ],
+     [
+      "example 2",
+      0.02931223273713457
+     ],
+     [
+      "example 3",
+      0.0031726830719986387
+     ]
+    ],
+    "valid": false,
+    "support": 0.011131989056091201,
+    "option_p": null
+   },
+   {
+    "theory": "Extract the 3x3 subgrid from the top-left corner of the input and use it as the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.00522012563586358
+     ],
+     [
+      "example 2",
+      0.9968273169308283
+     ],
+     [
+      "example 3",
+      0.0011695103003924129
+     ]
+    ],
+    "valid": false,
+    "support": 0.33440565095569474,
+    "option_p": null
+   },
+   {
+    "theory": "Output the 3x3 grid consisting of the top-left, top-right, and bottom-left cells of the input.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.00043055709291199047
+     ],
+     [
+      "example 2",
+      0.002472622945463541
+     ],
+     [
+      "example 3",
+      0.0005527785524085272
+     ]
+    ],
+    "valid": false,
+    "support": 0.0011519861969280195,
+    "option_p": null
+   },
+   {
+    "theory": "Use the top-left, top-right, and bottom-left 3x3 blocks of the input to form the output grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.004070137784479764
+     ],
+     [
+      "example 2",
+      0.017986211879836584
+     ],
+     [
+      "example 3",
+      0.006692851266791405
+     ]
+    ],
+    "valid": false,
+    "support": 0.009583066977035917,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1827,
+   "ct": 113,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 614,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 643,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 607,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 643,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 608,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 645,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 609,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 645,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2057,
+   "ct": 107,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2057,
+   "ct": 113,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2272,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

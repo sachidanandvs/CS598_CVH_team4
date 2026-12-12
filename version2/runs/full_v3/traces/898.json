@@ -1,0 +1,816 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.9241418137109955,
+  "A>C": 0.37754065479083276,
+  "A>D": 5.829128890861192e-05,
+  "B>A": 0.0009110512829862957,
+  "B>C": 0.014063625906851259,
+  "B>D": 4.539787734303019e-05,
+  "C>A": 0.017986211738656763,
+  "C>B": 0.5621765155565326,
+  "C>D": 4.5397863206276456e-05,
+  "D>A": 0.9933071489147365,
+  "D>B": 0.9995694428435226,
+  "D>C": 0.9999898700045496
+ },
+ "duel_score": {
+  "A": 1.644768173927179,
+  "B": 0.26456615147806484,
+  "C": 1.094306987228081,
+  "D": 2.9963586873666754
+ },
+ "ranking": [
+  "D",
+  "A",
+  "C",
+  "B"
+ ],
+ "top_margin": 0.9966244288129139,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Rotate the grid 90 degrees clockwise.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.3775406688140251
+     ],
+     [
+      "example 2",
+      0.4378234991499362
+     ],
+     [
+      "example 3",
+      0.5000000000147945
+     ],
+     [
+      "example 4",
+      0.5621765009145642
+     ]
+    ],
+    "valid": false,
+    "support": 0.46938516722333,
+    "option_p": null
+   },
+   {
+    "theory": "Mirror the grid vertically, then horizontally.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.03732688950187875
+     ],
+     [
+      "example 2",
+      0.029312232731780723
+     ],
+     [
+      "example 3",
+      0.017986211877572482
+     ],
+     [
+      "example 4",
+      0.017986211878557326
+     ]
+    ],
+    "valid": false,
+    "support": 0.02565288649744732,
+    "option_p": null
+   },
+   {
+    "theory": "Translate the grid so its center aligns with the top-left corner, then rotate 90 degrees clockwise.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.00857748526896577
+     ],
+     [
+      "example 2",
+      0.008577485268968968
+     ],
+     [
+      "example 3",
+      0.006692851272166525
+     ],
+     [
+      "example 4",
+      0.017986211895335114
+     ]
+    ],
+    "valid": false,
+    "support": 0.010458508426359094,
+    "option_p": null
+   },
+   {
+    "theory": "Apply a 90-degree clockwise rotation followed by a vertical flip.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.32082130739759585
+     ],
+     [
+      "example 2",
+      0.32082130741299036
+     ],
+     [
+      "example 3",
+      0.3208213073714884
+     ],
+     [
+      "example 4",
+      0.22270013372761846
+     ]
+    ],
+    "valid": false,
+    "support": 0.29629101397742325,
+    "option_p": null
+   },
+   {
+    "theory": "Mirror the grid vertically.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0004305570928351292
+     ],
+     [
+      "example 2",
+      0.0011695103009465497
+     ],
+     [
+      "example 3",
+      0.0007096703050639274
+     ],
+     [
+      "example 4",
+      0.0066928512676551035
+     ]
+    ],
+    "valid": false,
+    "support": 0.0022506472416251775,
+    "option_p": null
+   },
+   {
+    "theory": "Apply a 90-degree counterclockwise rotation.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.777299861189942
+     ],
+     [
+      "example 2",
+      0.6791786927225828
+     ],
+     [
+      "example 3",
+      0.7310585786473927
+     ],
+     [
+      "example 4",
+      0.7772998611966454
+     ]
+    ],
+    "valid": true,
+    "support": 0.7412092484391407,
+    "option_p": {
+     "A": 0.6791786932469941,
+     "B": 0.5000000008216172,
+     "C": 0.6791786936350325,
+     "D": 0.8175744851857256
+    }
+   },
+   {
+    "theory": "Mirror the grid horizontally.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.00026119031029159874
+     ],
+     [
+      "example 2",
+      0.0005527785527038567
+     ],
+     [
+      "example 3",
+      0.00043055709290834283
+     ],
+     [
+      "example 4",
+      0.0019267342956301985
+     ]
+    ],
+    "valid": false,
+    "support": 0.0007928150628834992,
+    "option_p": null
+   },
+   {
+    "theory": "Rotate the grid 90 degrees counterclockwise.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.5621765009135078
+     ],
+     [
+      "example 2",
+      0.4378234991618664
+     ],
+     [
+      "example 3",
+      0.32082130734789255
+     ],
+     [
+      "example 4",
+      0.5000000000373421
+     ]
+    ],
+    "valid": false,
+    "support": 0.45520532686515225,
+    "option_p": null
+   },
+   {
+    "theory": "Flip the grid vertically, then rotate 90 degrees counterclockwise.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.6224593312381108
+     ],
+     [
+      "example 2",
+      0.500000000057566
+     ],
+     [
+      "example 3",
+      0.6224593312310589
+     ],
+     [
+      "example 4",
+      0.5621765009279001
+     ]
+    ],
+    "valid": true,
+    "support": 0.576773790863659,
+    "option_p": {
+     "A": 0.6791786931906483,
+     "B": 0.37754066950267573,
+     "C": 0.7310585792215849,
+     "D": 0.9241418268175899
+    }
+   },
+   {
+    "theory": "Rotate the grid 270 degrees clockwise.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9046505286997099
+     ],
+     [
+      "example 2",
+      0.8807970717664316
+     ],
+     [
+      "example 3",
+      0.9399133496245613
+     ],
+     [
+      "example 4",
+      0.93991334962984
+     ]
+    ],
+    "valid": true,
+    "support": 0.9163185749301357,
+    "option_p": {
+     "A": 0.7310585794688405,
+     "B": 0.3775406701853664,
+     "C": 0.6791786941121788,
+     "D": 0.8807970828047914
+    }
+   },
+   {
+    "theory": "Apply a vertical flip followed by a 90-degree counterclockwise rotation.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.3775406688447549
+     ],
+     [
+      "example 2",
+      0.2689414214297512
+     ],
+     [
+      "example 3",
+      0.5621765009304285
+     ],
+     [
+      "example 4",
+      0.37754066884515
+     ]
+    ],
+    "valid": false,
+    "support": 0.3965498150125211,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 3,
+    "valid_new": 1,
+    "survivors": [
+     "Apply a 90-degree counterclockwise rotation."
+    ],
+    "P": {
+     "A": 0.21789498419883283,
+     "B": 0.10292630568420187,
+     "C": 0.21789498458687118,
+     "D": 0.4612837255300942
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Rotate the grid 270 degrees clockwise.",
+     "Apply a 90-degree counterclockwise rotation.",
+     "Flip the grid vertically, then rotate 90 degrees counterclockwise."
+    ],
+    "P": {
+     "A": 0.20292809427143588,
+     "B": 0.06029446376213123,
+     "C": 0.17753925806137688,
+     "D": 0.5592381839050561
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.20292809427143588,
+   "B": 0.06029446376213123,
+   "C": 0.17753925806137688,
+   "D": 0.5592381839050561
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 2541,
+   "ct": 64,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 665,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 665,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 665,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 611,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 664,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 664,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 664,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 610,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 624,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 616,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2734,
+   "ct": 42,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 607,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 614,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 607,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2820,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2820,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2820,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2820,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2815,
+   "ct": 66,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 614,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 618,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 612,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 619,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2818,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2818,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2818,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2818,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2824,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2824,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2824,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2824,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3130,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

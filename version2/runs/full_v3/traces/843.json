@@ -1,0 +1,669 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.0015011823167643973,
+  "A>C": 0.8175744850834648,
+  "A>D": 0.8175744850834648,
+  "B>A": 0.817574471748733,
+  "B>C": 0.9968273169631173,
+  "B>D": 0.8519528057272544,
+  "C>A": 0.07585818211049714,
+  "C>B": 0.0040701382217706574,
+  "C>D": 0.22270012850745968,
+  "D>A": 0.9959298623445069,
+  "D>B": 0.006692850484689417,
+  "D>C": 0.9914225128122335
+ },
+ "duel_score": {
+  "A": 1.3736438181399784,
+  "B": 2.82704521170794,
+  "C": 0.24840206699045597,
+  "D": 1.5509089031616254
+ },
+ "ranking": [
+  "B",
+  "D",
+  "A",
+  "C"
+ ],
+ "top_margin": 0.9226299776212825,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Expand the input grid by a factor of 2 in both dimensions, then fill each new cell with the color of the corresponding cell in the original grid if it's the same color as the top-left cell of the original grid, otherwise leave it white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.6224593312953276
+     ],
+     [
+      "example 2",
+      0.03732688509998852
+     ],
+     [
+      "example 3",
+      0.07585817960095009
+     ]
+    ],
+    "valid": false,
+    "support": 0.24521479866542206,
+    "option_p": null
+   },
+   {
+    "theory": "Substitute each cell in the input grid with a 2x2 block; color each block based on the color of the original cell, but only if that cell is the same color as the top-left cell of the input grid; otherwise, color the block white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.43782349920325303
+     ],
+     [
+      "example 2",
+      0.0052201256421917025
+     ],
+     [
+      "example 3",
+      0.017986213975441347
+     ]
+    ],
+    "valid": false,
+    "support": 0.15367661294029536,
+    "option_p": null
+   },
+   {
+    "theory": "For each cell in the input grid, create a 2x2 block in the output grid; if the input cell is the same color as the top-left cell, color the entire 2x2 block with that color; otherwise, color it white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.7772998560836539
+     ],
+     [
+      "example 2",
+      0.022977372448421286
+     ],
+     [
+      "example 3",
+      0.03732688953285713
+     ]
+    ],
+    "valid": false,
+    "support": 0.27920137268831074,
+    "option_p": null
+   },
+   {
+    "theory": "Scale the input grid by 2x in both directions, and for each 2x2 block in the output, color it with the color of the top-left cell of the input grid if the corresponding input cell matches it, otherwise white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.3208212881547628
+     ],
+     [
+      "example 2",
+      0.07585817600640818
+     ],
+     [
+      "example 3",
+      0.029312228931124902
+     ]
+    ],
+    "valid": false,
+    "support": 0.1419972310307653,
+    "option_p": null
+   },
+   {
+    "theory": "Replace each cell in the input grid with a 2x2 block; color the entire block with the color of the input cell.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999869928761865
+     ],
+     [
+      "example 2",
+      0.9933071487356024
+     ],
+     [
+      "example 3",
+      0.9706877672921466
+     ]
+    ],
+    "valid": true,
+    "support": 0.9879939696346453,
+    "option_p": {
+     "A": 0.9995694429077228,
+     "B": 0.9997388096900767,
+     "C": 0.999841563764102,
+     "D": 0.9996646499685352
+    }
+   },
+   {
+    "theory": "Scale the grid by a factor of 2 in both dimensions, and color each new cell with the color of the corresponding input cell.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999251537370148
+     ],
+     [
+      "example 2",
+      0.977022627584113
+     ],
+     [
+      "example 3",
+      0.8519528001246591
+     ]
+    ],
+    "valid": true,
+    "support": 0.942966860481929,
+    "option_p": null
+   },
+   {
+    "theory": "Substitute every cell in the input with a 2x2 tile of the same color.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999977396748938
+     ],
+     [
+      "example 2",
+      0.9998766053808316
+     ],
+     [
+      "example 3",
+      0.9984988180062587
+     ]
+    ],
+    "valid": true,
+    "support": 0.9994577210206614,
+    "option_p": {
+     "A": 0.9988304897000623,
+     "B": 0.9995694429074649,
+     "C": 0.999447221447734,
+     "D": 0.9992903296953987
+    }
+   },
+   {
+    "theory": "Expand the grid to twice its size in each dimension, copying the color of each input cell to its corresponding 2x2 region in the output.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999785550413589
+     ],
+     [
+      "example 2",
+      0.9988304896996697
+     ],
+     [
+      "example 3",
+      0.9820137881338645
+     ]
+    ],
+    "valid": true,
+    "support": 0.9936076109582977,
+    "option_p": {
+     "A": 0.9984988180078154,
+     "B": 0.9996646499685261,
+     "C": 0.9988304897005599,
+     "D": 0.9988304897004578
+    }
+   },
+   {
+    "theory": "Replace each cell in the input grid with a 2x2 block; if the cell's color matches the top-left cell's color, color the entire 2x2 block with that color; otherwise, color it white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9890130558624033
+     ],
+     [
+      "example 2",
+      0.11920291743721233
+     ],
+     [
+      "example 3",
+      0.2689414156734418
+     ]
+    ],
+    "valid": false,
+    "support": 0.45905246299101915,
+    "option_p": null
+   },
+   {
+    "theory": "Scale the grid by 2x in both directions, and for each 2x2 block in the output, color it with the color of the top-left cell of the input grid if the corresponding input cell matches it, otherwise white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.5621765012068525
+     ],
+     [
+      "example 2",
+      0.04742586941481669
+     ],
+     [
+      "example 3",
+      0.06008664803709136
+     ]
+    ],
+    "valid": false,
+    "support": 0.2232296728862535,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Substitute every cell in the input with a 2x2 tile of the same color.",
+     "Expand the grid to twice its size in each dimension, copying the color of each input cell to its corresponding 2x2 region in the output.",
+     "Replace each cell in the input grid with a 2x2 block; color the entire block with the color of the input cell."
+    ],
+    "P": {
+     "A": 0.13591028211359552,
+     "B": 0.3903296909028182,
+     "C": 0.2825334244942054,
+     "D": 0.19122660248938095
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 2,
+    "valid_new": 0,
+    "survivors": [
+     "Substitute every cell in the input with a 2x2 tile of the same color.",
+     "Expand the grid to twice its size in each dimension, copying the color of each input cell to its corresponding 2x2 region in the output.",
+     "Replace each cell in the input grid with a 2x2 block; color the entire block with the color of the input cell."
+    ],
+    "P": {
+     "A": 0.13591028211359552,
+     "B": 0.3903296909028182,
+     "C": 0.2825334244942054,
+     "D": 0.19122660248938095
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.13591028211359552,
+   "B": 0.3903296909028182,
+   "C": 0.2825334244942054,
+   "D": 0.19122660248938095
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 217,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 707,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 707,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 707,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 708,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 708,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 708,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2301,
+   "ct": 114,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2268,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2268,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2268,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2268,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3079,
+   "ct": 210,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 702,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 702,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 702,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

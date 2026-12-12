@@ -1,0 +1,513 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B",
+  "D",
+  "G"
+ ],
+ "eliminated": {
+  "A": "a person holding a kite string",
+  "C": "a person holding a kite string",
+  "E": "a person flying a kite",
+  "F": "a person flying a kite",
+  "H": "a person holding a kite string"
+ },
+ "duel_p": {
+  "B>D": 0.999999999409469,
+  "B>G": 0.9999999998682347,
+  "D>B": 3.535626292470321e-05,
+  "D>G": 0.9999996940977366,
+  "G>B": 9.422448168416369e-07,
+  "G>D": 0.00026119030231568546
+ },
+ "duel_score": {
+  "B": 1.999981850384981,
+  "D": 0.9998869303244382,
+  "G": 0.00013121929058063087
+ },
+ "ranking": [
+  "B",
+  "D",
+  "G"
+ ],
+ "top_margin": 0.9999823215732722,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a person flying a kite",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999038976053203
+     ],
+     [
+      "example 2",
+      0.999447221752677
+     ],
+     [
+      "example 3",
+      0.9994472219287951
+     ],
+     [
+      "example 4",
+      0.9998415638962486
+     ],
+     [
+      "example 5",
+      0.999993037748147
+     ],
+     [
+      "example 6",
+      0.9990889494177854
+     ]
+    ],
+    "valid": true,
+    "support": 0.9997265885862376,
+    "option_p": {
+     "A": 0.43782389348138917,
+     "B": 0.9999785550632191,
+     "C": 0.8807972158878705,
+     "D": 0.8807971894783716,
+     "E": 2.7535687304037e-05,
+     "F": 0.0009110536286921677,
+     "G": 0.9820138016281194,
+     "H": 0.22270030744216657
+    }
+   },
+   {
+    "theory": "a child flying a kite",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0024726253571531486
+     ],
+     [
+      "example 2",
+      0.999290329998933
+     ],
+     [
+      "example 3",
+      0.9998601779746985
+     ],
+     [
+      "example 4",
+      0.9998766054885693
+     ],
+     [
+      "example 5",
+      2.7535690129206518e-05
+     ],
+     [
+      "example 6",
+      0.9997388097084169
+     ]
+    ],
+    "valid": false,
+    "support": 0.8002477097055541,
+    "option_p": null
+   },
+   {
+    "theory": "a person holding a kite string",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9820138006454404
+     ],
+     [
+      "example 2",
+      0.9626731428953356
+     ],
+     [
+      "example 3",
+      0.9980732672142514
+     ],
+     [
+      "example 4",
+      0.9997965731635011
+     ],
+     [
+      "example 5",
+      0.9997965731640274
+     ],
+     [
+      "example 6",
+      0.9914225196342559
+     ]
+    ],
+    "valid": true,
+    "support": 0.9942205467642953,
+    "option_p": {
+     "A": 0.060086726494345835,
+     "B": 0.9999417087314126,
+     "C": 0.005220145904640176,
+     "D": 0.9959298675008647,
+     "E": 1.6701429554847575e-05,
+     "F": 0.0008040887078223759,
+     "G": 0.9706878040732055,
+     "H": 0.00026119054707457895
+    }
+   },
+   {
+    "theory": "a person running while flying a kite",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.3775407703358489
+     ],
+     [
+      "example 2",
+      6.144177373880734e-06
+     ],
+     [
+      "example 3",
+      0.99849881927955
+     ],
+     [
+      "example 4",
+      0.04742589905893198
+     ],
+     [
+      "example 5",
+      3.288750590658827e-06
+     ],
+     [
+      "example 6",
+      0.002472626102086429
+     ]
+    ],
+    "valid": false,
+    "support": 0.28518885179075826,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "a person flying a kite",
+     "a person holding a kite string"
+    ],
+    "P": {
+     "A": 4.2271310362133626e-05,
+     "B": 0.9831205231052583,
+     "C": 0.00037220736861333023,
+     "D": 0.012113081707342302,
+     "E": 9.8331717670732e-09,
+     "F": 8.451685550628493e-08,
+     "G": 0.004337387344491576,
+     "H": 1.443481390495462e-05
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 4.2271310362133626e-05,
+   "B": 0.9831205231052583,
+   "C": 0.00037220736861333023,
+   "D": 0.012113081707342302,
+   "E": 9.8331717670732e-09,
+   "F": 8.451685550628493e-08,
+   "G": 0.004337387344491576,
+   "H": 1.443481390495462e-05
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 2969,
+   "ct": 38,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 140,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 576,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 144,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 603,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 1436,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 140,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 576,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 144,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 603,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 1436,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 107,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 141,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 577,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 145,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 604,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 1437,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 142,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 578,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 146,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 605,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 1438,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 276,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 596,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 126,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 240,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 201,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 126,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 277,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 597,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 107,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 241,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 202,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3607,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3607,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3212,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3212,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

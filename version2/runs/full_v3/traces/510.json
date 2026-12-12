@@ -1,0 +1,1278 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "F",
+ "answer_before_round2": "F",
+ "shortlist": [
+  "B",
+  "F",
+  "G",
+  "H"
+ ],
+ "eliminated": {
+  "A": "vertical stripes",
+  "C": "vertical stripes",
+  "D": "vertical stripes",
+  "E": "striped fabric"
+ },
+ "duel_p": {
+  "B>F": 0.010986941952555543,
+  "B>G": 0.9975273773751474,
+  "B>H": 0.9999952149060852,
+  "F>B": 0.04742586796038572,
+  "F>G": 0.9999785550448311,
+  "F>H": 0.9770226310099106,
+  "G>B": 0.02931223128133519,
+  "G>F": 0.00857748345750052,
+  "G>H": 0.9820137894128207,
+  "H>B": 0.9241418215456966,
+  "H>F": 0.0024726230842756283,
+  "H>G": 0.8519527963298946
+ },
+ "duel_score": {
+  "B": 2.0038148067231853,
+  "F": 2.5011950027603977,
+  "G": 0.5852223877008915,
+  "H": 0.9097678028155252
+ },
+ "ranking": [
+  "F",
+  "B",
+  "H",
+  "G"
+ ],
+ "top_margin": 0.5182194630039151,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "vertical stripes",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999646437441558
+     ],
+     [
+      "example 2",
+      1.370957846377418e-06
+     ],
+     [
+      "example 3",
+      0.9998766054821456
+     ],
+     [
+      "example 4",
+      0.9997388097072267
+     ],
+     [
+      "example 5",
+      0.9914225181330399
+     ],
+     [
+      "example 6",
+      0.977022646413547
+     ]
+    ],
+    "valid": true,
+    "support": 0.9936050446960231,
+    "option_p": {
+     "A": 0.0005527786976364014,
+     "B": 0.9996646499768157,
+     "C": 0.022977387313503756,
+     "D": 0.022977382263268797,
+     "E": 0.18242573916146285,
+     "F": 0.9933071516010765,
+     "G": 0.9859363770980362,
+     "H": 0.9914225171063733
+    }
+   },
+   {
+    "theory": "striped fabric",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.43782371326025915
+     ],
+     [
+      "example 2",
+      1.0677029911073313e-06
+     ],
+     [
+      "example 3",
+      0.9999832985856353
+     ],
+     [
+      "example 4",
+      0.9999898700130876
+     ],
+     [
+      "example 5",
+      0.9999921107359784
+     ],
+     [
+      "example 6",
+      0.9999251538081685
+     ]
+    ],
+    "valid": true,
+    "support": 0.8875428292806259,
+    "option_p": {
+     "A": 0.9890130623806008,
+     "B": 0.9999546021510303,
+     "C": 0.9999724643120343,
+     "D": 0.0011695111290043608,
+     "E": 2.5612812665088054e-06,
+     "F": 0.9999938558283409,
+     "G": 0.9999869928756742,
+     "H": 0.9968273184631492
+    }
+   },
+   {
+    "theory": "striped pattern",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9995694431058004
+     ],
+     [
+      "example 2",
+      3.92786339556792e-07
+     ],
+     [
+      "example 3",
+      0.9999938558285842
+     ],
+     [
+      "example 4",
+      0.9999962733612606
+     ],
+     [
+      "example 5",
+      0.999993855828266
+     ],
+     [
+      "example 6",
+      0.9999646437469208
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999036143741664,
+    "option_p": {
+     "A": 0.9999970976881738,
+     "B": 0.9999938558282908,
+     "C": 0.9999921107356955,
+     "D": 0.9999832985867338,
+     "E": 0.22270031817530975,
+     "F": 0.9999982396569137,
+     "G": 0.9999962733612258,
+     "H": 0.9998766054825536
+    }
+   },
+   {
+    "theory": "striped background",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9996646499680581
+     ],
+     [
+      "example 2",
+      3.53562541386694e-05
+     ],
+     [
+      "example 3",
+      0.9992903300005692
+     ],
+     [
+      "example 4",
+      9.610239009342194e-05
+     ],
+     [
+      "example 5",
+      0.9997965731482559
+     ],
+     [
+      "example 6",
+      1.6701429727037376e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.5997766023522231,
+    "option_p": null
+   },
+   {
+    "theory": "vertical stripe pattern on fabric",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9820137947874392
+     ],
+     [
+      "example 2",
+      5.043476467845776e-07
+     ],
+     [
+      "example 3",
+      0.9999724643118008
+     ],
+     [
+      "example 4",
+      0.9999724643112233
+     ],
+     [
+      "example 5",
+      0.9997388097087232
+     ],
+     [
+      "example 6",
+      0.9984988180158337
+     ]
+    ],
+    "valid": true,
+    "support": 0.996039270227004,
+    "option_p": {
+     "A": 5.8291272129477306e-05,
+     "B": 0.9998766053825893,
+     "C": 0.8807971215862007,
+     "D": 6.1441775086171504e-06,
+     "E": 1.3709578575191459e-06,
+     "F": 0.9999417087251395,
+     "G": 0.9995694430935134,
+     "H": 0.9933071512790794
+    }
+   },
+   {
+    "theory": "striped tablecloth with dining setup",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      2.1024339044768118e-07
+     ],
+     [
+      "example 2",
+      1.2751905769729493e-07
+     ],
+     [
+      "example 3",
+      0.9999921107354591
+     ],
+     [
+      "example 4",
+      1.6373770525485199e-07
+     ],
+     [
+      "example 5",
+      3.05902335608682e-07
+     ],
+     [
+      "example 6",
+      1.6373770488893476e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.19999859087131905,
+    "option_p": null
+   },
+   {
+    "theory": "striped clothing on person",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      1.3709578527622285e-06
+     ],
+     [
+      "example 2",
+      1.5534971883803686e-06
+     ],
+     [
+      "example 3",
+      1.760342993185172e-06
+     ],
+     [
+      "example 4",
+      0.9999977396748206
+     ],
+     [
+      "example 5",
+      1.0129987290600837e-05
+     ],
+     [
+      "example 6",
+      0.9999921107358156
+     ]
+    ],
+    "valid": false,
+    "support": 0.4000006588476217,
+    "option_p": null
+   },
+   {
+    "theory": "striped surface with scattered gold dots",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999038976142158
+     ],
+     [
+      "example 2",
+      8.315279244364866e-07
+     ],
+     [
+      "example 3",
+      5.8291271059464114e-05
+     ],
+     [
+      "example 4",
+      7.484626148205142e-05
+     ],
+     [
+      "example 5",
+      7.889264425155468e-06
+     ],
+     [
+      "example 6",
+      2.144495826313801e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.20001327387388912,
+    "option_p": null
+   },
+   {
+    "theory": "vertical stripes with gold accents",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9999785550614516
+     ],
+     [
+      "example 2",
+      5.3157849567184604e-08
+     ],
+     [
+      "example 3",
+      0.0031726868409319106
+     ],
+     [
+      "example 4",
+      0.005220128763106683
+     ],
+     [
+      "example 5",
+      0.0007096709443204342
+     ],
+     [
+      "example 6",
+      0.0031726874735615515
+     ]
+    ],
+    "valid": false,
+    "support": 0.20245074581667444,
+    "option_p": null
+   },
+   {
+    "theory": "striped socks with animal motifs",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      4.13993753492443e-08
+     ],
+     [
+      "example 2",
+      6.475945649030234e-07
+     ],
+     [
+      "example 3",
+      2.3823696580456449e-07
+     ],
+     [
+      "example 4",
+      8.315279245182628e-07
+     ],
+     [
+      "example 5",
+      1.855391453078388e-07
+     ],
+     [
+      "example 6",
+      1.444980206164724e-07
+     ]
+    ],
+    "valid": false,
+    "support": 4.094793242300324e-07,
+    "option_p": null
+   },
+   {
+    "theory": "striped tablecloth with blue and white pattern",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      1.3440409725886847e-08
+     ],
+     [
+      "example 2",
+      6.825603710115543e-08
+     ],
+     [
+      "example 3",
+      0.9999869928765083
+     ],
+     [
+      "example 4",
+      3.059023350036381e-07
+     ],
+     [
+      "example 5",
+      0.8175745482674657
+     ],
+     [
+      "example 6",
+      3.0590233427090263e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.36351244424093604,
+    "option_p": null
+   },
+   {
+    "theory": "striped blazer with black and white pattern",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      3.0590233487421027e-07
+     ],
+     [
+      "example 2",
+      4.6911637963435626e-08
+     ],
+     [
+      "example 3",
+      1.8553914545289846e-07
+     ],
+     [
+      "example 4",
+      0.9999952149057937
+     ],
+     [
+      "example 5",
+      1.6373770515327622e-07
+     ],
+     [
+      "example 6",
+      7.33820797308013e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.1999993207811553,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "striped pattern",
+     "vertical stripes",
+     "striped fabric"
+    ],
+    "P": {
+     "A": 0.05832772898151476,
+     "B": 0.4565338548160956,
+     "C": 0.11340658430658582,
+     "D": 0.05783004449912174,
+     "E": 2.734143963490901e-05,
+     "F": 0.1304873139164537,
+     "G": 0.12147352067738991,
+     "H": 0.0619136113632037
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "striped pattern",
+     "vertical stripe pattern on fabric",
+     "vertical stripes"
+    ],
+    "P": {
+     "A": 0.049776579360506015,
+     "B": 0.47606064976244156,
+     "C": 0.04989824156472349,
+     "D": 0.04977885474276808,
+     "E": 2.3536060709063837e-05,
+     "F": 0.22604003312621213,
+     "G": 0.09423343010102371,
+     "H": 0.054188675281616056
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "striped pattern",
+     "vertical stripe pattern on fabric",
+     "vertical stripes"
+    ],
+    "P": {
+     "A": 0.049776579360506015,
+     "B": 0.47606064976244156,
+     "C": 0.04989824156472349,
+     "D": 0.04977885474276808,
+     "E": 2.3536060709063837e-05,
+     "F": 0.22604003312621213,
+     "G": 0.09423343010102371,
+     "H": 0.054188675281616056
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.049776579360506015,
+   "B": 0.47606064976244156,
+   "C": 0.04989824156472349,
+   "D": 0.04977885474276808,
+   "E": 2.3536060709063837e-05,
+   "F": 0.22604003312621213,
+   "G": 0.09423343010102371,
+   "H": 0.054188675281616056
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 26,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 289,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1843,
+   "ct": 39,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1982,
+   "ct": 44,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "E",
+ "answer_before_round2": "E",
+ "shortlist": [
+  "A",
+  "E"
+ ],
+ "eliminated": {
+  "B": "Subject positioned horizontally with a blurred background and a thin, dark line beneath",
+  "C": "Subject positioned horizontally with a blurred background and a thin, dark line beneath",
+  "D": "Subject positioned horizontally with a blurred background and a thin, dark line beneath",
+  "F": "Subject positioned horizontally with a blurred background and a thin, dark line beneath",
+  "G": "Subject positioned horizontally with a blurred background and a thin, dark line beneath",
+  "H": "Subject positioned horizontally with a blurred background and a thin, dark line beneath"
+ },
+ "duel_p": {
+  "A>E": 0.5,
+  "E>A": 0.7772998560157665
+ },
+ "duel_score": {
+  "A": 0.3613500719921168,
+  "E": 0.6386499280078832
+ },
+ "ranking": [
+  "E",
+  "A"
+ ],
+ "top_margin": 0.6386499280078832,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Object with a continuous, curved, and symmetrical arrangement of identical elements",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729534153
+     ],
+     [
+      "example 2",
+      0.9997388096843062
+     ],
+     [
+      "example 3",
+      7.88926443872645e-06
+     ],
+     [
+      "example 4",
+      0.3775408359034622
+     ],
+     [
+      "example 5",
+      0.0001584362644790359
+     ],
+     [
+      "example 6",
+      0.9999724643137075
+     ]
+    ],
+    "valid": false,
+    "support": 0.6754414238238741,
+    "option_p": null
+   },
+   {
+    "theory": "Item featuring a single, unbroken line of uniformly spaced gemstones",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9992903296273343
+     ],
+     [
+      "example 2",
+      0.9997388097040598
+     ],
+     [
+      "example 3",
+      2.260325099096554e-06
+     ],
+     [
+      "example 4",
+      1.0677029952395544e-06
+     ],
+     [
+      "example 5",
+      3.7266388318055575e-06
+     ],
+     [
+      "example 6",
+      0.9999646437461382
+     ]
+    ],
+    "valid": false,
+    "support": 0.5997999540082927,
+    "option_p": null
+   },
+   {
+    "theory": "Subject positioned horizontally with a blurred background and a thin, dark line beneath",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.562176761312902
+     ],
+     [
+      "example 2",
+      0.952574140986801
+     ],
+     [
+      "example 3",
+      0.9997965729473869
+     ],
+     [
+      "example 4",
+      0.0009110517851618892
+     ],
+     [
+      "example 5",
+      0.9999038976059376
+     ],
+     [
+      "example 6",
+      0.9626731265438375
+     ]
+    ],
+    "valid": true,
+    "support": 0.895424899879373,
+    "option_p": {
+     "A": 0.5000001602521401,
+     "B": 4.785094478654116e-06,
+     "C": 0.017986230819252314,
+     "D": 1.0677029933171257e-06,
+     "E": 0.22270029930062107,
+     "F": 0.029312253726044554,
+     "G": 9.61023908391463e-05,
+     "H": 7.889264430231247e-06
+    }
+   },
+   {
+    "theory": "Jewelry piece with a full, uninterrupted band of round-cut stones",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9995694429056989
+     ],
+     [
+      "example 2",
+      7.48462624335033e-05
+     ],
+     [
+      "example 3",
+      1.8553914588999663e-07
+     ],
+     [
+      "example 4",
+      1.0677029955452725e-06
+     ],
+     [
+      "example 5",
+      3.0590233608883185e-07
+     ],
+     [
+      "example 6",
+      0.9770226315787638
+     ]
+    ],
+    "valid": false,
+    "support": 0.3953336588704456,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Subject positioned horizontally with a blurred background and a thin, dark line beneath"
+    ],
+    "P": {
+     "A": 0.7488292303318137,
+     "B": 7.489036406900897e-05,
+     "C": 0.013715293176278327,
+     "D": 7.489036406900897e-05,
+     "E": 0.2145432278855477,
+     "F": 0.022612687150084118,
+     "G": 7.489036406900897e-05,
+     "H": 7.489036406900897e-05
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.7488292303318137,
+   "B": 7.489036406900897e-05,
+   "C": 0.013715293176278327,
+   "D": 7.489036406900897e-05,
+   "E": 0.2145432278855477,
+   "F": 0.022612687150084118,
+   "G": 7.489036406900897e-05,
+   "H": 7.489036406900897e-05
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 70,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,578 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.7772998663336158,
+  "A>C": 0.5621765008857982,
+  "A>D": 0.3775406687981454,
+  "B>A": 0.1480472036701053,
+  "B>C": 0.3775406687981454,
+  "B>D": 0.14804719803168948,
+  "C>A": 0.07585818576669104,
+  "C>B": 0.18242552380635635,
+  "C>D": 0.0953494629710942,
+  "D>A": 0.3775406828054583,
+  "D>B": 0.5621765008857981,
+  "D>C": 0.5621765008857982
+ },
+ "duel_score": {
+  "A": 2.0577854818876524,
+  "B": 1.075866589737085,
+  "C": 0.9258697509872,
+  "D": 1.9404781773880628
+ },
+ "ranking": [
+  "A",
+  "D",
+  "B",
+  "C"
+ ],
+ "top_margin": 0.49999999299634357,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Extend each colored block horizontally to fill the entire row, with a gray block in between the two original blocks.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9994472214476362
+     ],
+     [
+      "example 2",
+      0.9998415637640234
+     ]
+    ],
+    "valid": true,
+    "support": 0.9996443926058298,
+    "option_p": {
+     "A": 0.14804720026549414,
+     "B": 0.022977372489816506,
+     "C": 0.04742587362575188,
+     "D": 0.01406362644389406
+    }
+   },
+   {
+    "theory": "Connect the leftmost and rightmost colored cells with a continuous horizontal line, using gray for the middle section.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999251537370207
+     ],
+     [
+      "example 2",
+      0.9999038976078634
+     ]
+    ],
+    "valid": true,
+    "support": 0.999914525672442,
+    "option_p": {
+     "A": 0.07585817355142165,
+     "B": 0.017986211948901844,
+     "C": 0.029312232831183786,
+     "D": 0.014063626441499295
+    }
+   },
+   {
+    "theory": "For each row with colored cells, expand the colored regions to cover the entire row, placing a gray cell between the two original colored segments.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9984988180068312
+     ],
+     [
+      "example 2",
+      0.9994472214476938
+     ]
+    ],
+    "valid": true,
+    "support": 0.9989730197272625,
+    "option_p": null
+   },
+   {
+    "theory": "Merge the left and right colored regions into a single horizontal strip across the row, inserting a gray cell between them.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729534497
+     ],
+     [
+      "example 2",
+      0.9999251537370175
+     ]
+    ],
+    "valid": true,
+    "support": 0.9998608633452336,
+    "option_p": {
+     "A": 0.07585817343058776,
+     "B": 0.014063626459494168,
+     "C": 0.03732688961452758,
+     "D": 0.010986941593775867
+    }
+   },
+   {
+    "theory": "Extend the left colored block to the right and the right colored block to the left until they meet in the middle, replacing the meeting point with a gray cell.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087274943
+     ],
+     [
+      "example 2",
+      0.9999546021475817
+     ]
+    ],
+    "valid": true,
+    "support": 0.999948155437538,
+    "option_p": {
+     "A": 0.14804720042818706,
+     "B": 0.029312232819927685,
+     "C": 0.06008665056245028,
+     "D": 0.022977372459147424
+    }
+   },
+   {
+    "theory": "Create a horizontal strip spanning the entire row by merging the left and right colored segments with a gray cell separating them.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9997388096898683
+     ],
+     [
+      "example 2",
+      0.9999038976078661
+     ]
+    ],
+    "valid": true,
+    "support": 0.9998213536488672,
+    "option_p": null
+   },
+   {
+    "theory": "Connect the leftmost and rightmost colored cells with a continuous horizontal band, using gray for the overlapping area between the two original blocks.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999038976078776
+     ],
+     [
+      "example 2",
+      0.9998766053808531
+     ]
+    ],
+    "valid": true,
+    "support": 0.9998902514943653,
+    "option_p": {
+     "A": 0.0953494627344518,
+     "B": 0.02297737251717134,
+     "C": 0.03732688970277138,
+     "D": 0.01798621190323393
+    }
+   },
+   {
+    "theory": "Form a single horizontal band across the row by extending both colored blocks to meet in the center, replacing the central intersection with a gray cell.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.999447221447641
+     ],
+     [
+      "example 2",
+      0.9996646499683717
+     ]
+    ],
+    "valid": true,
+    "support": 0.9995559357080064,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Connect the leftmost and rightmost colored cells with a continuous horizontal line, using gray for the middle section.",
+     "Merge the left and right colored regions into a single horizontal strip across the row, inserting a gray cell between them.",
+     "Extend each colored block horizontally to fill the entire row, with a gray block in between the two original blocks."
+    ],
+    "P": {
+     "A": 0.5976065425737285,
+     "B": 0.10466319667662809,
+     "C": 0.22138171847321653,
+     "D": 0.07634854227642693
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Extend the left colored block to the right and the right colored block to the left until they meet in the middle, replacing the meeting point with a gray cell.",
+     "Connect the leftmost and rightmost colored cells with a continuous horizontal line, using gray for the middle section.",
+     "Connect the leftmost and rightmost colored cells with a continuous horizontal band, using gray for the overlapping area between the two original blocks."
+    ],
+    "P": {
+     "A": 0.5765316215095282,
+     "B": 0.11882962784619056,
+     "C": 0.2120941476475778,
+     "D": 0.09254460299670354
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [
+     "Extend the left colored block to the right and the right colored block to the left until they meet in the middle, replacing the meeting point with a gray cell.",
+     "Connect the leftmost and rightmost colored cells with a continuous horizontal line, using gray for the middle section.",
+     "Connect the leftmost and rightmost colored cells with a continuous horizontal band, using gray for the overlapping area between the two original blocks."
+    ],
+    "P": {
+     "A": 0.5765316215095282,
+     "B": 0.11882962784619056,
+     "C": 0.2120941476475778,
+     "D": 0.09254460299670354
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.5765316215095282,
+   "B": 0.11882962784619056,
+   "C": 0.2120941476475778,
+   "D": 0.09254460299670354
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 843,
+   "ct": 106,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 426,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 426,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 426,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 426,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 432,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 432,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 427,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 427,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1006,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1006,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1006,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1006,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1007,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1007,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1007,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1007,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1006,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1006,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1006,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1006,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 991,
+   "ct": 115,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 436,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 436,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 427,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 427,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 431,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 431,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 432,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 432,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1016,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1016,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1016,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1016,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1011,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1011,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1011,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1011,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1090,
+   "ct": 115,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1180,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

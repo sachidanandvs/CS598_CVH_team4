@@ -1,0 +1,403 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.014063627275689758,
+  "A>C": 0.005220124847216005,
+  "A>D": 0.010986942428193881,
+  "B>A": 0.7772998663336157,
+  "B>C": 0.037326889084349245,
+  "B>D": 0.04742586829697802,
+  "C>A": 0.022977370411809042,
+  "C>B": 0.0229773719171594,
+  "C>D": 0.01406362699159119,
+  "D>A": 0.11920293297380237,
+  "D>B": 0.029312232235297192,
+  "D>C": 0.11920292202211756
+ },
+ "duel_score": {
+  "A": 1.0553952624159362,
+  "B": 1.8978496961433984,
+  "C": 1.4491342166834384,
+  "D": 1.597620824757227
+ },
+ "ranking": [
+  "B",
+  "D",
+  "C",
+  "A"
+ ],
+ "top_margin": 0.5090568180308404,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Replace every cell that is part of the cross-shaped pattern with a 2x2 block of the same color, centered on the original cell.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0024726229466238863
+     ],
+     [
+      "example 2",
+      0.0066928512715342435
+     ],
+     [
+      "example 3",
+      0.0052201256430797
+     ]
+    ],
+    "valid": false,
+    "support": 0.004795199953745943,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, place a 2x2 square of the same color at the position of the cell, but shifted down and right by one cell.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.04742587355013319
+     ],
+     [
+      "example 2",
+      0.03732688949259082
+     ],
+     [
+      "example 3",
+      0.07585817325057907
+     ]
+    ],
+    "valid": false,
+    "support": 0.05353697876443436,
+    "option_p": null
+   },
+   {
+    "theory": "Transform the input by replacing each colored cell with a 2x2 block of the same color, positioned such that the top-left corner of the block is at the original cell's position.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.07585817324357756
+     ],
+     [
+      "example 2",
+      0.5621765009083944
+     ],
+     [
+      "example 3",
+      0.5621765009155644
+     ]
+    ],
+    "valid": false,
+    "support": 0.4000703916891788,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell, create a 2x2 square of the same color starting at the cell's position, effectively expanding each cell into a 2x2 block.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.000430557093067969
+     ],
+     [
+      "example 2",
+      0.001926734294873906
+     ],
+     [
+      "example 3",
+      0.004070137785845967
+     ]
+    ],
+    "valid": false,
+    "support": 0.002142476391262614,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, place a 2x2 block of the same color at the position of the cell, but shifted down and right by one cell.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.03732688951535501
+     ],
+     [
+      "example 2",
+      0.03732688949172366
+     ],
+     [
+      "example 3",
+      0.07585817324569706
+     ]
+    ],
+    "valid": false,
+    "support": 0.05017065075092524,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell, place a 2x2 block of the same color starting at the cell's position, effectively expanding each cell into a 2x2 block.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0011695103011124283
+     ],
+     [
+      "example 2",
+      0.0015011819942114613
+     ],
+     [
+      "example 3",
+      0.00317268307021594
+     ]
+    ],
+    "valid": false,
+    "support": 0.0019477917885132765,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 1,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 1,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 148,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2232,
+   "ct": 148,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2290,
+   "ct": 148,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

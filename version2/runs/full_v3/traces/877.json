@@ -1,0 +1,785 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.9525741318713182,
+  "A>C": 0.5621765008857982,
+  "A>D": 0.679178699175393,
+  "B>A": 0.679178686187839,
+  "B>C": 0.6224593312018546,
+  "B>D": 0.37754066879814546,
+  "C>A": 0.8519527944504227,
+  "C>B": 0.880797076413356,
+  "C>D": 0.9241418205010699,
+  "D>A": 0.9626731090415679,
+  "D>B": 0.904650536386234,
+  "D>C": 0.9399133464597458
+ },
+ "duel_score": {
+  "A": 1.3500623711263398,
+  "B": 0.9705784707584654,
+  "C": 1.7661712564087249,
+  "D": 1.9131879017064697
+ },
+ "ranking": [
+  "D",
+  "C",
+  "A",
+  "B"
+ ],
+ "top_margin": 0.507885762979338,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Replace every solid colored region with a checkerboard pattern of that color and white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999646437450682
+     ],
+     [
+      "example 2",
+      0.9999869928761875
+     ],
+     [
+      "example 3",
+      0.9999970976880148
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999829114364235,
+    "option_p": {
+     "A": 0.9999869928761896,
+     "B": 0.9999982396569967,
+     "C": 0.9999986290421395,
+     "D": 0.9999952149055061
+    }
+   },
+   {
+    "theory": "In each colored block, convert it to a checkerboard by alternating its color with white in a grid pattern.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087274936
+     ],
+     [
+      "example 2",
+      0.9999832985701922
+     ],
+     [
+      "example 3",
+      0.9998766053808346
+     ]
+    ],
+    "valid": true,
+    "support": 0.99993387089284,
+    "option_p": {
+     "A": 0.9999724643121897,
+     "B": 0.9999952149055059,
+     "C": 0.999997739674894,
+     "D": 0.9999898700126448
+    }
+   },
+   {
+    "theory": "Apply a checkerboard pattern to all filled regions, preserving their original color for the 'on' squares.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.998830489699821
+     ],
+     [
+      "example 2",
+      0.9968273169324622
+     ],
+     [
+      "example 3",
+      0.9996646499683725
+     ]
+    ],
+    "valid": true,
+    "support": 0.9984408188668853,
+    "option_p": null
+   },
+   {
+    "theory": "For each contiguous colored area, create a checkerboard within it by inverting every other cell to white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9992903296951544
+     ],
+     [
+      "example 2",
+      0.9999646437450673
+     ],
+     [
+      "example 3",
+      0.9998415637640066
+     ]
+    ],
+    "valid": true,
+    "support": 0.9996988457347428,
+    "option_p": {
+     "A": 0.9999724643121872,
+     "B": 0.9999962733611605,
+     "C": 0.9999982396569969,
+     "D": 0.9999921107355346
+    }
+   },
+   {
+    "theory": "In each colored region, apply a checkerboard pattern where the top-left cell of the region is white.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9525741264913886
+     ],
+     [
+      "example 2",
+      0.9992903296952077
+     ],
+     [
+      "example 3",
+      0.998073265706211
+     ]
+    ],
+    "valid": true,
+    "support": 0.9833125739642691,
+    "option_p": null
+   },
+   {
+    "theory": "In each colored region, apply a checkerboard pattern where the top-left cell of the region is the same color as the region's background (white).",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.1824255149862604
+     ],
+     [
+      "example 2",
+      0.02297737244269062
+     ],
+     [
+      "example 3",
+      0.622459331292395
+     ]
+    ],
+    "valid": false,
+    "support": 0.2759540729071153,
+    "option_p": null
+   },
+   {
+    "theory": "In each colored region, apply a checkerboard pattern where the top-left cell of the region is black (but since grid is white, it means white).",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8519528002306688
+     ],
+     [
+      "example 2",
+      0.9525741265711016
+     ],
+     [
+      "example 3",
+      0.9525741265559277
+     ]
+    ],
+    "valid": true,
+    "support": 0.9190336844525661,
+    "option_p": null
+   },
+   {
+    "theory": "In each colored region, apply a checkerboard pattern where the top-left cell of the region is the color of the region's top-left corner in the input.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9890130584237823
+     ],
+     [
+      "example 2",
+      0.9995694429073437
+     ],
+     [
+      "example 3",
+      0.9988304896998353
+     ]
+    ],
+    "valid": true,
+    "support": 0.9958043303436538,
+    "option_p": null
+   },
+   {
+    "theory": "In each colored region, apply a checkerboard pattern where the top-left cell of the region retains its original color and alternates with white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9990889486413042
+     ],
+     [
+      "example 2",
+      0.9999724643121796
+     ],
+     [
+      "example 3",
+      0.9999251537370165
+     ]
+    ],
+    "valid": true,
+    "support": 0.9996621888968334,
+    "option_p": null
+   },
+   {
+    "theory": "Convert each solid-colored block into a checkerboard by starting with the original color in the top-left corner of the block and alternating with white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9998415637640152
+     ],
+     [
+      "example 2",
+      0.9999869928761869
+     ],
+     [
+      "example 3",
+      0.9999921107355334
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999402224585786,
+    "option_p": {
+     "A": 0.9999546021476095,
+     "B": 0.9999938558224701,
+     "C": 0.9999970976880153,
+     "D": 0.9999869928761904
+    }
+   },
+   {
+    "theory": "For every contiguous colored area, invert the color of every other cell in a checkerboard fashion, beginning with the top-left cell of that area.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9998415637640061
+     ],
+     [
+      "example 2",
+      0.999964643745067
+     ],
+     [
+      "example 3",
+      0.999903897607857
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999033683723101,
+    "option_p": null
+   },
+   {
+    "theory": "Apply a checkerboard pattern within each colored region such that the color of the top-left cell of the region remains unchanged and alternates with white in every subsequent cell.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729534446
+     ],
+     [
+      "example 2",
+      0.9996646499684346
+     ],
+     [
+      "example 3",
+      0.9999251537370195
+     ]
+    ],
+    "valid": true,
+    "support": 0.9997954588862995,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Replace every solid colored region with a checkerboard pattern of that color and white.",
+     "In each colored block, convert it to a checkerboard by alternating its color with white in a grid pattern.",
+     "For each contiguous colored area, create a checkerboard within it by inverting every other cell to white."
+    ],
+    "P": {
+     "A": 0.25,
+     "B": 0.25,
+     "C": 0.25,
+     "D": 0.25
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Replace every solid colored region with a checkerboard pattern of that color and white.",
+     "In each colored block, convert it to a checkerboard by alternating its color with white in a grid pattern.",
+     "For each contiguous colored area, create a checkerboard within it by inverting every other cell to white."
+    ],
+    "P": {
+     "A": 0.25,
+     "B": 0.25,
+     "C": 0.25,
+     "D": 0.25
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Replace every solid colored region with a checkerboard pattern of that color and white.",
+     "Convert each solid-colored block into a checkerboard by starting with the original color in the top-left corner of the block and alternating with white.",
+     "In each colored block, convert it to a checkerboard by alternating its color with white in a grid pattern."
+    ],
+    "P": {
+     "A": 0.25000000000000006,
+     "B": 0.25000000000000006,
+     "C": 0.25000000000000006,
+     "D": 0.25000000000000006
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.25000000000000006,
+   "B": 0.25000000000000006,
+   "C": 0.25000000000000006,
+   "D": 0.25000000000000006
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1899,
+   "ct": 91,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 636,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 636,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 641,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 641,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 641,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 641,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2182,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2182,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2182,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2182,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2188,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2188,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2188,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2188,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2187,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2187,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2187,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2187,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3012,
+   "ct": 127,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 641,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 641,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3061,
+   "ct": 129,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 648,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 648,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 648,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 648,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 649,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 649,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 653,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 653,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

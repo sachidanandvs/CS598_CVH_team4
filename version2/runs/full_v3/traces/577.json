@@ -1,0 +1,987 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "G",
+ "answer_before_round2": "G",
+ "shortlist": [
+  "B",
+  "D",
+  "G"
+ ],
+ "eliminated": {
+  "A": "a symbol with a central V-shape and two outward curves",
+  "C": "a shape with two identical curved ends",
+  "E": "a symbol with a central V-shape and two outward curves",
+  "F": "a symbol with a central V-shape and two outward curves",
+  "H": "a shape with two identical curved ends"
+ },
+ "duel_p": {
+  "B>D": 0.9999546021424577,
+  "B>G": 0.008577485104836462,
+  "D>B": 0.0031726821422124844,
+  "D>G": 5.829127574623883e-05,
+  "G>B": 0.9999646437328616,
+  "G>D": 0.9999994956526544
+ },
+ "duel_score": {
+  "B": 1.00269738068611,
+  "D": 0.00163843781142331,
+  "G": 1.9956641815024665
+ },
+ "ranking": [
+  "G",
+  "B",
+  "D"
+ ],
+ "top_margin": 0.9956935793140126,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a single continuous curved stroke",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.02297737915389094
+     ],
+     [
+      "example 2",
+      0.029312239312520093
+     ],
+     [
+      "example 3",
+      0.0019267352050468423
+     ],
+     [
+      "example 4",
+      0.008577487368786845
+     ],
+     [
+      "example 5",
+      0.00247262380467045
+     ],
+     [
+      "example 6",
+      0.001169510504618842
+     ]
+    ],
+    "valid": false,
+    "support": 0.013053292968983035,
+    "option_p": null
+   },
+   {
+    "theory": "a shape with two identical curved ends",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.977022638503296
+     ],
+     [
+      "example 2",
+      0.9525741383779314
+     ],
+     [
+      "example 3",
+      0.9984988178575287
+     ],
+     [
+      "example 4",
+      0.989013057866271
+     ],
+     [
+      "example 5",
+      0.9399133643827098
+     ],
+     [
+      "example 6",
+      0.9626731169977231
+     ]
+    ],
+    "valid": true,
+    "support": 0.97595635392055,
+    "option_p": {
+     "A": 0.11920316221875728,
+     "B": 0.9820137963631577,
+     "C": 0.06008668723771405,
+     "D": 0.5000001583954189,
+     "E": 0.14804729059315627,
+     "F": 0.2689416873086504,
+     "G": 0.970687773052223,
+     "H": 0.060086682447214476
+    }
+   },
+   {
+    "theory": "a symmetrical figure with a central axis",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9998766055010881
+     ],
+     [
+      "example 2",
+      0.07585824134305232
+     ],
+     [
+      "example 3",
+      0.99990389760432
+     ],
+     [
+      "example 4",
+      0.14804734136795994
+     ],
+     [
+      "example 5",
+      0.3775408510153732
+     ],
+     [
+      "example 6",
+      0.07585821760233644
+     ]
+    ],
+    "valid": false,
+    "support": 0.5202453873663587,
+    "option_p": null
+   },
+   {
+    "theory": "a minimalist abstract symbol with no sharp angles",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9990889490027575
+     ],
+     [
+      "example 2",
+      0.9984988180933784
+     ],
+     [
+      "example 3",
+      0.6224594191509296
+     ],
+     [
+      "example 4",
+      0.9241418309391627
+     ],
+     [
+      "example 5",
+      0.9626731260145737
+     ],
+     [
+      "example 6",
+      0.9046505420141625
+     ]
+    ],
+    "valid": true,
+    "support": 0.957810653212807,
+    "option_p": {
+     "A": 0.9998766055040191,
+     "B": 0.9980732659261662,
+     "C": 0.9999546021468121,
+     "D": 0.9990889490448666,
+     "E": 0.9999869928761891,
+     "F": 0.9999724643112702,
+     "G": 0.9820137956160813,
+     "H": 0.1824255810636585
+    }
+   },
+   {
+    "theory": "a figure with exactly two curved segments",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.07585820572077741
+     ],
+     [
+      "example 2",
+      0.777299895280115
+     ],
+     [
+      "example 3",
+      0.06008668607768827
+     ],
+     [
+      "example 4",
+      0.6791787523686995
+     ],
+     [
+      "example 5",
+      0.8519528275229535
+     ],
+     [
+      "example 6",
+      0.6224593621564369
+     ]
+    ],
+    "valid": false,
+    "support": 0.6013498086097965,
+    "option_p": null
+   },
+   {
+    "theory": "a shape formed by two mirrored arcs",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9947798758439771
+     ],
+     [
+      "example 2",
+      0.9933071516258534
+     ],
+     [
+      "example 3",
+      0.9947798760289398
+     ],
+     [
+      "example 4",
+      0.9770226371804647
+     ],
+     [
+      "example 5",
+      0.9820137951507981
+     ],
+     [
+      "example 6",
+      0.9399133598448312
+     ]
+    ],
+    "valid": true,
+    "support": 0.9883806671660066,
+    "option_p": {
+     "A": 0.18242585517349796,
+     "B": 0.99682731841901,
+     "C": 0.9770226367396663,
+     "D": 0.9046505780390176,
+     "E": 0.6791788338084597,
+     "F": 0.1192030680786148,
+     "G": 0.9914225150384549,
+     "H": 0.029312248696622193
+    }
+   },
+   {
+    "theory": "a symbol with a central V-shape and two outward curves",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9046505587179098
+     ],
+     [
+      "example 2",
+      0.9859363726946753
+     ],
+     [
+      "example 3",
+      0.9975273770726315
+     ],
+     [
+      "example 4",
+      0.9525741379594888
+     ],
+     [
+      "example 5",
+      0.9525741365969689
+     ],
+     [
+      "example 6",
+      0.9914225145872306
+     ]
+    ],
+    "valid": true,
+    "support": 0.976006907782199,
+    "option_p": {
+     "A": 0.0011695141409377645,
+     "B": 0.9968273183180539,
+     "C": 0.00012339472023417027,
+     "D": 0.9933071520767431,
+     "E": 0.0005527789996635519,
+     "F": 0.0024726279496700932,
+     "G": 0.9706877731660007,
+     "H": 0.0002034271930517991
+    }
+   },
+   {
+    "theory": "an abstract form resembling a bowtie with curved edges",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9992903297411626
+     ],
+     [
+      "example 2",
+      0.9859363737660601
+     ],
+     [
+      "example 3",
+      0.9999251538092448
+     ],
+     [
+      "example 4",
+      0.989013063121248
+     ],
+     [
+      "example 5",
+      0.9525741358487343
+     ],
+     [
+      "example 6",
+      0.924141825483716
+     ]
+    ],
+    "valid": true,
+    "support": 0.98534781125729,
+    "option_p": {
+     "A": 0.0140636631792691,
+     "B": 0.9998766055045493,
+     "C": 0.5000001771201169,
+     "D": 0.9241418583324035,
+     "E": 0.2227002862309307,
+     "F": 0.148047395084513,
+     "G": 0.9859363738493804,
+     "H": 0.4378236972647972
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "a shape with two identical curved ends",
+     "a minimalist abstract symbol with no sharp angles"
+    ],
+    "P": {
+     "A": 0.09804736457790302,
+     "B": 0.3249967719908985,
+     "C": 0.12038607730755108,
+     "D": 0.019000972726007738,
+     "E": 0.12102743008651212,
+     "F": 0.12216074534179948,
+     "G": 0.19400470755163796,
+     "H": 0.0003759304176902293
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "a shape formed by two mirrored arcs",
+     "an abstract form resembling a bowtie with curved edges",
+     "a symbol with a central V-shape and two outward curves"
+    ],
+    "P": {
+     "A": 0.00015886538389264223,
+     "B": 0.7587545953784176,
+     "C": 0.03005908177780306,
+     "D": 0.10341420611447086,
+     "E": 0.0015066443315325825,
+     "F": 0.00010429434794608574,
+     "G": 0.10594883235377804,
+     "H": 5.348031215909334e-05
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.00015886538389264223,
+   "B": 0.7587545953784176,
+   "C": 0.03005908177780306,
+   "D": 0.10341420611447086,
+   "E": 0.0015066443315325825,
+   "F": 0.00010429434794608574,
+   "G": 0.10594883235377804,
+   "H": 5.348031215909334e-05
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 43,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2438,
+   "ct": 51,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

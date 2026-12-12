@@ -1,0 +1,248 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C"
+ ],
+ "eliminated": {
+  "A": "Divide the grid into 2x2 blocks and color each block with the color of the top-left cell in that block from the input.",
+  "B": "Divide the grid into 2x2 blocks and color each block with the color of the top-left cell in that block from the input.",
+  "D": "Divide the grid into 2x2 blocks and color each block with the color of the top-left cell in that block from the input."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "C": 0.0
+ },
+ "ranking": [
+  "C"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Divide the grid into 2x2 blocks and color each block with the color of the top-left cell in that block from the input.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.5000000001690695
+     ],
+     [
+      "example 2",
+      0.437823499199798
+     ],
+     [
+      "example 3",
+      0.989013058422687
+     ]
+    ],
+    "valid": true,
+    "support": 0.6422788525971849,
+    "option_p": {
+     "A": 0.017986211900111165,
+     "B": 0.003172683069098516,
+     "C": 0.22270013426569196,
+     "D": 0.07585817342657755
+    }
+   },
+   {
+    "theory": "For each row in the input, create a new row in the output by repeating the color of the first non-white cell in that row across the entire row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.03732688968652281
+     ],
+     [
+      "example 2",
+      0.880797082927922
+     ],
+     [
+      "example 3",
+      0.9525741265083125
+     ]
+    ],
+    "valid": false,
+    "support": 0.6235660330409191,
+    "option_p": null
+   },
+   {
+    "theory": "Take the color of the leftmost non-white cell in each row and repeat it across the entire row in the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.07585817335976772
+     ],
+     [
+      "example 2",
+      0.8807970827452013
+     ],
+     [
+      "example 3",
+      0.8519528001540909
+     ]
+    ],
+    "valid": false,
+    "support": 0.6028693520863533,
+    "option_p": null
+   },
+   {
+    "theory": "For each column in the input, create a new column in the output by repeating the color of the first non-white cell in that column down the entire column.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.2689414224213512
+     ],
+     [
+      "example 2",
+      0.7310585789239866
+     ],
+     [
+      "example 3",
+      0.679178693061863
+     ]
+    ],
+    "valid": false,
+    "support": 0.559726231469067,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Divide the grid into 2x2 blocks and color each block with the color of the top-left cell in that block from the input."
+    ],
+    "P": {
+     "A": 0.04695256303056129,
+     "B": 0.008159131722307426,
+     "C": 0.7344615595724082,
+     "D": 0.21042674567472308
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.04695256303056129,
+   "B": 0.008159131722307426,
+   "C": 0.7344615595724082,
+   "D": 0.21042674567472308
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1899,
+   "ct": 128,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 648,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 648,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

@@ -1,0 +1,831 @@
+{
+ "family": "matrix",
+ "mode": "duel_all",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.817574471748733,
+  "A>C": 0.14804720179063335,
+  "A>D": 0.8175744695262777,
+  "A>E": 0.6791786861878392,
+  "A>F": 0.9241418231126368,
+  "A>G": 0.22270014398423357,
+  "A>H": 0.9947798754091048,
+  "B>A": 0.2689414330889797,
+  "B>C": 0.14804720179063335,
+  "B>D": 0.5621765008857981,
+  "B>E": 0.6224593452091672,
+  "B>F": 0.7772998508568416,
+  "B>G": 0.22270014914315836,
+  "B>H": 0.9770226288355158,
+  "C>A": 0.6224593171945417,
+  "C>B": 0.9626731095770201,
+  "C>D": 0.993307149954906,
+  "C>E": 0.679178699175393,
+  "C>F": 0.9859363706323115,
+  "C>G": 0.6224593312018546,
+  "C>H": 0.9975273772476576,
+  "D>A": 0.18242552825126704,
+  "D>B": 0.6224593171945416,
+  "D>C": 0.1192029235866439,
+  "D>E": 0.37754066879814546,
+  "D>F": 0.679178699175393,
+  "D>G": 0.09534947132582737,
+  "D>H": 0.817574478416099,
+  "E>A": 0.7772998663336158,
+  "E>B": 0.9626731102463354,
+  "E>C": 0.37754066879814546,
+  "E>D": 0.9626731105140616,
+  "E>F": 0.9820137937226356,
+  "E>G": 0.43782349911420193,
+  "E>H": 0.9997965729251524,
+  "F>A": 0.04742587082142042,
+  "F>B": 0.22270014398423357,
+  "F>C": 0.022977371248114786,
+  "F>D": 0.32082129433083023,
+  "F>E": 0.11920291576401233,
+  "F>G": 0.017986206277364275,
+  "F>H": 0.2689414096510109,
+  "G>A": 0.2689414272294874,
+  "G>B": 0.96267310957702,
+  "G>C": 0.6224593452091672,
+  "G>D": 0.9933071500539697,
+  "G>E": 0.7310585727705126,
+  "G>F": 0.9947798745482538,
+  "G>H": 0.9968273169542811,
+  "H>A": 0.22270013882530884,
+  "H>B": 0.7310585786300049,
+  "H>C": 0.07585817375348311,
+  "H>D": 0.731058584489497,
+  "H>E": 0.37754068280545827,
+  "H>F": 0.8807970779778824,
+  "H>G": 0.09534946361376596
+ },
+ "duel_score": {
+  "A": 4.606901545007418,
+  "B": 2.648417634426103,
+  "C": 5.674704234403432,
+  "D": 2.2564064134962885,
+  "E": 4.45683052547181,
+  "F": 0.8979538610255158,
+  "G": 5.4278392658411425,
+  "H": 2.0309465203282895
+ },
+ "ranking": [
+  "C",
+  "G",
+  "A",
+  "E",
+  "B",
+  "D",
+  "H",
+  "F"
+ ],
+ "top_margin": 0.4999999929963436,
+ "resolved": false,
+ "contrasts": {
+  "0,1": "Panel 1 features solid black shapes, while panel 2 features outlined and shaded shapes.",
+  "0,2": "The triangle in panel 1 is solid black, while the triangle in panel 2 is an outline.",
+  "0,3": "Panel 1 features solid black shapes, while panel 2 features outlined white and shaded gray shapes.",
+  "0,4": "The triangle in panel 2 is lighter in shade than the black triangle in panel 1.",
+  "0,5": "Panel 1 features solid black shapes, while panel 2 features outlined shapes with a gray fill.",
+  "0,6": "The triangle in panel 1 is solid black, while the triangle in panel 2 is an outline.",
+  "1,0": "Panel 2 features solid black shapes, while panel 1 has an outlined triangle and a shaded square.",
+  "0,7": "Panel 1 contains a solid black triangle, while panel 2 contains an outlined square.",
+  "1,3": "The square in panel 2 is lighter in shade than the square in panel 1.",
+  "1,2": "The square in panel 2 is solid black, while the square in panel 1 is a darker gray.",
+  "1,5": "The square in panel 2 is lighter in shade than the square in panel 1.",
+  "1,4": "The triangle in panel 2 is filled and darker, while the triangle in panel 1 is outlined and white.",
+  "1,6": "The square in panel 2 is solid black, while the square in panel 1 is a darker gray.",
+  "1,7": "Panel 2 features a square and a black square, while panel 1 features a triangle and a gray square.",
+  "2,1": "The triangle in panel 2 is larger and the square is darker than in panel 1.",
+  "2,0": "The triangle in panel 2 is filled and larger than the outlined triangle in panel 1.",
+  "2,3": "Panel 2 features larger shapes and a gray square instead of a black one.",
+  "2,5": "Panel 2 features larger shapes and a lighter-colored square compared to the smaller, black shapes in panel 1.",
+  "2,4": "The triangle in panel 2 is filled with grey, while the triangle in panel 1 is outlined only.",
+  "2,6": "The triangle in panel 2 is larger than the triangle in panel 1.",
+  "2,7": "Panel 1 contains a triangle while panel 2 contains a square.",
+  "3,0": "Panel 2 features solid black shapes, while panel 1 has an outlined triangle and a gray square.",
+  "3,1": "The square in panel 2 is darker than the square in panel 1.",
+  "3,2": "The square in panel 2 is black, while the square in panel 1 is gray.",
+  "3,5": "The square in panel 2 is lighter in shade than the square in panel 1.",
+  "3,4": "Panel 2 features filled shapes (grey triangle, black square) while panel 1 has only outlined shapes.",
+  "3,6": "The square in panel 2 is black, while the square in panel 1 is gray.",
+  "4,0": "The triangle in panel 2 is black and darker than the grey triangle in panel 1.",
+  "3,7": "Panel 1 has a triangle and a small gray square, while panel 2 has a square and a small black square.",
+  "4,2": "The triangle in panel 1 is filled with grey, while the triangle in panel 2 is outlined and unfilled.",
+  "4,7": "Panel 1 has a filled gray triangle while panel 2 has an outlined white square.",
+  "4,3": "Panel 1 has a filled gray triangle and a black square, while panel 2 has an outlined white triangle and a gray square.",
+  "5,0": "Panel 2 features solid black shapes, while panel 1 has an outlined triangle and a gray square.",
+  "4,1": "The triangle in panel 1 is filled gray while in panel 2 it is outlined and white, and the square in panel 2 is darker than the square in panel 1.",
+  "5,1": "The square in panel 2 is darker than the square in panel 1.",
+  "4,6": "The triangle in panel 1 is filled with grey, while the triangle in panel 2 is outlined and white.",
+  "4,5": "Panel 1 has a filled gray triangle and a black square, while panel 2 has an outlined white triangle and a gray square.",
+  "5,3": "The square in panel 2 is darker than the square in panel 1.",
+  "5,4": "Panel 2 features filled shapes (grey triangle, black square) while panel 1 has only outlined shapes.",
+  "5,2": "The square in panel 2 is black, while the square in panel 1 is gray.",
+  "5,6": "The square in panel 2 is black, while the square in panel 1 is gray.",
+  "5,7": "Panel 1 has a triangle and a small gray square, while panel 2 has a square and a small black square.",
+  "6,0": "The triangle in panel 2 is filled black while the triangle in panel 1 is outlined.",
+  "6,2": "There is no visible difference between panel 1 and panel 2.",
+  "6,1": "The square in panel 2 is darker than the square in panel 1.",
+  "6,3": "The square in panel 2 is grey, while the square in panel 1 is black.",
+  "6,4": "The triangle in panel 2 is filled with grey, while the triangle in panel 1 is outlined only.",
+  "6,5": "The square in panel 2 is lighter in shade than the square in panel 1.",
+  "6,7": "Panel 1 contains a triangle while panel 2 contains a square.",
+  "7,0": "Panel 2 features a solid black triangle while panel 1 features an outlined square.",
+  "7,1": "Panel 2 features a triangle instead of a square, and its small square is darker gray than the black one in panel 1.",
+  "7,2": "The shape in panel 1 is a square, while the shape in panel 2 is a triangle.",
+  "7,3": "Panel 2 features a triangle instead of a square, and its small square is gray instead of black.",
+  "7,5": "Panel 2 features a triangle instead of a square, and its small square is gray instead of black.",
+  "7,4": "The shape in panel 2 is a triangle, while the shape in panel 1 is a square.",
+  "7,6": "The shape in panel 1 is a square, while the shape in panel 2 is a triangle."
+ },
+ "round2": null,
+ "stage1": null,
+ "calls": [
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 21,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 21,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 23,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 23,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 17,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 23,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 17,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 15,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 17,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 23,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 26,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 25,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 28,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 38,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 17,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 28,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 17,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 23,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 26,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 15,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 17,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 23,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 15,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 18,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 28,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2820,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2820,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2822,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2822,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2822,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2816,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2816,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2814,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2816,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2822,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2825,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2824,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2827,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2837,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2827,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2816,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2816,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2822,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2814,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2816,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2825,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2822,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2817,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2814,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2827,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

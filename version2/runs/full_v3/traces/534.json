@@ -1,0 +1,1090 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "G",
+ "answer_before_round2": "G",
+ "shortlist": [
+  "A",
+  "C",
+  "D",
+  "G"
+ ],
+ "eliminated": {
+  "B": "Three items arranged side by side",
+  "E": "Three items arranged side by side",
+  "F": "Three items arranged side by side",
+  "H": "Three items arranged side by side"
+ },
+ "duel_p": {
+  "A>C": 0.9959298631297447,
+  "A>D": 0.9999546021489671,
+  "A>G": 0.022977367693815597,
+  "C>A": 0.06008664428307652,
+  "C>D": 0.9399133544545812,
+  "C>G": 0.010986943338990755,
+  "D>A": 0.03732688761185557,
+  "D>C": 0.11920292202211756,
+  "D>G": 0.00407013778573701,
+  "G>A": 0.7310585727705127,
+  "G>C": 0.9999986290428041,
+  "G>D": 0.9999998874647845
+ },
+ "duel_score": {
+  "A": 2.0951948641535414,
+  "C": 0.9479277639409911,
+  "D": 0.11036605167568864,
+  "G": 2.846511320229779
+ },
+ "ranking": [
+  "G",
+  "A",
+  "C",
+  "D"
+ ],
+ "top_margin": 0.8540406025383486,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Three identical objects arranged in a row",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.001169510433937182
+     ],
+     [
+      "example 2",
+      0.0015011821488370867
+     ],
+     [
+      "example 3",
+      0.8175745394088002
+     ],
+     [
+      "example 4",
+      0.00043055712460152217
+     ],
+     [
+      "example 5",
+      0.22270017611480283
+     ],
+     [
+      "example 6",
+      0.9933071495675446
+     ]
+    ],
+    "valid": false,
+    "support": 0.40725051153478437,
+    "option_p": null
+   },
+   {
+    "theory": "Three items with a symmetrical composition",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.2227002023057009
+     ],
+     [
+      "example 2",
+      0.622459440151365
+     ],
+     [
+      "example 3",
+      0.9820137935118655
+     ],
+     [
+      "example 4",
+      0.014063641477601092
+     ],
+     [
+      "example 5",
+      0.9959298632792358
+     ],
+     [
+      "example 6",
+      0.9996646499808124
+     ]
+    ],
+    "valid": false,
+    "support": 0.7645535898457959,
+    "option_p": null
+   },
+   {
+    "theory": "Three objects forming a horizontal line",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.14804727042664348
+     ],
+     [
+      "example 2",
+      0.9626731195257564
+     ],
+     [
+      "example 3",
+      0.9994472214690933
+     ],
+     [
+      "example 4",
+      0.07585828558946084
+     ],
+     [
+      "example 5",
+      0.9947798762088015
+     ],
+     [
+      "example 6",
+      0.9997388096908519
+     ]
+    ],
+    "valid": false,
+    "support": 0.8209372594642292,
+    "option_p": null
+   },
+   {
+    "theory": "Three similar items in a linear formation",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.017986216480109753
+     ],
+     [
+      "example 2",
+      0.996827316855793
+     ],
+     [
+      "example 3",
+      0.9999546021503966
+     ],
+     [
+      "example 4",
+      0.22270026312829677
+     ],
+     [
+      "example 5",
+      0.9996646499908138
+     ],
+     [
+      "example 6",
+      0.9999646437432859
+     ]
+    ],
+    "valid": false,
+    "support": 0.8438222951737172,
+    "option_p": null
+   },
+   {
+    "theory": "Three objects in a horizontal row",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.18242560260082918
+     ],
+     [
+      "example 2",
+      0.9914225145036019
+     ],
+     [
+      "example 3",
+      0.9997388097005603
+     ],
+     [
+      "example 4",
+      0.14804732310505697
+     ],
+     [
+      "example 5",
+      0.9992903296245829
+     ],
+     [
+      "example 6",
+      0.9999038976095205
+     ]
+    ],
+    "valid": false,
+    "support": 0.8345562308078189,
+    "option_p": null
+   },
+   {
+    "theory": "Three items arranged side by side",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8519528377568152
+     ],
+     [
+      "example 2",
+      0.9947798760597044
+     ],
+     [
+      "example 3",
+      0.9998911031771128
+     ],
+     [
+      "example 4",
+      0.22270027971731474
+     ],
+     [
+      "example 5",
+      0.9996646499818762
+     ],
+     [
+      "example 6",
+      0.9999417087260111
+     ]
+    ],
+    "valid": true,
+    "support": 0.9692460351403038,
+    "option_p": {
+     "A": 0.6224594153603981,
+     "B": 0.0002034270416966384,
+     "C": 0.3775408468728673,
+     "D": 0.7310586767048072,
+     "E": 0.0004305570833953488,
+     "F": 0.00020342704227044772,
+     "G": 0.6791787821770774,
+     "H": 0.0007096704820118214
+    }
+   },
+   {
+    "theory": "Three similar objects aligned horizontally",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.2227002030798035
+     ],
+     [
+      "example 2",
+      0.9933071488309548
+     ],
+     [
+      "example 3",
+      0.9999417087288859
+     ],
+     [
+      "example 4",
+      0.11920299527654582
+     ],
+     [
+      "example 5",
+      0.9992903296665228
+     ],
+     [
+      "example 6",
+      0.9999251537412329
+     ]
+    ],
+    "valid": false,
+    "support": 0.8430329088094799,
+    "option_p": null
+   },
+   {
+    "theory": "Three objects forming a straight line",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.008577487756525186
+     ],
+     [
+      "example 2",
+      0.3208214276920574
+     ],
+     [
+      "example 3",
+      0.9968273179498021
+     ],
+     [
+      "example 4",
+      0.017986229678438895
+     ],
+     [
+      "example 5",
+      0.9525741572283474
+     ],
+     [
+      "example 6",
+      0.9996646499796321
+     ]
+    ],
+    "valid": false,
+    "support": 0.6575747565056556,
+    "option_p": null
+   },
+   {
+    "theory": "Three clothespins standing upright in a row",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      1.4449802075456897e-07
+     ],
+     [
+      "example 2",
+      1.855391456359021e-07
+     ],
+     [
+      "example 3",
+      0.7772999840129481
+     ],
+     [
+      "example 4",
+      5.043476461434831e-07
+     ],
+     [
+      "example 5",
+      3.9278633851854427e-07
+     ],
+     [
+      "example 6",
+      1.1253517526600864e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.1554602422368198,
+    "option_p": null
+   },
+   {
+    "theory": "Three swans swimming in a line",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      3.2241866318927686e-08
+     ],
+     [
+      "example 2",
+      1.5229979495440534e-08
+     ],
+     [
+      "example 3",
+      1.0129987073419766e-05
+     ],
+     [
+      "example 4",
+      2.699578408518878e-07
+     ],
+     [
+      "example 5",
+      2.699578409271755e-07
+     ],
+     [
+      "example 6",
+      2.3823696628870448e-07
+     ]
+    ],
+    "valid": false,
+    "support": 2.188076317561292e-06,
+    "option_p": null
+   },
+   {
+    "theory": "Three pears with cityscape projections",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      5.315784967923139e-08
+     ],
+     [
+      "example 2",
+      1.637377054937834e-07
+     ],
+     [
+      "example 3",
+      7.338207949092357e-07
+     ],
+     [
+      "example 4",
+      1.637377052243407e-07
+     ],
+     [
+      "example 5",
+      0.9999646437464086
+     ],
+     [
+      "example 6",
+      1.125351752749959e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.1999931635155579,
+    "option_p": null
+   },
+   {
+    "theory": "Three citrus slices floating above clouds",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      5.315784969284914e-08
+     ],
+     [
+      "example 2",
+      7.73442222300848e-08
+     ],
+     [
+      "example 3",
+      5.043476430947374e-07
+     ],
+     [
+      "example 4",
+      1.8553914562718923e-07
+     ],
+     [
+      "example 5",
+      1.8553914547454296e-07
+     ],
+     [
+      "example 6",
+      0.9999646437439174
+     ]
+    ],
+    "valid": false,
+    "support": 0.19999311930281477,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Three items arranged side by side"
+    ],
+    "P": {
+     "A": 0.2324735106699022,
+     "B": 2.868950911018739e-05,
+     "C": 0.0855222593702519,
+     "D": 0.3832840758471238,
+     "E": 6.073567255029323e-05,
+     "F": 2.8689509191128727e-05,
+     "G": 0.298501903215421,
+     "H": 0.00010013620644942306
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Three items arranged side by side"
+    ],
+    "P": {
+     "A": 0.2324735106699022,
+     "B": 2.868950911018739e-05,
+     "C": 0.0855222593702519,
+     "D": 0.3832840758471238,
+     "E": 6.073567255029323e-05,
+     "F": 2.8689509191128727e-05,
+     "G": 0.298501903215421,
+     "H": 0.00010013620644942306
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.2324735106699022,
+   "B": 2.868950911018739e-05,
+   "C": 0.0855222593702519,
+   "D": 0.3832840758471238,
+   "E": 6.073567255029323e-05,
+   "F": 2.8689509191128727e-05,
+   "G": 0.298501903215421,
+   "H": 0.00010013620644942306
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 42,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1857,
+   "ct": 38,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2755,
+   "ct": 43,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

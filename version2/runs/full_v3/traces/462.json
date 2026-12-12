@@ -1,0 +1,1159 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "C",
+  "D",
+  "F",
+  "H"
+ ],
+ "eliminated": {
+  "B": "Single upright plant",
+  "E": "Single upright plant",
+  "G": "Single upright plant"
+ },
+ "duel_p": {
+  "A>C": 0.9999994956524116,
+  "A>D": 0.005220124566713985,
+  "A>F": 0.999088948707159,
+  "A>H": 0.9959298628862455,
+  "C>A": 0.0024726230848499072,
+  "C>D": 0.0015011825326187785,
+  "C>F": 0.010986941193558237,
+  "C>H": 0.014063625777715558,
+  "D>A": 0.9994472214907443,
+  "D>C": 0.9999999881388815,
+  "D>F": 0.9999997617630616,
+  "D>H": 0.9999994956523515,
+  "F>A": 0.07585817218654307,
+  "F>C": 0.9992903295787325,
+  "F>D": 0.0066928502710831925,
+  "F>H": 0.3775406758018019,
+  "H>A": 0.1480472036701053,
+  "H>C": 0.9997388095713097,
+  "H>D": 0.004070137615853784,
+  "H>F": 0.18242552158390102
+ },
+ "duel_score": {
+  "A": 2.8872066056901438,
+  "C": 0.014997874823703572,
+  "D": 3.9909810860293846,
+  "F": 1.6334404272952403,
+  "H": 1.4733740061615277
+ },
+ "ranking": [
+  "D",
+  "A",
+  "F",
+  "H",
+  "C"
+ ],
+ "top_margin": 0.9971135484620152,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Single vertical plant stem",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9990889489398607
+     ],
+     [
+      "example 2",
+      5.829127221136381e-05
+     ],
+     [
+      "example 3",
+      0.9820137885062261
+     ],
+     [
+      "example 4",
+      0.0005527788722108773
+     ],
+     [
+      "example 5",
+      0.9995694428917905
+     ],
+     [
+      "example 6",
+      0.9980732656622573
+     ]
+    ],
+    "valid": false,
+    "support": 0.7958596449744691,
+    "option_p": null
+   },
+   {
+    "theory": "Single leafy branch",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.22270016639318332
+     ],
+     [
+      "example 2",
+      0.00033535008351300396
+     ],
+     [
+      "example 3",
+      2.2603251030101486e-06
+     ],
+     [
+      "example 4",
+      0.014063634751243543
+     ],
+     [
+      "example 5",
+      0.9999038976031709
+     ],
+     [
+      "example 6",
+      0.9990889489479979
+     ]
+    ],
+    "valid": false,
+    "support": 0.44721839955582177,
+    "option_p": null
+   },
+   {
+    "theory": "Single upright plant",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999898700128695
+     ],
+     [
+      "example 2",
+      0.9998766053856742
+     ],
+     [
+      "example 3",
+      0.8807970855792229
+     ],
+     [
+      "example 4",
+      0.0019267350754842592
+     ],
+     [
+      "example 5",
+      0.9914225147136341
+     ],
+     [
+      "example 6",
+      0.9992903297460567
+     ]
+    ],
+    "valid": true,
+    "support": 0.9742752810874915,
+    "option_p": {
+     "A": 0.9990889490268402,
+     "B": 0.0019267348142193628,
+     "C": 0.9992903297384538,
+     "D": 0.9999646437439773,
+     "E": 0.022977383157117733,
+     "F": 0.9859363780857987,
+     "G": 0.008577486746519015,
+     "H": 0.99956944291231
+    }
+   },
+   {
+    "theory": "Single plant stem with leaves",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087294932
+     ],
+     [
+      "example 2",
+      0.03732689385232105
+     ],
+     [
+      "example 3",
+      2.260325100007874e-06
+     ],
+     [
+      "example 4",
+      4.53978517611396e-05
+     ],
+     [
+      "example 5",
+      0.9999785550606721
+     ],
+     [
+      "example 6",
+      0.9995694428959476
+     ]
+    ],
+    "valid": false,
+    "support": 0.607372399678039,
+    "option_p": null
+   },
+   {
+    "theory": "Single vertical stem with a single point of attachment for leaves",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0758581917161852
+     ],
+     [
+      "example 2",
+      1.0677029958202287e-06
+     ],
+     [
+      "example 3",
+      0.005220126885098387
+     ],
+     [
+      "example 4",
+      0.0024726249312766466
+     ],
+     [
+      "example 5",
+      0.7772999017480563
+     ],
+     [
+      "example 6",
+      0.9995694429312186
+     ]
+    ],
+    "valid": false,
+    "support": 0.37208405764236707,
+    "option_p": null
+   },
+   {
+    "theory": "Single vertical stem with leaves arranged in a single plane",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.017986215061202546
+     ],
+     [
+      "example 2",
+      4.785094483142548e-06
+     ],
+     [
+      "example 3",
+      2.753568769824926e-05
+     ],
+     [
+      "example 4",
+      2.1444958471920172e-05
+     ],
+     [
+      "example 5",
+      0.8519528288633084
+     ],
+     [
+      "example 6",
+      0.999569442940483
+     ]
+    ],
+    "valid": false,
+    "support": 0.37391149350223285,
+    "option_p": null
+   },
+   {
+    "theory": "Single vertical stem with leaves radiating from a central point",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.989013058121014
+     ],
+     [
+      "example 2",
+      0.0005527786466966737
+     ],
+     [
+      "example 3",
+      2.9023119828201615e-06
+     ],
+     [
+      "example 4",
+      3.53562544029874e-05
+     ],
+     [
+      "example 5",
+      0.22270016404571774
+     ],
+     [
+      "example 6",
+      0.9999646437463144
+     ]
+    ],
+    "valid": false,
+    "support": 0.44245320016282913,
+    "option_p": null
+   },
+   {
+    "theory": "Single vertical stem with leaves at the top and a curved base",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9992903296675473
+     ],
+     [
+      "example 2",
+      2.1444958529364957e-05
+     ],
+     [
+      "example 3",
+      6.475945661693425e-07
+     ],
+     [
+      "example 4",
+      7.889264407234724e-06
+     ],
+     [
+      "example 5",
+      0.9998415637585305
+     ],
+     [
+      "example 6",
+      0.622459381836474
+     ]
+    ],
+    "valid": false,
+    "support": 0.5243241218970977,
+    "option_p": null
+   },
+   {
+    "theory": "Single vertical stem with leaves extending upward",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.998830489678252
+     ],
+     [
+      "example 2",
+      4.539785218719802e-05
+     ],
+     [
+      "example 3",
+      1.3709578595946677e-06
+     ],
+     [
+      "example 4",
+      7.889264424962012e-06
+     ],
+     [
+      "example 5",
+      0.9998415637726027
+     ],
+     [
+      "example 6",
+      0.5000000535378045
+     ]
+    ],
+    "valid": false,
+    "support": 0.4997450788210543,
+    "option_p": null
+   },
+   {
+    "theory": "Single stem with leaves emerging from one end",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9770226298185144
+     ],
+     [
+      "example 2",
+      3.535625473456946e-05
+     ],
+     [
+      "example 3",
+      7.889264447440183e-06
+     ],
+     [
+      "example 4",
+      0.00043055727693895937
+     ],
+     [
+      "example 5",
+      0.9998415637574843
+     ],
+     [
+      "example 6",
+      0.9859363730852112
+     ]
+    ],
+    "valid": false,
+    "support": 0.5926532960385767,
+    "option_p": null
+   },
+   {
+    "theory": "Single stem with leaves growing from a single point",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.14804722172622364
+     ],
+     [
+      "example 2",
+      5.829127210256526e-05
+     ],
+     [
+      "example 3",
+      9.610239164524244e-05
+     ],
+     [
+      "example 4",
+      0.0002611904219748854
+     ],
+     [
+      "example 5",
+      0.9988304896731697
+     ],
+     [
+      "example 6",
+      0.9997388097064757
+     ]
+    ],
+    "valid": false,
+    "support": 0.4293947627838978,
+    "option_p": null
+   },
+   {
+    "theory": "Single stem with leaves arranged in a whorl",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.010986943275264609
+     ],
+     [
+      "example 2",
+      0.0003353500834367668
+     ],
+     [
+      "example 3",
+      1.7603430009766726e-06
+     ],
+     [
+      "example 4",
+      6.144177486670599e-06
+     ],
+     [
+      "example 5",
+      0.017986216132584183
+     ],
+     [
+      "example 6",
+      0.9241418329618959
+     ]
+    ],
+    "valid": false,
+    "support": 0.19069129732613363,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Single upright plant"
+    ],
+    "P": {
+     "A": 0.07362203832456363,
+     "B": 1.2960026232628124e-07,
+     "C": 0.09453256379587398,
+     "D": 0.6712787923834921,
+     "E": 1.5788552208695958e-06,
+     "F": 0.004706500044750924,
+     "G": 5.808281246378018e-07,
+     "H": 0.15585781616771163
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Single upright plant"
+    ],
+    "P": {
+     "A": 0.07362203832456363,
+     "B": 1.2960026232628124e-07,
+     "C": 0.09453256379587398,
+     "D": 0.6712787923834921,
+     "E": 1.5788552208695958e-06,
+     "F": 0.004706500044750924,
+     "G": 5.808281246378018e-07,
+     "H": 0.15585781616771163
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Single upright plant"
+    ],
+    "P": {
+     "A": 0.07362203832456363,
+     "B": 1.2960026232628124e-07,
+     "C": 0.09453256379587398,
+     "D": 0.6712787923834921,
+     "E": 1.5788552208695958e-06,
+     "F": 0.004706500044750924,
+     "G": 5.808281246378018e-07,
+     "H": 0.15585781616771163
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.07362203832456363,
+   "B": 1.2960026232628124e-07,
+   "C": 0.09453256379587398,
+   "D": 0.6712787923834921,
+   "E": 1.5788552208695958e-06,
+   "F": 0.004706500044750924,
+   "G": 5.808281246378018e-07,
+   "H": 0.15585781616771163
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 31,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1838,
+   "ct": 59,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1986,
+   "ct": 49,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

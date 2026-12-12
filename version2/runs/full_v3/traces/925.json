@@ -1,0 +1,841 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.017986207889432372,
+  "A>C": 0.14804720367010532,
+  "A>D": 0.8175744761936437,
+  "B>A": 0.9820137867150734,
+  "B>C": 0.9706877724285167,
+  "B>D": 0.9933071500539697,
+  "C>A": 0.8519527982093666,
+  "C>B": 0.952574129515172,
+  "C>D": 0.9626731156008578,
+  "D>A": 0.32082131381216084,
+  "D>B": 0.0001233945336433877,
+  "D>C": 0.0024726236815257865
+ },
+ "duel_score": {
+  "A": 0.9144099945082902,
+  "B": 2.487662488629656,
+  "C": 2.3229962217726245,
+  "D": 0.2749312950894294
+ },
+ "ranking": [
+  "B",
+  "C",
+  "A",
+  "D"
+ ],
+ "top_margin": 0.5090568214566723,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Find the cell with the most unique adjacent colors and make it the center of a 3x3 red square in the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.3775406688288142
+     ],
+     [
+      "example 2",
+      0.5000000000427749
+     ],
+     [
+      "example 3",
+      0.26894142140236527
+     ]
+    ],
+    "valid": false,
+    "support": 0.38216069675798475,
+    "option_p": null
+   },
+   {
+    "theory": "Identify the most frequently occurring color in the input and place it at the center of a 3x3 red square in the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.32082130086450555
+     ],
+     [
+      "example 2",
+      0.037326889499375696
+     ],
+     [
+      "example 3",
+      0.014063626430884046
+     ]
+    ],
+    "valid": false,
+    "support": 0.1240706055982551,
+    "option_p": null
+   },
+   {
+    "theory": "Locate the cell that is adjacent to the most different colors and use it as the center for a 3x3 red square in the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.4378234991613543
+     ],
+     [
+      "example 2",
+      0.5621765009550409
+     ],
+     [
+      "example 3",
+      0.14804719996178456
+     ]
+    ],
+    "valid": false,
+    "support": 0.38268240002605997,
+    "option_p": null
+   },
+   {
+    "theory": "Select the color that appears in the most isolated position and center a 3x3 red square around it in the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.5621765010289246
+     ],
+     [
+      "example 2",
+      0.7772998613186676
+     ],
+     [
+      "example 3",
+      0.8175744851971464
+     ]
+    ],
+    "valid": true,
+    "support": 0.7190169491815794,
+    "option_p": {
+     "A": 0.9890130584320103,
+     "B": 0.9994472214486235,
+     "C": 0.9992903296957657,
+     "D": 0.991422514767108
+    }
+   },
+   {
+    "theory": "Place a 3x3 red square centered on the cell that is the only one of its color in its row and column.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.6791787123444247
+     ],
+     [
+      "example 2",
+      0.7772998665081701
+     ],
+     [
+      "example 3",
+      0.6224593315315281
+     ]
+    ],
+    "valid": true,
+    "support": 0.6929793034613744,
+    "option_p": {
+     "A": 0.9770226276154746,
+     "B": 0.9995694429081043,
+     "C": 0.9990889486424839,
+     "D": 0.9626731105911872
+    }
+   },
+   {
+    "theory": "Center a 3x3 red square on the cell that has exactly two adjacent cells of the same color, one above and one below.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.06008665506992342
+     ],
+     [
+      "example 2",
+      0.22270013387961757
+     ],
+     [
+      "example 3",
+      0.03732688486142114
+     ]
+    ],
+    "valid": false,
+    "support": 0.10670455793698737,
+    "option_p": null
+   },
+   {
+    "theory": "Use the 3x3 red square centered on the cell that is the only non-red color in its 3x3 neighborhood.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8175744762594302
+     ],
+     [
+      "example 2",
+      0.9241418195027857
+     ],
+     [
+      "example 3",
+      0.8519528020750189
+     ]
+    ],
+    "valid": true,
+    "support": 0.864556365945745,
+    "option_p": {
+     "A": 0.9770226276053477,
+     "B": 0.9995694429078609,
+     "C": 0.9988304897014081,
+     "D": 0.9770226276291142
+    }
+   },
+   {
+    "theory": "The center of the 3x3 red square is the cell that has the highest Manhattan distance to any other cell of the same color.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.4378234993522085
+     ],
+     [
+      "example 2",
+      0.5621765012260936
+     ],
+     [
+      "example 3",
+      0.6224593316812372
+     ]
+    ],
+    "valid": true,
+    "support": 0.5408197774198464,
+    "option_p": null
+   },
+   {
+    "theory": "Place a 3x3 red square centered on the cell that is the only one of its color in the entire grid.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9241418267911734
+     ],
+     [
+      "example 2",
+      0.9046505377212681
+     ],
+     [
+      "example 3",
+      0.9626731105208842
+     ]
+    ],
+    "valid": true,
+    "support": 0.9304884916777753,
+    "option_p": {
+     "A": 0.993307148738971,
+     "B": 0.9998766053809272,
+     "C": 0.9997388096899493,
+     "D": 0.9914225147553777
+    }
+   },
+   {
+    "theory": "Center a 3x3 red square on the cell that has the most neighbors of different colors.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9046505396158071
+     ],
+     [
+      "example 2",
+      0.9626731105219791
+     ],
+     [
+      "example 3",
+      0.8519528038817196
+     ]
+    ],
+    "valid": true,
+    "support": 0.9064254846731686,
+    "option_p": {
+     "A": 0.9859363735911874,
+     "B": 0.9995694430105075,
+     "C": 0.9990889486426752,
+     "D": 0.982013788166116
+    }
+   },
+   {
+    "theory": "Use the 3x3 red square centered on the cell that is the only non-red color in the entire grid.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.8807970717525624
+     ],
+     [
+      "example 2",
+      0.9525741265083069
+     ],
+     [
+      "example 3",
+      0.9241418267900515
+     ]
+    ],
+    "valid": true,
+    "support": 0.919171008350307,
+    "option_p": {
+     "A": 0.9914225147496109,
+     "B": 0.9997388096900881,
+     "C": 0.9994472214480783,
+     "D": 0.9820137881553345
+    }
+   },
+   {
+    "theory": "Place a 3x3 red square centered on the cell with the highest color uniqueness index.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.2689414215322568
+     ],
+     [
+      "example 2",
+      0.562176501177835
+     ],
+     [
+      "example 3",
+      0.268941415854317
+     ]
+    ],
+    "valid": false,
+    "support": 0.3666864461881363,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Select the color that appears in the most isolated position and center a 3x3 red square around it in the output."
+    ],
+    "P": {
+     "A": 0.026307346314604206,
+     "B": 0.5283972059004798,
+     "C": 0.4115161490563652,
+     "D": 0.03377929872855082
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Use the 3x3 red square centered on the cell that is the only non-red color in its 3x3 neighborhood.",
+     "Select the color that appears in the most isolated position and center a 3x3 red square around it in the output.",
+     "Place a 3x3 red square centered on the cell that is the only one of its color in its row and column."
+    ],
+    "P": {
+     "A": 0.016212923935880554,
+     "B": 0.6552360699470591,
+     "C": 0.3115126426782798,
+     "D": 0.01703836343878047
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Place a 3x3 red square centered on the cell that is the only one of its color in the entire grid.",
+     "Use the 3x3 red square centered on the cell that is the only non-red color in the entire grid.",
+     "Center a 3x3 red square on the cell that has the most neighbors of different colors."
+    ],
+    "P": {
+     "A": 0.01713775566465007,
+     "B": 0.659856908808991,
+     "C": 0.31169435017203584,
+     "D": 0.011310985354323056
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.01713775566465007,
+   "B": 0.659856908808991,
+   "C": 0.31169435017203584,
+   "D": 0.011310985354323056
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 120,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2835,
+   "ct": 120,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2265,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2264,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2264,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2264,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2264,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2338,
+   "ct": 99,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2262,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2262,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2262,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2262,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2258,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2258,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2258,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2258,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,1147 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "G",
+ "answer_before_round2": "G",
+ "shortlist": [
+  "F",
+  "G"
+ ],
+ "eliminated": {
+  "A": "a rider on a motorcycle in motion",
+  "B": "a person riding a motorcycle",
+  "C": "a person riding a motorcycle",
+  "D": "a person riding a motorcycle",
+  "E": "a person riding a motorcycle",
+  "H": "a person riding a motorcycle"
+ },
+ "duel_p": {
+  "F>G": 0.9999993524053563,
+  "G>F": 0.9999995549149484
+ },
+ "duel_score": {
+  "F": 0.49999989874520395,
+  "G": 0.5000001012547961
+ },
+ "ranking": [
+  "G",
+  "F"
+ ],
+ "top_margin": 0.5000001012547961,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a person riding a motorcycle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999038976044681
+     ],
+     [
+      "example 2",
+      0.9999852610258414
+     ],
+     [
+      "example 3",
+      0.9999957771686921
+     ],
+     [
+      "example 4",
+      0.9997388099227591
+     ],
+     [
+      "example 5",
+      0.9986749794511248
+     ],
+     [
+      "example 6",
+      0.005220140818470775
+     ]
+    ],
+    "valid": true,
+    "support": 0.9996597450345771,
+    "option_p": {
+     "A": 0.7310586893061977,
+     "B": 1.012998807818192e-05,
+     "C": 9.610254823449642e-05,
+     "D": 5.422216849420163e-06,
+     "E": 2.5612812450187533e-06,
+     "F": 0.9999546021503616,
+     "G": 0.9996200156747063,
+     "H": 0.004070143431658533
+    }
+   },
+   {
+    "theory": "a rider on a motorcycle in motion",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9959298655613674
+     ],
+     [
+      "example 2",
+      0.9999251538126025
+     ],
+     [
+      "example 3",
+      0.9994472215111911
+     ],
+     [
+      "example 4",
+      0.9990889502897287
+     ],
+     [
+      "example 5",
+      0.9998204721609483
+     ],
+     [
+      "example 6",
+      0.00020342749751954298
+     ]
+    ],
+    "valid": true,
+    "support": 0.9988423326671676,
+    "option_p": {
+     "A": 1.0129987231485796e-05,
+     "B": 3.927863359639501e-07,
+     "C": 2.1024338947560817e-07,
+     "D": 3.0590233262873863e-07,
+     "E": 9.931194457385428e-08,
+     "F": 0.9980732674750342,
+     "G": 0.9997694933448036,
+     "H": 4.785094385254592e-06
+    }
+   },
+   {
+    "theory": "a person on a motorcycle with helmet",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997965731495383
+     ],
+     [
+      "example 2",
+      0.9999756997734639
+     ],
+     [
+      "example 3",
+      0.9999898700133562
+     ],
+     [
+      "example 4",
+      0.9998601781181333
+     ],
+     [
+      "example 5",
+      0.9947798807437804
+     ],
+     [
+      "example 6",
+      0.03732696706261816
+     ]
+    ],
+    "valid": true,
+    "support": 0.9988804403596545,
+    "option_p": {
+     "A": 0.18242564678080703,
+     "B": 6.962258390046008e-06,
+     "C": 7.484619640913682e-05,
+     "D": 1.012998700117382e-05,
+     "E": 1.0129987072973178e-05,
+     "F": 0.9999339479026593,
+     "G": 0.9999646437802316,
+     "H": 0.0007096703243635685
+    }
+   },
+   {
+    "theory": "a motorcyclist on an open road",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      3.535625372211278e-05
+     ],
+     [
+      "example 2",
+      0.9770226547001452
+     ],
+     [
+      "example 3",
+      0.9990889490845454
+     ],
+     [
+      "example 4",
+      0.32082186390915834
+     ],
+     [
+      "example 5",
+      0.817574784123276
+     ],
+     [
+      "example 6",
+      7.484619671737558e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.6229166196027685,
+    "option_p": null
+   },
+   {
+    "theory": "a person riding a motorcycle in traffic",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087279081
+     ],
+     [
+      "example 2",
+      0.008577504415584563
+     ],
+     [
+      "example 3",
+      0.0007096710136803684
+     ],
+     [
+      "example 4",
+      1.4738975145367463e-05
+     ],
+     [
+      "example 5",
+      0.9820138132607031
+     ],
+     [
+      "example 6",
+      0.0007096721659540851
+     ]
+    ],
+    "valid": false,
+    "support": 0.3983904739167661,
+    "option_p": null
+   },
+   {
+    "theory": "a person riding a motorcycle on a paved road",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9996646499510637
+     ],
+     [
+      "example 2",
+      0.9999485577914954
+     ],
+     [
+      "example 3",
+      0.99999106030109
+     ],
+     [
+      "example 4",
+      1.47389756264956e-05
+     ],
+     [
+      "example 5",
+      0.9980732674563436
+     ],
+     [
+      "example 6",
+      7.484640919641499e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.7995504763818377,
+    "option_p": null
+   },
+   {
+    "theory": "a person riding a motorcycle while looking at a phone",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9959298656847169
+     ],
+     [
+      "example 2",
+      3.7266387325344273e-06
+     ],
+     [
+      "example 3",
+      1.2098659615294629e-06
+     ],
+     [
+      "example 4",
+      3.726639110769983e-06
+     ],
+     [
+      "example 5",
+      7.889265012065744e-06
+     ],
+     [
+      "example 6",
+      7.889264308277478e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.1991906194983761,
+    "option_p": null
+   },
+   {
+    "theory": "a person riding a motorcycle with a backpack",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.00012339462817581847
+     ],
+     [
+      "example 2",
+      4.0063694816028544e-05
+     ],
+     [
+      "example 3",
+      0.9999952149053888
+     ],
+     [
+      "example 4",
+      0.005220135619208771
+     ],
+     [
+      "example 5",
+      0.0003353511666480458
+     ],
+     [
+      "example 6",
+      1.670142925316003e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.2011428320028475,
+    "option_p": null
+   },
+   {
+    "theory": "a person riding a motorcycle in a city street",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.999903897608019
+     ],
+     [
+      "example 2",
+      0.00033535003555543223
+     ],
+     [
+      "example 3",
+      5.043476464014465e-07
+     ],
+     [
+      "example 4",
+      3.7266390834611603e-06
+     ],
+     [
+      "example 5",
+      0.9626731736631212
+     ],
+     [
+      "example 6",
+      0.0005527798365446274
+     ]
+    ],
+    "valid": false,
+    "support": 0.3926937855564648,
+    "option_p": null
+   },
+   {
+    "theory": "a person riding a motorcycle on a racetrack",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      2.8453347197619674e-08
+     ],
+     [
+      "example 2",
+      0.9770226466948176
+     ],
+     [
+      "example 3",
+      3.726638805476629e-06
+     ],
+     [
+      "example 4",
+      0.22270053514589672
+     ],
+     [
+      "example 5",
+      0.7773002276595433
+     ],
+     [
+      "example 6",
+      7.889264180546978e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.39540700508064874,
+    "option_p": null
+   },
+   {
+    "theory": "a person riding a motorcycle on a forest road",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      6.825603697923565e-08
+     ],
+     [
+      "example 2",
+      1.0677029779885053e-06
+     ],
+     [
+      "example 3",
+      0.9999646437452152
+     ],
+     [
+      "example 4",
+      0.5621770945221234
+     ],
+     [
+      "example 5",
+      0.0001233945125602225
+     ],
+     [
+      "example 6",
+      4.785094352731244e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.31245419711544586,
+    "option_p": null
+   },
+   {
+    "theory": "a person riding a motorcycle during a race",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      2.6995784020912663e-07
+     ],
+     [
+      "example 2",
+      0.014063653897151364
+     ],
+     [
+      "example 3",
+      1.670142957515994e-05
+     ],
+     [
+      "example 4",
+      0.9971990777685212
+     ],
+     [
+      "example 5",
+      0.9770226755436077
+     ],
+     [
+      "example 6",
+      2.144495781375727e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.39766471071933385,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "a person riding a motorcycle",
+     "a person on a motorcycle with helmet",
+     "a rider on a motorcycle in motion"
+    ],
+    "P": {
+     "A": 7.564019244384916e-05,
+     "B": 1.116719152954457e-08,
+     "C": 1.116719152954457e-08,
+     "D": 1.116719152954457e-08,
+     "E": 1.116719152954457e-08,
+     "F": 0.46651930571220857,
+     "G": 0.5334048826220806,
+     "H": 1.2680450086346328e-07
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "a person riding a motorcycle",
+     "a person on a motorcycle with helmet",
+     "a rider on a motorcycle in motion"
+    ],
+    "P": {
+     "A": 7.564019244384916e-05,
+     "B": 1.116719152954457e-08,
+     "C": 1.116719152954457e-08,
+     "D": 1.116719152954457e-08,
+     "E": 1.116719152954457e-08,
+     "F": 0.46651930571220857,
+     "G": 0.5334048826220806,
+     "H": 1.2680450086346328e-07
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "a person riding a motorcycle",
+     "a person on a motorcycle with helmet",
+     "a rider on a motorcycle in motion"
+    ],
+    "P": {
+     "A": 7.564019244384916e-05,
+     "B": 1.116719152954457e-08,
+     "C": 1.116719152954457e-08,
+     "D": 1.116719152954457e-08,
+     "E": 1.116719152954457e-08,
+     "F": 0.46651930571220857,
+     "G": 0.5334048826220806,
+     "H": 1.2680450086346328e-07
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 7.564019244384916e-05,
+   "B": 1.116719152954457e-08,
+   "C": 1.116719152954457e-08,
+   "D": 1.116719152954457e-08,
+   "E": 1.116719152954457e-08,
+   "F": 0.46651930571220857,
+   "G": 0.5334048826220806,
+   "H": 1.2680450086346328e-07
+  },
+  "loop_answer": "G",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 4612,
+   "ct": 42,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 468,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 3322,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 504,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 140,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 470,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 3324,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 506,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 142,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 110,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 470,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 3324,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 506,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 142,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 110,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 471,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 3325,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 507,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 143,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1266,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 117,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 257,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 240,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 117,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 738,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 113,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 108,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 1268,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 119,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 259,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 242,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 119,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 740,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 115,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 108,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 1268,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 119,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 259,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 242,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 119,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 740,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 115,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 5565,
+   "ct": 49,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 470,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 3324,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 506,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 142,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 110,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 472,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 3326,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 508,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 110,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 144,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 112,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 473,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 3327,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 509,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 145,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 113,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 471,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 3325,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 507,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 143,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 5707,
+   "ct": 51,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 472,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 3326,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 508,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 110,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 144,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 112,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 473,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 3327,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 509,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 145,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 113,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 472,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 3326,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 508,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 110,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 144,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 112,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 471,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 3325,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 507,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 143,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5383,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5383,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

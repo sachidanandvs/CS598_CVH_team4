@@ -1,0 +1,853 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "C",
+  "D"
+ ],
+ "eliminated": {
+  "B": "Apply a cyclic shift of colors: left column \u2192 top row, top row \u2192 right column, right column \u2192 bottom row, bottom row \u2192 left column."
+ },
+ "duel_p": {
+  "A>C": 0.0600866518571309,
+  "A>D": 0.14804720179063335,
+  "C>A": 0.003172682715832281,
+  "C>D": 0.029312228419449384,
+  "D>A": 0.0031726832872431177,
+  "D>C": 0.07585818106587035
+ },
+ "duel_score": {
+  "A": 1.1008942438223444,
+  "C": 0.9482700391061402,
+  "D": 0.9508357170715154
+ },
+ "ranking": [
+  "A",
+  "D",
+  "C"
+ ],
+ "top_margin": 0.5724372592516951,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Swap the colors of the left and right columns.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.02297737242854443
+     ],
+     [
+      "example 2",
+      0.07585817325391216
+     ],
+     [
+      "example 3",
+      0.18242551502836998
+     ],
+     [
+      "example 4",
+      0.9399133496248014
+     ]
+    ],
+    "valid": false,
+    "support": 0.305293602583907,
+    "option_p": null
+   },
+   {
+    "theory": "Rotate the grid 90 degrees clockwise and then invert the colors.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.09534946764452852
+     ],
+     [
+      "example 2",
+      0.014063626436902737
+     ],
+     [
+      "example 3",
+      0.5000000004436382
+     ],
+     [
+      "example 4",
+      0.060086656797835244
+     ]
+    ],
+    "valid": false,
+    "support": 0.16737493783072618,
+    "option_p": null
+   },
+   {
+    "theory": "Apply a color transformation where each color is replaced by its complementary color in the RGB spectrum.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.09534946237435364
+     ],
+     [
+      "example 2",
+      0.04742587354492531
+     ],
+     [
+      "example 3",
+      0.6224593315446765
+     ],
+     [
+      "example 4",
+      0.6791786928122172
+     ]
+    ],
+    "valid": false,
+    "support": 0.36110334006904315,
+    "option_p": null
+   },
+   {
+    "theory": "Mirror the grid vertically and then apply a color inversion.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.005220125643854632
+     ],
+     [
+      "example 2",
+      0.006692851269864243
+     ],
+     [
+      "example 3",
+      0.04742587360654515
+     ],
+     [
+      "example 4",
+      0.006692851274248158
+     ]
+    ],
+    "valid": false,
+    "support": 0.016507925448628044,
+    "option_p": null
+   },
+   {
+    "theory": "Replace each color with the color in the opposite column of the same row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.3775406688859747
+     ],
+     [
+      "example 2",
+      0.6224593312783588
+     ],
+     [
+      "example 3",
+      0.7310585787372422
+     ],
+     [
+      "example 4",
+      0.9706877672935278
+     ]
+    ],
+    "valid": true,
+    "support": 0.6754365865487759,
+    "option_p": {
+     "A": 0.6791786930922359,
+     "B": 0.22270012862497118,
+     "C": 0.7772998663800087,
+     "D": 0.6791787058618403
+    }
+   },
+   {
+    "theory": "Swap the colors of the top and bottom rows.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.02931223276596108
+     ],
+     [
+      "example 2",
+      0.00247262294657716
+     ],
+     [
+      "example 3",
+      0.01406362647070666
+     ],
+     [
+      "example 4",
+      0.22270013901356372
+     ]
+    ],
+    "valid": false,
+    "support": 0.06713715529920215,
+    "option_p": null
+   },
+   {
+    "theory": "Apply a cyclic shift of colors: left column \u2192 top row, top row \u2192 right column, right column \u2192 bottom row, bottom row \u2192 left column.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.622459331351673
+     ],
+     [
+      "example 2",
+      0.4378234992492874
+     ],
+     [
+      "example 3",
+      0.952574121477599
+     ],
+     [
+      "example 4",
+      0.9241418268000264
+     ]
+    ],
+    "valid": true,
+    "support": 0.7342496947196464,
+    "option_p": {
+     "A": 0.3208213012338783,
+     "B": 0.0758581732744187,
+     "C": 0.5000000000852614,
+     "D": 0.5000000002486674
+    }
+   },
+   {
+    "theory": "For each cell, if its color is the same as the color of the cell in the same row but in the middle column, change it to the color of the cell in the same column but in the opposite row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9241418164183706
+     ],
+     [
+      "example 2",
+      0.5000000002172641
+     ],
+     [
+      "example 3",
+      0.9399133518090844
+     ],
+     [
+      "example 4",
+      0.952574127025059
+     ]
+    ],
+    "valid": true,
+    "support": 0.8291573238674446,
+    "option_p": {
+     "A": 0.5621765018452969,
+     "B": 0.14804720197163734,
+     "C": 0.7310585788345304,
+     "D": 0.5000000006006177
+    }
+   },
+   {
+    "theory": "For each cell, replace its color with the color of the cell in the same row but in the opposite column.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.11920292841735586
+     ],
+     [
+      "example 2",
+      0.11920293307930697
+     ],
+     [
+      "example 3",
+      0.4378234994242619
+     ],
+     [
+      "example 4",
+      0.5000000002078245
+     ]
+    ],
+    "valid": false,
+    "support": 0.29405734028218733,
+    "option_p": null
+   },
+   {
+    "theory": "For each cell, replace its color with the color of the cell in the same column but in the opposite row.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.32082130105172874
+     ],
+     [
+      "example 2",
+      0.1824255150076808
+     ],
+     [
+      "example 3",
+      0.6791787124087094
+     ],
+     [
+      "example 4",
+      0.9046505370612427
+     ]
+    ],
+    "valid": false,
+    "support": 0.5217690163823404,
+    "option_p": null
+   },
+   {
+    "theory": "For each cell, replace its color with the color of the cell diagonally opposite to it.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.07585818060661458
+     ],
+     [
+      "example 2",
+      0.03732688951087264
+     ],
+     [
+      "example 3",
+      0.26894142168768315
+     ],
+     [
+      "example 4",
+      0.5000000001367156
+     ]
+    ],
+    "valid": false,
+    "support": 0.2205316229854715,
+    "option_p": null
+   },
+   {
+    "theory": "For each cell, replace its color with the color of the cell in the same row but in the middle column.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9626731149356292
+     ],
+     [
+      "example 2",
+      0.3775406688460617
+     ],
+     [
+      "example 3",
+      0.6791787057401547
+     ],
+     [
+      "example 4",
+      0.9770226275843102
+     ]
+    ],
+    "valid": true,
+    "support": 0.7491037792765389,
+    "option_p": {
+     "A": 0.562176501247287,
+     "B": 0.11920292836372388,
+     "C": 0.43782349920700253,
+     "D": 0.5000000002812536
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "For each cell, if its color is the same as the color of the cell in the same row but in the middle column, change it to the color of the cell in the same column but in the opposite row.",
+     "Apply a cyclic shift of colors: left column \u2192 top row, top row \u2192 right column, right column \u2192 bottom row, bottom row \u2192 left column.",
+     "Replace each color with the color in the opposite column of the same row."
+    ],
+    "P": {
+     "A": 0.23283289030767462,
+     "B": 0.033630724815700626,
+     "C": 0.4653987273814959,
+     "D": 0.26813765749512886
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "For each cell, if its color is the same as the color of the cell in the same row but in the middle column, change it to the color of the cell in the same column but in the opposite row.",
+     "For each cell, replace its color with the color of the cell in the same row but in the middle column.",
+     "Apply a cyclic shift of colors: left column \u2192 top row, top row \u2192 right column, right column \u2192 bottom row, bottom row \u2192 left column."
+    ],
+    "P": {
+     "A": 0.27578011028191607,
+     "B": 0.03573835952909063,
+     "C": 0.4065393799049432,
+     "D": 0.28194215028405
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.27578011028191607,
+   "B": 0.03573835952909063,
+   "C": 0.4065393799049432,
+   "D": 0.28194215028405
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 2595,
+   "ct": 64,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2780,
+   "ct": 102,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2906,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2906,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2906,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2906,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2893,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2893,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2893,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2893,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2877,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2877,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2877,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2877,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3913,
+   "ct": 99,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2885,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2885,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2885,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2885,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3184,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3184,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3184,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3184,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3184,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3184,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,578 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.6791786926816161,
+  "A>C": 0.6224593312018545,
+  "A>D": 0.5621765008857981,
+  "B>A": 0.14804719615221756,
+  "B>C": 0.22270014398423357,
+  "B>D": 0.320821300824607,
+  "C>A": 0.22270013366638425,
+  "C>B": 0.37754066879814546,
+  "C>D": 0.5,
+  "D>A": 0.37754066879814546,
+  "D>B": 0.3208212943308302,
+  "D>C": 0.679178699175393
+ },
+ "duel_score": {
+  "A": 2.057763263076261,
+  "B": 1.1570139925752332,
+  "C": 1.2879513140515244,
+  "D": 1.4972714302969818
+ },
+ "ranking": [
+  "A",
+  "D",
+  "C",
+  "B"
+ ],
+ "top_margin": 0.5923179160438263,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Expand the input shape into a cross by extending each colored cell horizontally and vertically to form a plus sign centered on the original shape's center.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9914225147465677
+     ],
+     [
+      "example 2",
+      0.37754066910330497
+     ]
+    ],
+    "valid": true,
+    "support": 0.6844815919249363,
+    "option_p": {
+     "A": 0.9626731106610809,
+     "B": 0.6791786932083858,
+     "C": 0.9890130584712581,
+     "D": 0.9959298622258097
+    }
+   },
+   {
+    "theory": "For each colored cell in the input, draw a horizontal line segment and a vertical line segment extending from it, forming a cross pattern that spans the entire grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.6224593313512193
+     ],
+     [
+      "example 2",
+      0.4378234992652853
+     ]
+    ],
+    "valid": true,
+    "support": 0.5301414153082523,
+    "option_p": null
+   },
+   {
+    "theory": "Transform the input into a cross by duplicating each colored cell in the horizontal and vertical directions to form a symmetrical cross centered on the original shape.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169316306
+     ],
+     [
+      "example 2",
+      0.9241418268186913
+     ]
+    ],
+    "valid": true,
+    "support": 0.9604845718751609,
+    "option_p": {
+     "A": 0.9706877673804296,
+     "B": 0.7310585791709125,
+     "C": 0.9914225147753001,
+     "D": 0.9968273169381503
+    }
+   },
+   {
+    "theory": "Create a cross-shaped output by extending the input's colored cells outward in all four cardinal directions to form a plus sign, maintaining the original colors and positions.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743658132
+     ],
+     [
+      "example 2",
+      0.4378234992782212
+     ]
+    ],
+    "valid": true,
+    "support": 0.7163016868220171,
+    "option_p": {
+     "A": 0.982013788211392,
+     "B": 0.8175744855822682,
+     "C": 0.9933071487739712,
+     "D": 0.9975273770645617
+    }
+   },
+   {
+    "theory": "Extend the input shape into a cross by duplicating each colored cell horizontally and vertically to form a symmetrical plus sign centered on the original shape's center.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169315964
+     ],
+     [
+      "example 2",
+      0.6224593315466199
+     ]
+    ],
+    "valid": true,
+    "support": 0.8096433242391081,
+    "option_p": {
+     "A": 0.9706877674196353,
+     "B": 0.7772998615359661,
+     "C": 0.9933071487617711,
+     "D": 0.9968273169392777
+    }
+   },
+   {
+    "theory": "Transform the input into a cross by extending each colored cell in the horizontal and vertical directions to form a plus sign centered on the original shape's center.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743670028
+     ],
+     [
+      "example 2",
+      0.6791786929610103
+     ]
+    ],
+    "valid": true,
+    "support": 0.8369792836640065,
+    "option_p": {
+     "A": 0.9706877674189034,
+     "B": 0.6791786933540074,
+     "C": 0.9890130584776838,
+     "D": 0.9959298622285533
+    }
+   },
+   {
+    "theory": "For each colored cell in the input, extend its color horizontally and vertically to form a cross pattern centered on the original shape's center.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9890130584261937
+     ],
+     [
+      "example 2",
+      0.5621765013436486
+     ]
+    ],
+    "valid": true,
+    "support": 0.7755947798849212,
+    "option_p": null
+   },
+   {
+    "theory": "Expand the input shape into a cross by duplicating each colored cell in the horizontal and vertical directions to form a symmetrical plus sign centered on the original shape\u2019s center.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9859363735801205
+     ],
+     [
+      "example 2",
+      0.3208213076974136
+     ]
+    ],
+    "valid": true,
+    "support": 0.6533788406387671,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Transform the input into a cross by duplicating each colored cell in the horizontal and vertical directions to form a symmetrical cross centered on the original shape.",
+     "Create a cross-shaped output by extending the input's colored cells outward in all four cardinal directions to form a plus sign, maintaining the original colors and positions.",
+     "Expand the input shape into a cross by extending each colored cell horizontally and vertically to form a plus sign centered on the original shape's center."
+    ],
+    "P": {
+     "A": 0.07460308687319213,
+     "B": 0.006123794801046524,
+     "C": 0.24723062866031817,
+     "D": 0.6720424896654431
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 2,
+    "valid_new": 2,
+    "survivors": [
+     "Transform the input into a cross by duplicating each colored cell in the horizontal and vertical directions to form a symmetrical cross centered on the original shape.",
+     "Transform the input into a cross by extending each colored cell in the horizontal and vertical directions to form a plus sign centered on the original shape's center.",
+     "Extend the input shape into a cross by duplicating each colored cell horizontally and vertically to form a symmetrical plus sign centered on the original shape's center."
+    ],
+    "P": {
+     "A": 0.07493790368939403,
+     "B": 0.006077121589732104,
+     "C": 0.2584057928198398,
+     "D": 0.660579181901034
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 2,
+    "valid_new": 2,
+    "survivors": [
+     "Transform the input into a cross by duplicating each colored cell in the horizontal and vertical directions to form a symmetrical cross centered on the original shape.",
+     "Transform the input into a cross by extending each colored cell in the horizontal and vertical directions to form a plus sign centered on the original shape's center.",
+     "Extend the input shape into a cross by duplicating each colored cell horizontally and vertically to form a symmetrical plus sign centered on the original shape's center."
+    ],
+    "P": {
+     "A": 0.07493790368939403,
+     "B": 0.006077121589732104,
+     "C": 0.2584057928198398,
+     "D": 0.660579181901034
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.07493790368939403,
+   "B": 0.006077121589732104,
+   "C": 0.2584057928198398,
+   "D": 0.660579181901034
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1275,
+   "ct": 132,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 648,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 648,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1572,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1572,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1572,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1572,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1570,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1570,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1570,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1570,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1457,
+   "ct": 125,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1572,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1572,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1572,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1572,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1566,
+   "ct": 133,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 647,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 647,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 654,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 654,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1864,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.9914225162019444,
+  "A>C": 0.9890130560740512,
+  "A>D": 0.817574471748733,
+  "B>A": 0.0953494674697966,
+  "B>C": 0.6791786861878392,
+  "B>D": 0.5621765008857981,
+  "C>A": 0.8519528038477825,
+  "C>B": 0.9988304897131861,
+  "C>D": 0.9241418147556224,
+  "D>A": 0.7772998560157663,
+  "D>B": 0.9890130581385241,
+  "D>C": 0.9890130589886011
+ },
+ "duel_score": {
+  "A": 2.0367039583456914,
+  "B": 0.6787192952448897,
+  "C": 1.5588601535330497,
+  "D": 1.7257165928763691
+ },
+ "ranking": [
+  "A",
+  "D",
+  "C",
+  "B"
+ ],
+ "top_margin": 0.5201373078664833,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Divide the grid into a 3x3 grid of equal-sized blocks and color each block based on the majority color of the cells within it in the original grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.022977372423625957
+     ],
+     [
+      "example 2",
+      0.014063626424638612
+     ],
+     [
+      "example 3",
+      0.9706877672883581
+     ]
+    ],
+    "valid": false,
+    "support": 0.3359095887122076,
+    "option_p": null
+   },
+   {
+    "theory": "For each 3x3 block in the output grid, if the majority of cells in the corresponding 3x3 region of the input grid are colored, color the output block with that color; otherwise, leave it white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.04742587353353682
+     ],
+     [
+      "example 2",
+      0.00857748525998102
+     ],
+     [
+      "example 3",
+      0.6224593312614625
+     ]
+    ],
+    "valid": false,
+    "support": 0.22615423001832677,
+    "option_p": null
+   },
+   {
+    "theory": "Partition the input grid into nine equal 3x3 blocks; the output block at position (i,j) is colored with the color that appears most frequently in the input block at (i,j), or white if there is no clear majority.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.047425873558971585
+     ],
+     [
+      "example 2",
+      0.017986211881432883
+     ],
+     [
+      "example 3",
+      0.9241418267814493
+     ]
+    ],
+    "valid": false,
+    "support": 0.32985130407395125,
+    "option_p": null
+   },
+   {
+    "theory": "The output is a 3x3 grid where each cell is filled with the dominant color of the corresponding 3x3 region in the input, or white if the region contains no dominant color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0011695103018302215
+     ],
+     [
+      "example 2",
+      0.000911051359337864
+     ],
+     [
+      "example 3",
+      0.1480471999785936
+     ]
+    ],
+    "valid": false,
+    "support": 0.05004258721325389,
+    "option_p": null
+   },
+   {
+    "theory": "Divide the input grid into nine 3x3 blocks; the output cell at position (i,j) is colored with the color that appears most frequently in the input block at (i,j), or white if there is no clear majority.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.04742587355329433
+     ],
+     [
+      "example 2",
+      0.017986211877698968
+     ],
+     [
+      "example 3",
+      0.9046505376929961
+     ]
+    ],
+    "valid": false,
+    "support": 0.32335420770799644,
+    "option_p": null
+   },
+   {
+    "theory": "The output is a 3x3 grid where each cell is colored with the color of the central cell of the corresponding 3x3 block in the input, or white if the central cell is white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.029312232721808096
+     ],
+     [
+      "example 2",
+      0.03732688949260935
+     ],
+     [
+      "example 3",
+      0.6224593312302318
+     ]
+    ],
+    "valid": false,
+    "support": 0.22969948448154975,
+    "option_p": null
+   },
+   {
+    "theory": "For each 3x3 block in the output grid, color it with the color of the cell that is diagonally opposite to the center of the input grid's corresponding 3x3 block, or white if that cell is white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.017986211909576177
+     ],
+     [
+      "example 2",
+      0.010986941592629062
+     ],
+     [
+      "example 3",
+      0.11920292222289994
+     ]
+    ],
+    "valid": false,
+    "support": 0.04939202524170173,
+    "option_p": null
+   },
+   {
+    "theory": "Color each output cell based on the color of the cell in the input grid that is located at the same relative position as the center of the output cell\u2019s 3x3 block, or white if that cell is white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.11920291741656067
+     ],
+     [
+      "example 2",
+      0.14804719808872938
+     ],
+     [
+      "example 3",
+      0.7772998715475574
+     ]
+    ],
+    "valid": false,
+    "support": 0.3481833290176158,
+    "option_p": null
+   },
+   {
+    "theory": "The output is formed by taking the color of the cell at the exact center of each 3x3 block in the input grid, and if that center cell is white, the output cell is white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.04742587353363063
+     ],
+     [
+      "example 2",
+      0.005220125637258642
+     ],
+     [
+      "example 3",
+      0.5000000000340662
+     ]
+    ],
+    "valid": false,
+    "support": 0.1842153330683185,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 1,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 180,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 707,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 702,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 723,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 714,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 696,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2260,
+   "ct": 195,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 722,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2328,
+   "ct": 187,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 716,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 698,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 722,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 719,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 701,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 715,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 697,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,524 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "E",
+ "answer_before_round2": "E",
+ "shortlist": [
+  "E"
+ ],
+ "eliminated": {
+  "A": "a hand typing on a keyboard",
+  "B": "a hand typing on a keyboard",
+  "C": "a hand typing on a keyboard",
+  "D": "a hand typing on a keyboard",
+  "F": "a hand typing on a keyboard",
+  "G": "a hand typing on a keyboard",
+  "H": "a hand typing on a keyboard"
+ },
+ "duel_p": {},
+ "duel_score": {
+  "E": 0.0
+ },
+ "ranking": [
+  "E"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a hand typing on a keyboard",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9998415639114708
+     ],
+     [
+      "example 2",
+      0.9998766055076105
+     ],
+     [
+      "example 3",
+      0.9990889502566439
+     ],
+     [
+      "example 4",
+      0.9999962733612275
+     ],
+     [
+      "example 5",
+      0.9999485578410657
+     ],
+     [
+      "example 6",
+      0.9999785550624014
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999283111367552,
+    "option_p": {
+     "A": 2.7535686546054348e-05,
+     "B": 0.0007096734154816238,
+     "C": 2.1444958174311775e-05,
+     "D": 4.5397856559492835e-05,
+     "E": 0.9999251538120124,
+     "F": 0.00012339471701780985,
+     "G": 0.003593624572189315,
+     "H": 6.605216605288113e-05
+    }
+   },
+   {
+    "theory": "fingers pressing keys on a keyboard",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087898834
+     ],
+     [
+      "example 2",
+      0.9999832985863438
+     ],
+     [
+      "example 3",
+      0.9984988205941439
+     ],
+     [
+      "example 4",
+      0.9999974387184443
+     ],
+     [
+      "example 5",
+      0.9999810748559392
+     ],
+     [
+      "example 6",
+      0.9999869928765028
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999781027654228,
+    "option_p": {
+     "A": 0.0019267378330371145,
+     "B": 0.00150118642154493,
+     "C": 0.0011695113137615966,
+     "D": 0.0008040870378566879,
+     "E": 0.9999546021514085,
+     "F": 0.01406364714590209,
+     "G": 0.007577287419196104,
+     "H": 0.0021827215926361297
+    }
+   },
+   {
+    "theory": "a person using a computer keyboard",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999251538162004
+     ],
+     [
+      "example 2",
+      0.9999724643127766
+     ],
+     [
+      "example 3",
+      0.9991959152468297
+     ],
+     [
+      "example 4",
+      0.9999962733611231
+     ],
+     [
+      "example 5",
+      0.9999599363508536
+     ],
+     [
+      "example 6",
+      0.999996273361242
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999700202404391,
+    "option_p": {
+     "A": 0.9626731589482509,
+     "B": 0.7310592769828503,
+     "C": 0.9959298657154084,
+     "D": 0.979667684385983,
+     "E": 0.9999785550624409,
+     "F": 0.9914225224197479,
+     "G": 0.9947798882036055,
+     "H": 0.11920333119643295
+    }
+   },
+   {
+    "theory": "hands typing on a laptop keyboard",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9959298658232651
+     ],
+     [
+      "example 2",
+      0.32082149070745647
+     ],
+     [
+      "example 3",
+      0.22270077195863938
+     ],
+     [
+      "example 4",
+      0.9999898700123463
+     ],
+     [
+      "example 5",
+      0.9999646437816051
+     ],
+     [
+      "example 6",
+      0.07585821057020845
+     ]
+    ],
+    "valid": false,
+    "support": 0.7078813284566625,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "fingers pressing keys on a keyboard",
+     "a person using a computer keyboard",
+     "a hand typing on a keyboard"
+    ],
+    "P": {
+     "A": 0.0008090956149261433,
+     "B": 8.53449042878544e-05,
+     "C": 0.007675882172358962,
+     "D": 0.0015114942205942657,
+     "E": 0.9803092357321852,
+     "F": 0.003626289938001035,
+     "G": 0.005978335753528962,
+     "H": 4.321664117551222e-06
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.0008090956149261433,
+   "B": 8.53449042878544e-05,
+   "C": 0.007675882172358962,
+   "D": 0.0015114942205942657,
+   "E": 0.9803092357321852,
+   "F": 0.003626289938001035,
+   "G": 0.005978335753528962,
+   "H": 4.321664117551222e-06
+  },
+  "loop_answer": "E",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1520,
+   "ct": 40,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 317,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 337,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 137,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 317,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 337,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 137,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 317,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 337,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 137,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 317,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 337,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 137,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 877,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 107,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 172,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 187,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1287,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1189,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 877,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 107,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 172,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 187,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1287,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1189,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 877,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 107,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 172,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 187,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1287,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1189,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B",
+  "C"
+ ],
+ "eliminated": {
+  "A": "Extract the 2x2 subgrid that contains the top-leftmost red cell and place it at the top-left of the output.",
+  "D": "Extract the 2x2 subgrid that contains the top-leftmost red cell and place it at the top-left of the output."
+ },
+ "duel_p": {
+  "B>C": 0.22270012850745965,
+  "C>B": 0.07585818315512396
+ },
+ "duel_score": {
+  "B": 0.5734209726761679,
+  "C": 0.4265790273238321
+ },
+ "ranking": [
+  "B",
+  "C"
+ ],
+ "top_margin": 0.5734209726761679,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Extract the 2x2 subgrid that contains the top-leftmost red cell and place it at the top-left of the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9933071487354689
+     ],
+     [
+      "example 2",
+      0.37754066882719284
+     ],
+     [
+      "example 3",
+      0.9984988180062796
+     ]
+    ],
+    "valid": true,
+    "support": 0.7897822118563137,
+    "option_p": {
+     "A": 0.0758581732519649,
+     "B": 0.6224593314834185,
+     "C": 0.4378234992928364,
+     "D": 0.047425873546653285
+    }
+   },
+   {
+    "theory": "Take the 2x2 block starting from the position of the first red cell (reading top to bottom, left to right) and move it to the top-left corner of the output grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9990889486413117
+     ],
+     [
+      "example 2",
+      0.9241418267756343
+     ],
+     [
+      "example 3",
+      0.999447221447582
+     ]
+    ],
+    "valid": true,
+    "support": 0.9742259989548426,
+    "option_p": {
+     "A": 0.060086650410938316,
+     "B": 0.7310585789413179,
+     "C": 0.5621765012140739,
+     "D": 0.03732688951790723
+    }
+   },
+   {
+    "theory": "Identify the top-leftmost red cell in the input and center the 2x2 block around it in the output grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.924141826800067
+     ],
+     [
+      "example 2",
+      0.07585817329434136
+     ],
+     [
+      "example 3",
+      0.9399133496424681
+     ]
+    ],
+    "valid": false,
+    "support": 0.6466377832456255,
+    "option_p": null
+   },
+   {
+    "theory": "Locate the first red cell in row-major order and place the 2x2 block containing it at the top-left of the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9706877672968578
+     ],
+     [
+      "example 2",
+      0.3775406688684672
+     ],
+     [
+      "example 3",
+      0.9990889486412918
+     ]
+    ],
+    "valid": true,
+    "support": 0.7824391282688722,
+    "option_p": {
+     "A": 0.0293122327347892,
+     "B": 0.5000000007397422,
+     "C": 0.3208213076110119,
+     "D": 0.03732688954021152
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Take the 2x2 block starting from the position of the first red cell (reading top to bottom, left to right) and move it to the top-left corner of the output grid.",
+     "Extract the 2x2 subgrid that contains the top-leftmost red cell and place it at the top-left of the output.",
+     "Locate the first red cell in row-major order and place the 2x2 block containing it at the top-left of the output."
+    ],
+    "P": {
+     "A": 0.020121786838820502,
+     "B": 0.6552831562158872,
+     "C": 0.3095338473541456,
+     "D": 0.015061209591146839
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [
+     "Take the 2x2 block starting from the position of the first red cell (reading top to bottom, left to right) and move it to the top-left corner of the output grid.",
+     "Extract the 2x2 subgrid that contains the top-leftmost red cell and place it at the top-left of the output.",
+     "Locate the first red cell in row-major order and place the 2x2 block containing it at the top-left of the output."
+    ],
+    "P": {
+     "A": 0.020121786838820502,
+     "B": 0.6552831562158872,
+     "C": 0.3095338473541456,
+     "D": 0.015061209591146839
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [
+     "Take the 2x2 block starting from the position of the first red cell (reading top to bottom, left to right) and move it to the top-left corner of the output grid.",
+     "Extract the 2x2 subgrid that contains the top-leftmost red cell and place it at the top-left of the output.",
+     "Locate the first red cell in row-major order and place the 2x2 block containing it at the top-left of the output."
+    ],
+    "P": {
+     "A": 0.020121786838820502,
+     "B": 0.6552831562158872,
+     "C": 0.3095338473541456,
+     "D": 0.015061209591146839
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.020121786838820502,
+   "B": 0.6552831562158872,
+   "C": 0.3095338473541456,
+   "D": 0.015061209591146839
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1827,
+   "ct": 131,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 629,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 593,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 641,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 605,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 627,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 591,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 629,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 593,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1989,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1989,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1989,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1989,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1977,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1977,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1977,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1977,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1977,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1977,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1977,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1977,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2037,
+   "ct": 125,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2037,
+   "ct": 131,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2128,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2128,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

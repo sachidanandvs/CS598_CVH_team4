@@ -1,0 +1,164 @@
+{
+ "family": "generic",
+ "mode": "theories_confident",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "A": 0.0
+ },
+ "ranking": [
+  "A"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "The torus is positioned higher in the scene and appears smaller due to distance from the viewer.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9995694429081569
+     ]
+    ],
+    "valid": true,
+    "support": 0.9995694429081569,
+    "option_p": {
+     "A": 0.9999546021477026,
+     "B": 0.9046505381205733,
+     "C": 0.8175744860857109,
+     "D": 0.9997388096909842
+    }
+   },
+   {
+    "theory": "The torus is tilted, showing its side profile rather than its top or bottom.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      1.370957860505452e-06
+     ]
+    ],
+    "valid": false,
+    "support": 1.370957860505452e-06,
+    "option_p": null
+   },
+   {
+    "theory": "The shadow of the torus is elongated and appears below it, indicating a light source from above.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.014063626705964555
+     ]
+    ],
+    "valid": false,
+    "support": 0.014063626705964555,
+    "option_p": null
+   },
+   {
+    "theory": "The origin point (black dot) is visible beneath the torus, suggesting the torus has been moved away along the x-axis and up.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.008577485342568417
+     ]
+    ],
+    "valid": false,
+    "support": 0.008577485342568417,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "The torus is positioned higher in the scene and appears smaller due to distance from the viewer."
+    ],
+    "P": {
+     "A": 0.7224400190043153,
+     "B": 0.0006855005798459103,
+     "C": 0.0003238075559444389,
+     "D": 0.2765506728598943
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.7224400190043153,
+   "B": 0.0006855005798459103,
+   "C": 0.0003238075559444389,
+   "D": 0.2765506728598943
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 7870,
+   "ct": 97,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 664,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 662,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2446,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "D"
+ ],
+ "eliminated": {
+  "C": "Change the color of the cell at row 3, column 3 to green."
+ },
+ "duel_p": {
+  "A>B": 0.9999970976875715,
+  "A>D": 0.8519528000888386,
+  "B>A": 2.7535686867312098e-05,
+  "B>D": 0.003172682444853982,
+  "D>A": 0.008577485635468778,
+  "D>B": 0.8175744584140004
+ },
+ "duel_score": {
+  "A": 1.921672438227037,
+  "B": 0.09281433101507464,
+  "D": 0.9855132307578884
+ },
+ "ranking": [
+  "A",
+  "D",
+  "B"
+ ],
+ "top_margin": 0.9216876572266849,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Change the color of the cell at row 3, column 3 to green.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729534317
+     ],
+     [
+      "example 2",
+      0.9626731105193704
+     ],
+     [
+      "example 3",
+      0.9859363735807127
+     ]
+    ],
+    "valid": true,
+    "support": 0.9828020190178384,
+    "option_p": {
+     "A": 0.9947798743665329,
+     "B": 0.43782350004678255,
+     "C": 0.014063626442225174,
+     "D": 0.8519528001981485
+    }
+   },
+   {
+    "theory": "Change the color of the cell at row 2, column 4 to green.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997388096898694
+     ],
+     [
+      "example 2",
+      0.6791786928001889
+     ],
+     [
+      "example 3",
+      0.9980732657063495
+     ]
+    ],
+    "valid": true,
+    "support": 0.8923302560654692,
+    "option_p": null
+   },
+   {
+    "theory": "Change the color of the cell at row 4, column 2 to green.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9994472214476888
+     ],
+     [
+      "example 2",
+      0.9914225147460025
+     ],
+     [
+      "example 3",
+      0.9959298622169525
+     ]
+    ],
+    "valid": true,
+    "support": 0.9955998661368812,
+    "option_p": {
+     "A": 0.994779874367121,
+     "B": 0.37754066968661903,
+     "C": 0.010986941589625562,
+     "D": 0.851952800193923
+    }
+   },
+   {
+    "theory": "Change the color of the cell at row 3, column 2 to green.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.999903897607861
+     ],
+     [
+      "example 2",
+      0.9933071487364821
+     ],
+     [
+      "example 3",
+      0.9959298622170717
+     ]
+    ],
+    "valid": true,
+    "support": 0.996380302853805,
+    "option_p": {
+     "A": 0.9947798743665559,
+     "B": 0.32082130826754895,
+     "C": 0.010986941588216908,
+     "D": 0.8175744852444081
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Change the color of the cell at row 3, column 2 to green.",
+     "Change the color of the cell at row 4, column 2 to green.",
+     "Change the color of the cell at row 3, column 3 to green."
+    ],
+    "P": {
+     "A": 0.9697450967101084,
+     "B": 0.0031309997495839936,
+     "C": 6.163475073640964e-05,
+     "D": 0.027062268789571114
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.9697450967101084,
+   "B": 0.0031309997495839936,
+   "C": 6.163475073640964e-05,
+   "D": 0.027062268789571114
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1863,
+   "ct": 79,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 601,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 637,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 601,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 637,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 601,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 637,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 601,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 637,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2147,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

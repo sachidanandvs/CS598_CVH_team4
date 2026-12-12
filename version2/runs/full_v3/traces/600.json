@@ -1,0 +1,1233 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B",
+  "G",
+  "H"
+ ],
+ "eliminated": {
+  "A": "two separate zigzag chains with opposite orientations",
+  "C": "two separate zigzag chains with opposite orientations",
+  "D": "two separate zigzag chains with opposite orientations",
+  "E": "two separate zigzag chains with opposite orientations",
+  "F": "two separate zigzag chains with opposite orientations"
+ },
+ "duel_p": {
+  "B>G": 0.9999251537371064,
+  "B>H": 0.8175744761936437,
+  "G>B": 0.008577487401603441,
+  "G>H": 0.014063626087641242,
+  "H>B": 0.1480472036701053,
+  "H>G": 0.9914225153545169
+ },
+ "duel_score": {
+  "B": 1.8304374694295207,
+  "G": 0.015646722198810636,
+  "H": 1.1539158083716687
+ },
+ "ranking": [
+  "B",
+  "H",
+  "G"
+ ],
+ "top_margin": 0.8347636362617692,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "two disconnected polygonal chains",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9984988188442363
+     ],
+     [
+      "example 2",
+      0.9996646499865817
+     ],
+     [
+      "example 3",
+      0.9984988181265344
+     ],
+     [
+      "example 4",
+      0.9984988188347212
+     ],
+     [
+      "example 5",
+      0.9994472217416418
+     ],
+     [
+      "example 6",
+      0.9988304902809327
+     ]
+    ],
+    "valid": true,
+    "support": 0.9989879999376228,
+    "option_p": {
+     "A": 0.9990889494645724,
+     "B": 0.9992903299629212,
+     "C": 0.9984988188550182,
+     "D": 0.9933071547752784,
+     "E": 0.9626731430178619,
+     "F": 0.9525741564250007,
+     "G": 0.9980732665395307,
+     "H": 0.9990889494082605
+    }
+   },
+   {
+    "theory": "closed loop with attached zigzag",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.22270030055042841
+     ],
+     [
+      "example 2",
+      0.029312264648233676
+     ],
+     [
+      "example 3",
+      0.095349607007782
+     ],
+     [
+      "example 4",
+      0.04742592202773801
+     ],
+     [
+      "example 5",
+      0.11920310977551715
+     ],
+     [
+      "example 6",
+      0.09534960205354316
+     ]
+    ],
+    "valid": false,
+    "support": 0.11600570828300175,
+    "option_p": null
+   },
+   {
+    "theory": "shape composed of alternating circles and triangles",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9914225226430544
+     ],
+     [
+      "example 2",
+      0.9859363853326698
+     ],
+     [
+      "example 3",
+      0.6791788478984162
+     ],
+     [
+      "example 4",
+      0.0001233950329184861
+     ],
+     [
+      "example 5",
+      0.005220145422599906
+     ],
+     [
+      "example 6",
+      0.9241418963681182
+     ]
+    ],
+    "valid": false,
+    "support": 0.7171799595329718,
+    "option_p": null
+   },
+   {
+    "theory": "non-convex polygonal outline",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9706877882333581
+     ],
+     [
+      "example 2",
+      0.6224596045135296
+     ],
+     [
+      "example 3",
+      0.679178972493412
+     ],
+     [
+      "example 4",
+      0.679178880939431
+     ],
+     [
+      "example 5",
+      0.8807971788896736
+     ],
+     [
+      "example 6",
+      0.9859363836193292
+     ]
+    ],
+    "valid": true,
+    "support": 0.8391558408350408,
+    "option_p": {
+     "A": 0.268941724930804,
+     "B": 0.8807971317287695,
+     "C": 0.679178928106613,
+     "D": 0.6224596395779386,
+     "E": 0.9399133971149518,
+     "F": 0.8175746033952258,
+     "G": 0.18242579516675508,
+     "H": 0.8807971854854854
+    }
+   },
+   {
+    "theory": "two separate zigzag chains with opposite orientations",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9241418658358277
+     ],
+     [
+      "example 2",
+      0.5000001264685647
+     ],
+     [
+      "example 3",
+      0.962673126285589
+     ],
+     [
+      "example 4",
+      0.5621766727511335
+     ],
+     [
+      "example 5",
+      0.9706878021533839
+     ],
+     [
+      "example 6",
+      0.9626731361752803
+     ]
+    ],
+    "valid": true,
+    "support": 0.8764705206402429,
+    "option_p": {
+     "A": 0.01406363839430588,
+     "B": 0.9706877793400923,
+     "C": 0.07585821677219194,
+     "D": 0.029312256693003934,
+     "E": 0.0758582785647598,
+     "F": 0.0293122608024161,
+     "G": 0.11920307469839037,
+     "H": 0.81757459284747
+    }
+   },
+   {
+    "theory": "closed curve with a single outward zigzag extension",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.18242562317991595
+     ],
+     [
+      "example 2",
+      0.037326911588289186
+     ],
+     [
+      "example 3",
+      0.09534953506251503
+     ],
+     [
+      "example 4",
+      0.03732692018091825
+     ],
+     [
+      "example 5",
+      0.060086726556720545
+     ],
+     [
+      "example 6",
+      0.11920302381019168
+     ]
+    ],
+    "valid": false,
+    "support": 0.09887836575805228,
+    "option_p": null
+   },
+   {
+    "theory": "shape with a smooth arc segment and a jagged segment",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9241418873385345
+     ],
+     [
+      "example 2",
+      0.9241418698989665
+     ],
+     [
+      "example 3",
+      0.904650591448752
+     ],
+     [
+      "example 4",
+      0.8807971777606228
+     ],
+     [
+      "example 5",
+      0.18242587261702892
+     ],
+     [
+      "example 6",
+      0.8175746824255878
+     ]
+    ],
+    "valid": true,
+    "support": 0.8902612417744928,
+    "option_p": {
+     "A": 0.7310588621937648,
+     "B": 0.9399133839186031,
+     "C": 0.5000004474777326,
+     "D": 0.99682731818312,
+     "E": 0.9859363834086877,
+     "F": 0.7773000729669681,
+     "G": 0.9399134179059057,
+     "H": 0.9706878077807117
+    }
+   },
+   {
+    "theory": "polygonal path with exactly one convex vertex",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.14804732309140375
+     ],
+     [
+      "example 2",
+      0.06008670333756529
+     ],
+     [
+      "example 3",
+      0.1192030352509751
+     ],
+     [
+      "example 4",
+      0.148047289759799
+     ],
+     [
+      "example 5",
+      0.2227002842172773
+     ],
+     [
+      "example 6",
+      0.11920301301305128
+     ]
+    ],
+    "valid": false,
+    "support": 0.1514401890665013,
+    "option_p": null
+   },
+   {
+    "theory": "zigzag chain attached to a straight segment at one end",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.09534954341811544
+     ],
+     [
+      "example 2",
+      0.09534952600492776
+     ],
+     [
+      "example 3",
+      0.3208214974009991
+     ],
+     [
+      "example 4",
+      0.09534959654928941
+     ],
+     [
+      "example 5",
+      0.14804739795359553
+     ],
+     [
+      "example 6",
+      0.1480473609028699
+     ]
+    ],
+    "valid": false,
+    "support": 0.16152307924497386,
+    "option_p": null
+   },
+   {
+    "theory": "closed loop with a single straight segment replacing a curved arc",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.1192029769659731
+     ],
+     [
+      "example 2",
+      0.07585824136548315
+     ],
+     [
+      "example 3",
+      0.1192030015913794
+     ],
+     [
+      "example 4",
+      0.03732690847212712
+     ],
+     [
+      "example 5",
+      0.07585824131909653
+     ],
+     [
+      "example 6",
+      0.14804731763648485
+     ]
+    ],
+    "valid": false,
+    "support": 0.1076339557756834,
+    "option_p": null
+   },
+   {
+    "theory": "polygonal chain with one curved segment and one zigzag segment",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.008577500422645871
+     ],
+     [
+      "example 2",
+      0.014063655076687703
+     ],
+     [
+      "example 3",
+      0.029312280494520917
+     ],
+     [
+      "example 4",
+      0.11920306941430267
+     ],
+     [
+      "example 5",
+      0.010986979698466721
+     ],
+     [
+      "example 6",
+      0.0066928656802486
+     ]
+    ],
+    "valid": false,
+    "support": 0.03642869702132477,
+    "option_p": null
+   },
+   {
+    "theory": "shape formed by a zigzag and a smooth arc connected at a vertex",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.26894169413064684
+     ],
+     [
+      "example 2",
+      0.017986232978119326
+     ],
+     [
+      "example 3",
+      0.22270031589796702
+     ],
+     [
+      "example 4",
+      0.37754095970858503
+     ],
+     [
+      "example 5",
+      0.037326966940482355
+     ],
+     [
+      "example 6",
+      0.3208216544627807
+     ]
+    ],
+    "valid": false,
+    "support": 0.24546631822809237,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "two disconnected polygonal chains",
+     "non-convex polygonal outline"
+    ],
+    "P": {
+     "A": 0.1548409575352658,
+     "B": 0.25347166762654944,
+     "C": 0.10888014545494201,
+     "D": 0.03358938203279754,
+     "E": 0.1271729156379284,
+     "F": 0.0381946975761,
+     "G": 0.07353166962940087,
+     "H": 0.21031856450701586
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "two disconnected polygonal chains",
+     "shape with a smooth arc segment and a jagged segment",
+     "two separate zigzag chains with opposite orientations"
+    ],
+    "P": {
+     "A": 0.1054967627709954,
+     "B": 0.3653018743320996,
+     "C": 0.0640915540358932,
+     "D": 0.2027665599042351,
+     "E": 0.045056852789355714,
+     "F": 0.004197929749021509,
+     "G": 0.05931326252519782,
+     "H": 0.15377520389320162
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "two disconnected polygonal chains",
+     "shape with a smooth arc segment and a jagged segment",
+     "two separate zigzag chains with opposite orientations"
+    ],
+    "P": {
+     "A": 0.1054967627709954,
+     "B": 0.3653018743320996,
+     "C": 0.0640915540358932,
+     "D": 0.2027665599042351,
+     "E": 0.045056852789355714,
+     "F": 0.004197929749021509,
+     "G": 0.05931326252519782,
+     "H": 0.15377520389320162
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.1054967627709954,
+   "B": 0.3653018743320996,
+   "C": 0.0640915540358932,
+   "D": 0.2027665599042351,
+   "E": 0.045056852789355714,
+   "F": 0.004197929749021509,
+   "G": 0.05931326252519782,
+   "H": 0.15377520389320162
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 40,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2697,
+   "ct": 51,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2593,
+   "ct": 63,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

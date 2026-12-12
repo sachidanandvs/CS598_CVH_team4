@@ -1,0 +1,804 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.9999987901348371,
+  "A>C": 0.9706877690366522,
+  "A>D": 0.9999938558271888,
+  "B>A": 0.006692850329902297,
+  "B>C": 0.01098694384498905,
+  "B>D": 0.2689414213699951,
+  "C>A": 0.5,
+  "C>B": 0.9999417087124077,
+  "C>D": 0.9997388096025974,
+  "D>A": 0.008577484336607643,
+  "D>B": 0.1480472055495773,
+  "D>C": 0.00669285056517872
+ },
+ "duel_score": {
+  "A": 2.727705040166084,
+  "B": 0.5693167555740322,
+  "C": 2.2556564774340924,
+  "D": 0.44732172682579113
+ },
+ "ranking": [
+  "A",
+  "C",
+  "B",
+  "D"
+ ],
+ "top_margin": 0.7353438845183261,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Group the input grid into 2x2 blocks and output the top-left block of each 2x2 block as a single cell in the output grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.22270013887359125
+     ],
+     [
+      "example 2",
+      0.37754066884120074
+     ],
+     [
+      "example 3",
+      0.4378234991601559
+     ]
+    ],
+    "valid": false,
+    "support": 0.34602143562498267,
+    "option_p": null
+   },
+   {
+    "theory": "Take the 4 cells in the top-left 2x2 quadrant of the input and output them as a 2x2 grid, ignoring the rest.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.37754066886481513
+     ],
+     [
+      "example 2",
+      0.09534946235623679
+     ],
+     [
+      "example 3",
+      0.047425873517136855
+     ]
+    ],
+    "valid": false,
+    "support": 0.1734386682460629,
+    "option_p": null
+   },
+   {
+    "theory": "Extract the top-left 2x2 block from the input and place it as the output, with the remaining cells ignored.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.5000000000391558
+     ],
+     [
+      "example 2",
+      0.1480471999216106
+     ],
+     [
+      "example 3",
+      0.11920291733478866
+     ]
+    ],
+    "valid": false,
+    "support": 0.25575003909851834,
+    "option_p": null
+   },
+   {
+    "theory": "Output a 2x2 grid where each cell corresponds to the top-left 2x2 block of the input grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.3775406688886042
+     ],
+     [
+      "example 2",
+      0.14804719995937496
+     ],
+     [
+      "example 3",
+      0.07585817324348812
+     ]
+    ],
+    "valid": false,
+    "support": 0.20048201403048913,
+    "option_p": null
+   },
+   {
+    "theory": "Take the top-left 2x2 block of the input and place it in the top-left of the output, then take the bottom-left 2x2 block and place it in the bottom-left of the output, leaving the top-right and bottom-right of the output as white.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.880797088971577
+     ],
+     [
+      "example 2",
+      0.5621765009912977
+     ],
+     [
+      "example 3",
+      0.6224593312791382
+     ]
+    ],
+    "valid": true,
+    "support": 0.6884776404140043,
+    "option_p": {
+     "A": 0.9947798743769136,
+     "B": 0.8807970829881622,
+     "C": 0.9933071487697653,
+     "D": 0.9770226276646967
+    }
+   },
+   {
+    "theory": "For each 2x2 block in the input, if it contains exactly one colored cell, output that cell in the corresponding position in the output grid; otherwise, output white.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.022977372297253974
+     ],
+     [
+      "example 2",
+      0.03732688949782624
+     ],
+     [
+      "example 3",
+      0.7310585728066876
+     ]
+    ],
+    "valid": false,
+    "support": 0.2637876115339226,
+    "option_p": null
+   },
+   {
+    "theory": "Output a 2x2 grid where the top-left cell is the top-left 2x2 block of the input, the bottom-left cell is the bottom-left 2x2 block of the input, and the top-right and bottom-right cells are white.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.851952801990837
+     ],
+     [
+      "example 2",
+      0.9241418267777095
+     ],
+     [
+      "example 3",
+      0.18242551493845924
+     ]
+    ],
+    "valid": false,
+    "support": 0.6528400479023352,
+    "option_p": null
+   },
+   {
+    "theory": "If the input grid has a colored cell in the top-left 2x2 quadrant, output that quadrant as the top-left 2x2 block of the output; otherwise, output white for that block. Repeat for the bottom-left quadrant.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.7310585788508268
+     ],
+     [
+      "example 2",
+      0.6224593314869172
+     ],
+     [
+      "example 3",
+      0.43782349959311184
+     ]
+    ],
+    "valid": true,
+    "support": 0.5971138033102853,
+    "option_p": {
+     "A": 0.9525741268311609,
+     "B": 0.3208212901492339,
+     "C": 0.9046505383536345,
+     "D": 0.7310585916433195
+    }
+   },
+   {
+    "theory": "Output the top-left 2x2 block of the input grid as the top-left quadrant of the output, and the bottom-left 2x2 block of the input as the bottom-left quadrant of the output, while setting the top-right and bottom-right quadrants of the output to white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9859363719561132
+     ],
+     [
+      "example 2",
+      0.9820137860622561
+     ],
+     [
+      "example 3",
+      0.9046505396371379
+     ]
+    ],
+    "valid": true,
+    "support": 0.957533565885169,
+    "option_p": {
+     "A": 0.9914225147682729,
+     "B": 0.8519528026796386,
+     "C": 0.9859363736765941,
+     "D": 0.9525741266852173
+    }
+   },
+   {
+    "theory": "Take the top-left 2x2 block from the input and place it in the top-left of the output, then take the bottom-left 2x2 block and place it in the bottom-left of the output, leaving the top-right and bottom-right of the output as white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.880797088984906
+     ],
+     [
+      "example 2",
+      0.562176500986942
+     ],
+     [
+      "example 3",
+      0.6791787122322771
+     ]
+    ],
+    "valid": true,
+    "support": 0.7073841007347084,
+    "option_p": {
+     "A": 0.9947798743769517,
+     "B": 0.8807970830321404,
+     "C": 0.994779874385605,
+     "D": 0.9820137881749733
+    }
+   },
+   {
+    "theory": "For the output, use the top-left 2x2 block of the input as the top-left cell and the bottom-left 2x2 block of the input as the bottom-left cell, with the other two output cells being white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.8175744851190692
+     ],
+     [
+      "example 2",
+      0.6224593312631305
+     ],
+     [
+      "example 3",
+      0.9399133496203402
+     ]
+    ],
+    "valid": true,
+    "support": 0.7933157220008465,
+    "option_p": {
+     "A": 0.9770226276732138,
+     "B": 0.6224593259016368,
+     "C": 0.9399133502628356,
+     "D": 0.9046505292853617
+    }
+   },
+   {
+    "theory": "The output is formed by selecting the top-left 2x2 block of the input for the top-left quadrant and the bottom-left 2x2 block for the bottom-left quadrant, with the remaining quadrants in the output set to white.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.5621765010377621
+     ],
+     [
+      "example 2",
+      0.2689414156461886
+     ],
+     [
+      "example 3",
+      0.3775406759468837
+     ]
+    ],
+    "valid": false,
+    "support": 0.4028861975436115,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Take the top-left 2x2 block of the input and place it in the top-left of the output, then take the bottom-left 2x2 block and place it in the bottom-left of the output, leaving the top-right and bottom-right of the output as white.",
+     "If the input grid has a colored cell in the top-left 2x2 quadrant, output that quadrant as the top-left 2x2 block of the output; otherwise, output white for that block. Repeat for the bottom-left quadrant."
+    ],
+    "P": {
+     "A": 0.5377232852525401,
+     "B": 0.017223335665924183,
+     "C": 0.34593993229014813,
+     "D": 0.09911344679138756
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Output the top-left 2x2 block of the input grid as the top-left quadrant of the output, and the bottom-left 2x2 block of the input as the bottom-left quadrant of the output, while setting the top-right and bottom-right quadrants of the output to white.",
+     "For the output, use the top-left 2x2 block of the input as the top-left cell and the bottom-left 2x2 block of the input as the bottom-left cell, with the other two output cells being white.",
+     "Take the top-left 2x2 block from the input and place it in the top-left of the output, then take the bottom-left 2x2 block and place it in the bottom-left of the output, leaving the top-right and bottom-right of the output as white."
+    ],
+    "P": {
+     "A": 0.5442379136915362,
+     "B": 0.024588378205540724,
+     "C": 0.32084083638367933,
+     "D": 0.11033287171924379
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.5442379136915362,
+   "B": 0.024588378205540724,
+   "C": 0.32084083638367933,
+   "D": 0.11033287171924379
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 125,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2213,
+   "ct": 200,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2287,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2287,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2287,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2287,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3118,
+   "ct": 224,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 715,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 715,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 715,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 705,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

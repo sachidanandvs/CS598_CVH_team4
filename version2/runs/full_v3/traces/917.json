@@ -1,0 +1,680 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "A",
+  "B",
+  "C"
+ ],
+ "eliminated": {
+  "D": "Fill the top row with the colors from the bottom row"
+ },
+ "duel_p": {
+  "A>B": 0.5621765008857982,
+  "A>C": 0.320821300824607,
+  "B>A": 0.32082130731838393,
+  "B>C": 0.26894141551050293,
+  "C>A": 0.3775406687981454,
+  "C>B": 0.4378234991142018
+ },
+ "duel_score": {
+  "A": 1.092317912796938,
+  "B": 0.7948813614144434,
+  "C": 1.1128007257886185
+ },
+ "ranking": [
+  "C",
+  "A",
+  "B"
+ ],
+ "top_margin": 0.5283596839867692,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Move the topmost non-empty row to the top of the grid",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8519528000996577
+     ],
+     [
+      "example 2",
+      0.6791786928897504
+     ]
+    ],
+    "valid": true,
+    "support": 0.7655657464947041,
+    "option_p": {
+     "A": 0.6224593312702882,
+     "B": 0.5000000000918552,
+     "C": 0.5621765010058979,
+     "D": 0.11920291735590396
+    }
+   },
+   {
+    "theory": "Shift all non-empty rows up by one position",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.04742587351554138
+     ],
+     [
+      "example 2",
+      0.26894142140470273
+     ]
+    ],
+    "valid": false,
+    "support": 0.15818364746012206,
+    "option_p": null
+   },
+   {
+    "theory": "Fill the top row with the colors from the bottom row",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.996827316930983
+     ],
+     [
+      "example 2",
+      0.9706877672939714
+     ]
+    ],
+    "valid": true,
+    "support": 0.9837575421124772,
+    "option_p": {
+     "A": 0.32082130742221,
+     "B": 0.2227001389440214,
+     "C": 0.26894142152797335,
+     "D": 0.07585817326537643
+    }
+   },
+   {
+    "theory": "Copy the bottom row to the top row and shift all other rows up",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169311922
+     ],
+     [
+      "example 2",
+      0.9933071487360305
+     ]
+    ],
+    "valid": true,
+    "support": 0.9950672328336114,
+    "option_p": {
+     "A": 0.7310585788232445,
+     "B": 0.622459331454481,
+     "C": 0.6791786929644765,
+     "D": 0.2689414215922696
+    }
+   },
+   {
+    "theory": "Move the leftmost non-empty column to the leftmost position and shift all other columns right by one",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8175744851084126
+     ],
+     [
+      "example 2",
+      0.9241418267844197
+     ]
+    ],
+    "valid": true,
+    "support": 0.8708581559464161,
+    "option_p": null
+   },
+   {
+    "theory": "Take the bottom row and place it at the top, then shift all other rows up by one position",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9959298622164827
+     ],
+     [
+      "example 2",
+      0.9890130584232678
+     ]
+    ],
+    "valid": true,
+    "support": 0.9924714603198752,
+    "option_p": {
+     "A": 0.7310585788502275,
+     "B": 0.5621765013406262,
+     "C": 0.6791786929583296,
+     "D": 0.32082130751179366
+    }
+   },
+   {
+    "theory": "Copy the colors from the bottom row to the top row, maintaining their relative positions, and shift all other rows up by one",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.993307148736275
+     ],
+     [
+      "example 2",
+      0.9914225147458218
+     ]
+    ],
+    "valid": true,
+    "support": 0.9923648317410484,
+    "option_p": {
+     "A": 0.6224593313599418,
+     "B": 0.32082130756534377,
+     "C": 0.3775406690327793,
+     "D": 0.14804720001083593
+    }
+   },
+   {
+    "theory": "For each column, if it contains at least one non-empty cell, move the topmost non-empty cell to the top of that column and shift all other cells in the column down by one",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9046505376782503
+     ],
+     [
+      "example 2",
+      0.90465053768272
+     ]
+    ],
+    "valid": true,
+    "support": 0.9046505376804852,
+    "option_p": null
+   },
+   {
+    "theory": "Copy the bottom row to the top row, maintaining their relative positions, and shift all other rows up by one position.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169309464
+     ],
+     [
+      "example 2",
+      0.9959298622163434
+     ]
+    ],
+    "valid": true,
+    "support": 0.9963785895736449,
+    "option_p": {
+     "A": 0.7772998612534777,
+     "B": 0.562176501079384,
+     "C": 0.6224593314760769,
+     "D": 0.26894142147530686
+    }
+   },
+   {
+    "theory": "Take the bottom row and place it at the top, then shift all other rows up by one position.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9959298622165771
+     ],
+     [
+      "example 2",
+      0.9859363735781669
+     ]
+    ],
+    "valid": true,
+    "support": 0.9909331178973719,
+    "option_p": null
+   },
+   {
+    "theory": "Copy the colors from the bottom row to the top row, maintaining their relative positions, and shift all other rows up by one.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9914225147453049
+     ],
+     [
+      "example 2",
+      0.9914225147457492
+     ]
+    ],
+    "valid": true,
+    "support": 0.991422514745527,
+    "option_p": null
+   },
+   {
+    "theory": "Move the bottom row to the top and shift all other rows up by one position.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.924141826785564
+     ],
+     [
+      "example 2",
+      0.7310585788027255
+     ]
+    ],
+    "valid": true,
+    "support": 0.8276002027941447,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Copy the bottom row to the top row and shift all other rows up",
+     "Fill the top row with the colors from the bottom row",
+     "Move the topmost non-empty row to the top of the grid"
+    ],
+    "P": {
+     "A": 0.39543266505727526,
+     "B": 0.23984203229188478,
+     "C": 0.30796326143371033,
+     "D": 0.0567620412171296
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Copy the bottom row to the top row and shift all other rows up",
+     "Take the bottom row and place it at the top, then shift all other rows up by one position",
+     "Copy the colors from the bottom row to the top row, maintaining their relative positions, and shift all other rows up by one"
+    ],
+    "P": {
+     "A": 0.4588278763344971,
+     "B": 0.1995935350147076,
+     "C": 0.2798649822661406,
+     "D": 0.06171360638465466
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Copy the bottom row to the top row, maintaining their relative positions, and shift all other rows up by one position.",
+     "Copy the bottom row to the top row and shift all other rows up",
+     "Take the bottom row and place it at the top, then shift all other rows up by one position"
+    ],
+    "P": {
+     "A": 0.44130695592708835,
+     "B": 0.20818116199390505,
+     "C": 0.29073417618030956,
+     "D": 0.059777705898697006
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.44130695592708835,
+   "B": 0.20818116199390505,
+   "C": 0.29073417618030956,
+   "D": 0.059777705898697006
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 699,
+   "ct": 56,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 342,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 342,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 344,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 344,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 347,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 347,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 819,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 819,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 819,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 819,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 816,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 816,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 816,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 816,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 818,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 818,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 818,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 818,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1325,
+   "ct": 112,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 353,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 353,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 353,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 353,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 371,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 371,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 825,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 825,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 825,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 825,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 830,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 830,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 830,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 830,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1259,
+   "ct": 99,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 356,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 356,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 353,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 353,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 349,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 349,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 828,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 828,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 828,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 828,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 964,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 964,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 964,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 964,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 964,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 964,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,708 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.06008664512463807,
+  "A>C": 0.679178699175393,
+  "A>D": 0.022977369742764472,
+  "B>A": 0.01798620996209156,
+  "B>C": 0.9859363723885574,
+  "B>D": 0.43782349911420193,
+  "C>A": 0.00247262278220493,
+  "C>B": 0.005220125688722155,
+  "C>D": 0.006692851828241764,
+  "D>A": 0.14804719615221756,
+  "D>B": 0.11920291107043361,
+  "D>C": 0.9890130577742055
+ },
+ "duel_score": {
+  "A": 1.7968683425731407,
+  "B": 2.1286181997905285,
+  "C": 0.18012873548050656,
+  "D": 1.894384722155824
+ },
+ "ranking": [
+  "B",
+  "D",
+  "A",
+  "C"
+ ],
+ "top_margin": 0.6593102940218841,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Keep only the largest connected region from each input grid and output it as a solid block of that color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.07585817329799087
+     ],
+     [
+      "example 2",
+      0.029312232775922573
+     ],
+     [
+      "example 3",
+      0.06008665042938236
+     ]
+    ],
+    "valid": false,
+    "support": 0.0550856855010986,
+    "option_p": null
+   },
+   {
+    "theory": "Extract the bounding box of the largest connected region and fill the entire output grid with that color, preserving the shape's outline by leaving white spaces where the original shape had gaps.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.1480471999788276
+     ],
+     [
+      "example 2",
+      0.02297737247149946
+     ],
+     [
+      "example 3",
+      0.18242551511697067
+     ]
+    ],
+    "valid": false,
+    "support": 0.11781669585576592,
+    "option_p": null
+   },
+   {
+    "theory": "For each input, identify the largest contiguous colored region, then output a grid where that region is represented as a solid block of its color, with white spaces indicating the background.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.014063626435387175
+     ],
+     [
+      "example 2",
+      0.0031726830775498233
+     ],
+     [
+      "example 3",
+      0.010986941586815282
+     ]
+    ],
+    "valid": false,
+    "support": 0.009407750366584094,
+    "option_p": null
+   },
+   {
+    "theory": "Take the largest connected component from the input and output a grid that is filled with that color, maintaining the exact shape and size of the largest region.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.7772998611973662
+     ],
+     [
+      "example 2",
+      0.0474258735524496
+     ],
+     [
+      "example 3",
+      0.18242551494217935
+     ]
+    ],
+    "valid": false,
+    "support": 0.33571708323066507,
+    "option_p": null
+   },
+   {
+    "theory": "Take the largest connected region by area from the input and output a grid filled entirely with that color, ignoring all other regions and background.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.952574126491385
+     ],
+     [
+      "example 2",
+      0.18242551502720497
+     ],
+     [
+      "example 3",
+      0.7310585787027021
+     ]
+    ],
+    "valid": false,
+    "support": 0.6220194067404307,
+    "option_p": null
+   },
+   {
+    "theory": "For each input, identify the largest contiguous colored area and output a solid block of that color with the same dimensions as the largest region, leaving the rest white.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.2689414213991024
+     ],
+     [
+      "example 2",
+      0.017986211877389816
+     ],
+     [
+      "example 3",
+      0.14804719993139662
+     ]
+    ],
+    "valid": false,
+    "support": 0.14499161106929628,
+    "option_p": null
+   },
+   {
+    "theory": "Extract the largest connected component from the input grid and output a solid-colored grid of that color matching the component's size and shape.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.022977372428330874
+     ],
+     [
+      "example 2",
+      0.017986211905590008
+     ],
+     [
+      "example 3",
+      0.037326889519024097
+     ]
+    ],
+    "valid": false,
+    "support": 0.026096824617648326,
+    "option_p": null
+   },
+   {
+    "theory": "Output a grid that is completely filled with the color of the largest connected region, preserving only the bounding box of that region as white spaces.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.6224593312853
+     ],
+     [
+      "example 2",
+      0.11920291745192486
+     ],
+     [
+      "example 3",
+      0.43782349930084263
+     ]
+    ],
+    "valid": false,
+    "support": 0.3931619160126891,
+    "option_p": null
+   },
+   {
+    "theory": "Keep only the largest connected region and output it as a solid block of its color, ignoring all other regions.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.77729986121783
+     ],
+     [
+      "example 2",
+      0.3208213074541013
+     ],
+     [
+      "example 3",
+      0.6791786927224117
+     ]
+    ],
+    "valid": true,
+    "support": 0.5924332871314477,
+    "option_p": {
+     "A": 0.9933071487447194,
+     "B": 0.989013058452541,
+     "C": 0.9820137881599711,
+     "D": 0.9990889486421819
+    }
+   },
+   {
+    "theory": "For each input, identify the largest contiguous colored region and output a grid filled entirely with that color, regardless of shape or size.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.924141826773488
+     ],
+     [
+      "example 2",
+      0.06008665044464311
+     ],
+     [
+      "example 3",
+      0.2689414214151138
+     ]
+    ],
+    "valid": false,
+    "support": 0.41772329954441495,
+    "option_p": null
+   },
+   {
+    "theory": "Take the largest connected component and fill the entire output grid with that color, removing all other regions and background.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9399133496218371
+     ],
+     [
+      "example 2",
+      0.11920291742572786
+     ],
+     [
+      "example 3",
+      0.8519528001064877
+     ]
+    ],
+    "valid": false,
+    "support": 0.6370230223846842,
+    "option_p": null
+   },
+   {
+    "theory": "Output a solid-colored grid using the color of the largest connected region, discarding all other shapes and colors.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9770226275833314
+     ],
+     [
+      "example 2",
+      0.5621765009939639
+     ],
+     [
+      "example 3",
+      0.9241418267839894
+     ]
+    ],
+    "valid": true,
+    "support": 0.821113651787095,
+    "option_p": {
+     "A": 0.9968273169341202,
+     "B": 0.9947798743743758,
+     "C": 0.9947798743698867,
+     "D": 0.9996646499685087
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Output a solid-colored grid using the color of the largest connected region, discarding all other shapes and colors.",
+     "Keep only the largest connected region and output it as a solid block of its color, ignoring all other regions."
+    ],
+    "P": {
+     "A": 0.09062054510102763,
+     "B": 0.05496414463452369,
+     "C": 0.048803909192240535,
+     "D": 0.8056114010722081
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.09062054510102763,
+   "B": 0.05496414463452369,
+   "C": 0.048803909192240535,
+   "D": 0.8056114010722081
+  },
+  "loop_answer": "D",
+  "confident": true,
+  "stop_round": 3
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1845,
+   "ct": 132,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 659,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 569,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 583,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 583,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 578,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2094,
+   "ct": 124,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 665,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 575,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 580,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 664,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 574,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 666,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 576,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2287,
+   "ct": 103,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 660,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 570,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 664,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 574,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 660,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 570,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 660,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 570,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2134,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2134,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2134,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2134,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2134,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2134,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2134,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2134,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

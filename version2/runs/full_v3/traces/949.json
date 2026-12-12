@@ -1,0 +1,508 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "C>D": 0.9999962733616561,
+  "D>C": 0.0002611903025816733
+ },
+ "duel_score": {
+  "C": 0.9998675415295372,
+  "D": 0.00013245847046283732
+ },
+ "ranking": [
+  "C",
+  "D"
+ ],
+ "top_margin": 0.9998675415295372,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the shape is rotated further in the same direction as step 1",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9997388096903846
+     ]
+    ],
+    "valid": true,
+    "support": 0.9997388096903846,
+    "option_p": {
+     "A": 0.9959298622274851,
+     "B": 0.9959298622310628,
+     "C": 0.9999038976080127,
+     "D": 0.9980732657080404
+    }
+   },
+   {
+    "theory": "the shape is stretched vertically to become more elongated",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9706877676565053
+     ]
+    ],
+    "valid": true,
+    "support": 0.9706877676565053,
+    "option_p": {
+     "A": 0.939913351926007,
+     "B": 0.9525741272815513,
+     "C": 0.9997388096920353,
+     "D": 0.3208213174606077
+    }
+   },
+   {
+    "theory": "the shape maintains its orientation from step 1 and becomes more pointed",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.5000000015558462
+     ]
+    ],
+    "valid": true,
+    "support": 0.5000000015558462,
+    "option_p": null
+   },
+   {
+    "theory": "the black dot remains at the center of the shape",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9999038976084196
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999038976084196,
+    "option_p": {
+     "A": 0.9990889486849281,
+     "B": 0.9525741272991222,
+     "C": 0.9992903297062586,
+     "D": 0.9998766053848958
+    }
+   },
+   {
+    "theory": "the shape is rotated 90 degrees from its position at step 1",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9399133497358784
+     ]
+    ],
+    "valid": true,
+    "support": 0.9399133497358784,
+    "option_p": null
+   },
+   {
+    "theory": "the shape is stretched vertically to become more elongated than at step 1",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9992903296977128
+     ]
+    ],
+    "valid": true,
+    "support": 0.9992903296977128,
+    "option_p": {
+     "A": 0.9890130585734789,
+     "B": 0.9890130585099612,
+     "C": 0.999925153737346,
+     "D": 0.9626731109279194
+    }
+   },
+   {
+    "theory": "the black dot is positioned at the top vertex of the shape",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.0066928512991943365
+     ]
+    ],
+    "valid": false,
+    "support": 0.0066928512991943365,
+    "option_p": null
+   },
+   {
+    "theory": "the shape is stretched horizontally to become more elongated than at step 1",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9706877675495119
+     ]
+    ],
+    "valid": true,
+    "support": 0.9706877675495119,
+    "option_p": null
+   },
+   {
+    "theory": "the shape is rotated further in the same direction as step 1, resulting in a near-vertical orientation",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.9998766053809305
+     ]
+    ],
+    "valid": true,
+    "support": 0.9998766053809305,
+    "option_p": {
+     "A": 0.9988304897032944,
+     "B": 0.9968273169381205,
+     "C": 0.9998766053809905,
+     "D": 0.9959298622202943
+    }
+   },
+   {
+    "theory": "the shape is stretched vertically to become significantly more elongated than at step 1",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.9995694429088742
+     ]
+    ],
+    "valid": true,
+    "support": 0.9995694429088742,
+    "option_p": null
+   },
+   {
+    "theory": "the shape is stretched vertically to become more elongated than at step 1, with the black dot still centered",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.9999832985702038
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999832985702038,
+    "option_p": {
+     "A": 0.9984988180174776,
+     "B": 0.9975273770652748,
+     "C": 0.9999646437451403,
+     "D": 0.9992903296976248
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "the black dot remains at the center of the shape",
+     "the shape is rotated further in the same direction as step 1",
+     "the shape is stretched vertically to become more elongated"
+    ],
+    "P": {
+     "A": 0.04501717277758338,
+     "B": 0.009986917672610908,
+     "C": 0.662253444253108,
+     "D": 0.2827424652966977
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "the black dot remains at the center of the shape",
+     "the shape is rotated further in the same direction as step 1",
+     "the shape is stretched vertically to become more elongated than at step 1"
+    ],
+    "P": {
+     "A": 0.04478864093082066,
+     "B": 0.010980015392049894,
+     "C": 0.6732201234322914,
+     "D": 0.2710112202448381
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 3,
+    "valid_new": 3,
+    "survivors": [
+     "the shape is stretched vertically to become more elongated than at step 1, with the black dot still centered",
+     "the black dot remains at the center of the shape",
+     "the shape is rotated further in the same direction as step 1, resulting in a near-vertical orientation"
+    ],
+    "P": {
+     "A": 0.08207882636073766,
+     "B": 0.02241554208823429,
+     "C": 0.5951792162180576,
+     "D": 0.30032641533297033
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.08207882636073766,
+   "B": 0.02241554208823429,
+   "C": 0.5951792162180576,
+   "D": 0.30032641533297033
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 3604,
+   "ct": 61,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2169,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2166,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2169,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2166,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2504,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2504,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2504,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2504,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2507,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2507,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2507,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2507,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2504,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2504,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2504,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2504,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3728,
+   "ct": 72,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2171,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2171,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2168,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2171,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2509,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2509,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2509,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2509,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3793,
+   "ct": 83,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2176,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2172,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2178,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2516,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2516,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2516,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2516,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2514,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2514,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2514,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2514,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2857,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2857,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

@@ -1,0 +1,683 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "C",
+  "D"
+ ],
+ "eliminated": {
+  "A": "Replace the center 2x2 square of each colored block with light blue.",
+  "B": "Replace the center 2x2 square of each colored block with light blue."
+ },
+ "duel_p": {
+  "C>D": 0.060086648911665194,
+  "D>C": 0.43782349911420193
+ },
+ "duel_score": {
+  "C": 0.3111315748987316,
+  "D": 0.6888684251012683
+ },
+ "ranking": [
+  "D",
+  "C"
+ ],
+ "top_margin": 0.6888684251012683,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Replace the center 2x2 square of each colored block with light blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999989322970027
+     ],
+     [
+      "example 2",
+      0.9999970976880148
+     ],
+     [
+      "example 3",
+      0.9999869928761866
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999943409537346,
+    "option_p": {
+     "A": 0.0011695103006914896,
+     "B": 0.037326889505420374,
+     "C": 0.9968273169315336,
+     "D": 0.9980732657068571
+    }
+   },
+   {
+    "theory": "In each colored region, change the middle 2x2 subgrid to light blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999986290421394
+     ],
+     [
+      "example 2",
+      0.9999982396569966
+     ],
+     [
+      "example 3",
+      0.9999938558224682
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999969081738681,
+    "option_p": {
+     "A": 0.0005527785525944995,
+     "B": 0.00857748526045542,
+     "C": 0.9947798743660157,
+     "D": 0.9968273169324294
+    }
+   },
+   {
+    "theory": "For each solid colored rectangle, turn its central 2x2 area into light blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999996072136593
+     ],
+     [
+      "example 2",
+      0.9999993524054334
+     ],
+     [
+      "example 3",
+      0.9999970976880148
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999986857690358,
+    "option_p": {
+     "A": 0.001501181994084801,
+     "B": 0.06008665040537901,
+     "C": 0.9980732657065529,
+     "D": 0.9992903296952775
+    }
+   },
+   {
+    "theory": "Overlay a 2x2 light blue square at the center of each colored block.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999977396748939
+     ],
+     [
+      "example 2",
+      0.9999962733611603
+     ],
+     [
+      "example 3",
+      0.999954602147581
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999828717278785,
+    "option_p": null
+   },
+   {
+    "theory": "In each colored rectangle, replace the central 2x2 area with light blue, but only if the rectangle is taller than it is wide.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9980732657065436
+     ],
+     [
+      "example 2",
+      0.9990889486413655
+     ],
+     [
+      "example 3",
+      0.9959298622175474
+     ]
+    ],
+    "valid": true,
+    "support": 0.9976973588551522,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the central 2x2 area of each colored block with light blue, but only for blocks that are not squares.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0015011819943415994
+     ],
+     [
+      "example 2",
+      0.7772998612447671
+     ],
+     [
+      "example 3",
+      0.22270013898208377
+     ]
+    ],
+    "valid": false,
+    "support": 0.3338337274070642,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored region, if its width is greater than its height, change the central 2x2 to light blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9998766053808431
+     ],
+     [
+      "example 2",
+      0.9999251537370212
+     ],
+     [
+      "example 3",
+      0.9968273169313508
+     ]
+    ],
+    "valid": true,
+    "support": 0.9988763586830718,
+    "option_p": null
+   },
+   {
+    "theory": "Apply the transformation only to rectangles that are not squares, by changing their central 2x2 to light blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8519528001416344
+     ],
+     [
+      "example 2",
+      0.9933071487377937
+     ],
+     [
+      "example 3",
+      0.9525741265165417
+     ]
+    ],
+    "valid": true,
+    "support": 0.9326113584653233,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the central 2x2 area of each colored block with light blue, but only if the block's height is greater than its width.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9890130584259759
+     ],
+     [
+      "example 2",
+      0.9859363735825407
+     ],
+     [
+      "example 3",
+      0.9525741265108895
+     ]
+    ],
+    "valid": true,
+    "support": 0.9758411861731354,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the central 2x2 area of each colored block with light blue, but only if the block's width is greater than its height.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169315185
+     ],
+     [
+      "example 2",
+      0.9995694429073334
+     ],
+     [
+      "example 3",
+      0.96267311053304
+     ]
+    ],
+    "valid": true,
+    "support": 0.9863566234572972,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the central 2x2 area of each colored block with light blue, but only for blocks that are not squares and have an even number of rows.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0011695103030281175
+     ],
+     [
+      "example 2",
+      0.18242552858544872
+     ],
+     [
+      "example 3",
+      0.060086654367667976
+     ]
+    ],
+    "valid": false,
+    "support": 0.0812272310853816,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the central 2x2 area of each colored block with light blue, but only for blocks that are not squares and have an even number of columns.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0009110513601678833
+     ],
+     [
+      "example 2",
+      0.43782349963095246
+     ],
+     [
+      "example 3",
+      0.09534946774282423
+     ]
+    ],
+    "valid": false,
+    "support": 0.1780280062446482,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "For each solid colored rectangle, turn its central 2x2 area into light blue.",
+     "In each colored region, change the middle 2x2 subgrid to light blue.",
+     "Replace the center 2x2 square of each colored block with light blue."
+    ],
+    "P": {
+     "A": 1.0943800011231688e-06,
+     "B": 3.2306230062750506e-05,
+     "C": 0.34132915956162213,
+     "D": 0.658637439828314
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "For each solid colored rectangle, turn its central 2x2 area into light blue.",
+     "In each colored region, change the middle 2x2 subgrid to light blue.",
+     "Replace the center 2x2 square of each colored block with light blue."
+    ],
+    "P": {
+     "A": 1.0943800011231688e-06,
+     "B": 3.2306230062750506e-05,
+     "C": 0.34132915956162213,
+     "D": 0.658637439828314
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "For each solid colored rectangle, turn its central 2x2 area into light blue.",
+     "In each colored region, change the middle 2x2 subgrid to light blue.",
+     "Replace the center 2x2 square of each colored block with light blue."
+    ],
+    "P": {
+     "A": 1.0943800011231688e-06,
+     "B": 3.2306230062750506e-05,
+     "C": 0.34132915956162213,
+     "D": 0.658637439828314
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 1.0943800011231688e-06,
+   "B": 3.2306230062750506e-05,
+   "C": 0.34132915956162213,
+   "D": 0.658637439828314
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 80,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 636,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 708,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 638,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 638,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 637,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2238,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2238,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2238,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2238,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2238,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2238,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2238,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2238,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2236,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2236,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2236,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2236,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2717,
+   "ct": 113,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 649,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 645,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 717,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 645,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 717,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 643,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 715,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2761,
+   "ct": 133,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 649,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 649,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 724,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 724,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

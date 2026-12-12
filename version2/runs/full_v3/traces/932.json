@@ -1,0 +1,996 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.9999724643201687,
+  "A>C": 0.9994472214865637,
+  "A>D": 0.962673116671762,
+  "B>A": 0.04742587250438209,
+  "B>C": 0.9706877692486438,
+  "B>D": 0.09534946875514017,
+  "C>A": 0.18242552380635632,
+  "C>B": 0.9999038975615006,
+  "C>D": 0.5,
+  "D>A": 0.11920290950590741,
+  "D>B": 0.9999038975896911,
+  "D>C": 0.999964643747546
+ },
+ "duel_score": {
+  "A": 2.8065192483309245,
+  "B": 0.5568414255184029,
+  "C": 0.8561148934425516,
+  "D": 1.7805244327081213
+ },
+ "ranking": [
+  "A",
+  "D",
+  "C",
+  "B"
+ ],
+ "top_margin": 0.9217351035829273,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Extend the colored region downward to form a 3-row block, maintaining the original horizontal pattern.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.999903897607861
+     ],
+     [
+      "example 2",
+      0.999841563764015
+     ],
+     [
+      "example 3",
+      0.9999898700126431
+     ],
+     [
+      "example 4",
+      0.9999251537370156
+     ],
+     [
+      "example 5",
+      0.9999038976078628
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999307047413456,
+    "option_p": {
+     "A": 0.9984988180069528,
+     "B": 0.9968273169350063,
+     "C": 0.9992903296961709,
+     "D": 0.9980732657087666
+    }
+   },
+   {
+    "theory": "Create a 3-row grid where the colored cells form a right-aligned block starting from the original position.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743649355
+     ],
+     [
+      "example 2",
+      0.9980732657062434
+     ],
+     [
+      "example 3",
+      0.9999038976078588
+     ],
+     [
+      "example 4",
+      0.9984988180063936
+     ],
+     [
+      "example 5",
+      0.9975273770571594
+     ]
+    ],
+    "valid": true,
+    "support": 0.9985008395944138,
+    "option_p": {
+     "A": 0.9990889486416816,
+     "B": 0.9984988180076161,
+     "C": 0.9996646499685317,
+     "D": 0.9992903296959638
+    }
+   },
+   {
+    "theory": "Duplicate the input row three times vertically, shifting each subsequent row right by one cell relative to the one above.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9914225147473014
+     ],
+     [
+      "example 2",
+      0.9988304896997189
+     ],
+     [
+      "example 3",
+      0.9999251537370185
+     ],
+     [
+      "example 4",
+      0.9933071487375877
+     ],
+     [
+      "example 5",
+      0.9959298622171217
+     ]
+    ],
+    "valid": true,
+    "support": 0.9969981635978618,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, color the corresponding cell in the same column of the next two rows below, forming a 3-row block.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999251537370138
+     ],
+     [
+      "example 2",
+      0.99995460214758
+     ],
+     [
+      "example 3",
+      0.9999546021475803
+     ],
+     [
+      "example 4",
+      0.9998766053808322
+     ],
+     [
+      "example 5",
+      0.9998766053808359
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999277408532525,
+    "option_p": {
+     "A": 0.9999038976078711,
+     "B": 0.9995694429074947,
+     "C": 0.9997965729535208,
+     "D": 0.9996646499685664
+    }
+   },
+   {
+    "theory": "Extend the colored region downward to form a 3-row block, but only if the original input has exactly 2 colored cells.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999785550413597
+     ],
+     [
+      "example 2",
+      0.003172683070306292
+     ],
+     [
+      "example 3",
+      0.0015011819943059684
+     ],
+     [
+      "example 4",
+      3.7266388399035055e-06
+     ],
+     [
+      "example 5",
+      6.144177531816609e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.25116464107087594,
+    "option_p": null
+   },
+   {
+    "theory": "Color the cells in the same columns as the input, but only for the next two rows below, and only if the input has exactly 1 colored cell.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      1.0677029973177692e-06
+     ],
+     [
+      "example 2",
+      0.9997388096898385
+     ],
+     [
+      "example 3",
+      1.1861120010621424e-08
+     ],
+     [
+      "example 4",
+      1.1253517546972053e-07
+     ],
+     [
+      "example 5",
+      0.9988304896997553
+     ]
+    ],
+    "valid": false,
+    "support": 0.49964261990694164,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, color the corresponding cell in the same column of the next two rows below, but only if the input has exactly 3 colored cells.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      7.484626298622676e-05
+     ],
+     [
+      "example 2",
+      2.2603251062373344e-06
+     ],
+     [
+      "example 3",
+      0.9998415637640119
+     ],
+     [
+      "example 4",
+      0.0009110513590502426
+     ],
+     [
+      "example 5",
+      3.0590233632335807e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.25020743042778865,
+    "option_p": null
+   },
+   {
+    "theory": "Create a 3-row grid where the colored cells form a right-aligned block starting from the original position, but only if the original input has exactly 4 colored cells.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.22270013399090557
+     ],
+     [
+      "example 2",
+      1.670142980914163e-05
+     ],
+     [
+      "example 3",
+      0.008577485266326432
+     ],
+     [
+      "example 4",
+      0.9998415637640158
+     ],
+     [
+      "example 5",
+      1.760343003469341e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.30778397111276423,
+    "option_p": null
+   },
+   {
+    "theory": "Extend the colored region downward to form a 3-row block, maintaining the original horizontal pattern, but only if the original input has exactly 3 colored cells.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.07585817329923893
+     ],
+     [
+      "example 2",
+      0.00015843623599415334
+     ],
+     [
+      "example 3",
+      0.9999938558224687
+     ],
+     [
+      "example 4",
+      0.9890130584309049
+     ],
+     [
+      "example 5",
+      1.3007123813628549e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.5162558809471517,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, color the corresponding cell in the same column of the next two rows below, but only if the input has exactly 2 colored cells.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9990889486414058
+     ],
+     [
+      "example 2",
+      3.535625493383469e-05
+     ],
+     [
+      "example 3",
+      3.7266388398218523e-06
+     ],
+     [
+      "example 4",
+      1.370957860557391e-06
+     ],
+     [
+      "example 5",
+      6.475945666014422e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.24978235062326,
+    "option_p": null
+   },
+   {
+    "theory": "Create a 3-row grid where the colored cells form a right-aligned block starting from the original position, but only if the original input has exactly 1 colored cell.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      7.889264466832916e-06
+     ],
+     [
+      "example 2",
+      0.9975273770576194
+     ],
+     [
+      "example 3",
+      8.764248496066978e-08
+     ],
+     [
+      "example 4",
+      8.764248496069331e-08
+     ],
+     [
+      "example 5",
+      0.9525741265039996
+     ]
+    ],
+    "valid": false,
+    "support": 0.4875273701171427,
+    "option_p": null
+   },
+   {
+    "theory": "Color the cells in the same columns as the input, but only for the next two rows below, and only if the input has exactly 4 colored cells.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.00012339461916733384
+     ],
+     [
+      "example 2",
+      1.8553914607218426e-07
+     ],
+     [
+      "example 3",
+      6.475945666014286e-07
+     ],
+     [
+      "example 4",
+      0.9999038976078656
+     ],
+     [
+      "example 5",
+      8.764248496072726e-08
+     ]
+    ],
+    "valid": false,
+    "support": 0.25000703134018637,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Extend the colored region downward to form a 3-row block, maintaining the original horizontal pattern.",
+     "For each colored cell in the input, color the corresponding cell in the same column of the next two rows below, forming a 3-row block.",
+     "Create a 3-row grid where the colored cells form a right-aligned block starting from the original position."
+    ],
+    "P": {
+     "A": 0.300896816249776,
+     "B": 0.1103764302557419,
+     "C": 0.40394063688305926,
+     "D": 0.18478611661142283
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Extend the colored region downward to form a 3-row block, maintaining the original horizontal pattern.",
+     "For each colored cell in the input, color the corresponding cell in the same column of the next two rows below, forming a 3-row block.",
+     "Create a 3-row grid where the colored cells form a right-aligned block starting from the original position."
+    ],
+    "P": {
+     "A": 0.300896816249776,
+     "B": 0.1103764302557419,
+     "C": 0.40394063688305926,
+     "D": 0.18478611661142283
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Extend the colored region downward to form a 3-row block, maintaining the original horizontal pattern.",
+     "For each colored cell in the input, color the corresponding cell in the same column of the next two rows below, forming a 3-row block.",
+     "Create a 3-row grid where the colored cells form a right-aligned block starting from the original position."
+    ],
+    "P": {
+     "A": 0.300896816249776,
+     "B": 0.1103764302557419,
+     "C": 0.40394063688305926,
+     "D": 0.18478611661142283
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.300896816249776,
+   "B": 0.1103764302557419,
+   "C": 0.40394063688305926,
+   "D": 0.18478611661142283
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1473,
+   "ct": 103,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 315,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 315,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 317,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 317,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 336,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 318,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 318,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 336,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 336,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 344,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 326,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 326,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 344,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 344,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1633,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1633,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1633,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1633,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1635,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1635,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1635,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1635,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2033,
+   "ct": 132,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 340,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 322,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 322,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 340,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 340,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 328,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 328,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 349,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 331,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 331,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 349,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 349,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 330,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 330,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2264,
+   "ct": 144,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 328,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 328,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 349,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 331,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 331,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 349,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 349,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 330,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 330,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 328,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 328,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1810,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

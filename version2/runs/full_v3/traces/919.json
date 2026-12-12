@@ -1,0 +1,1172 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.5,
+  "A>C": 0.07585818681131791,
+  "A>D": 0.11920292202211756,
+  "B>A": 0.2689414096510109,
+  "B>C": 0.04742587620689797,
+  "B>D": 0.11920291263495983,
+  "C>A": 0.0011695102449290416,
+  "C>B": 0.0011695100376807816,
+  "C>D": 0.0024726235149848627,
+  "D>A": 0.92414182206801,
+  "D>B": 0.9933071482089072,
+  "D>C": 0.9914225163445024
+ },
+ "duel_score": {
+  "A": 1.250404183434743,
+  "B": 0.9705467701231403,
+  "C": 0.9450525322174381,
+  "D": 2.833996514224679
+ },
+ "ranking": [
+  "D",
+  "A",
+  "B",
+  "C"
+ ],
+ "top_margin": 0.9024694500229462,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Fill the entire output grid with the color that appears in the center cell of the input grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997388096899127
+     ],
+     [
+      "example 2",
+      0.9999785550413598
+     ],
+     [
+      "example 3",
+      0.9999832985701913
+     ],
+     [
+      "example 4",
+      0.9999921107355334
+     ],
+     [
+      "example 5",
+      0.9999832985701919
+     ],
+     [
+      "example 6",
+      0.9996646499683832
+     ],
+     [
+      "example 7",
+      0.9999938558224685
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999449880716096,
+    "option_p": {
+     "A": 0.9997388096593341,
+     "B": 0.9980732657203956,
+     "C": 0.9996646499686523,
+     "D": 0.9995694429083094
+    }
+   },
+   {
+    "theory": "If the center cell is white, output a solid red square; otherwise, output a solid blue square.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.01798621187115178
+     ],
+     [
+      "example 2",
+      0.9997965729534314
+     ],
+     [
+      "example 3",
+      0.9999038976078606
+     ],
+     [
+      "example 4",
+      2.9023119851894346e-06
+     ],
+     [
+      "example 5",
+      4.5397852420268966e-05
+     ],
+     [
+      "example 6",
+      0.377540668807351
+     ],
+     [
+      "example 7",
+      3.535625493419926e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.3992180175578582,
+    "option_p": null
+   },
+   {
+    "theory": "Replace all cells in the input grid with a single solid color: blue if the center cell is gray, red if the center cell is light blue, green if the center cell is dark blue, and magenta if the center cell is gray and the bottom-left cell is white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8175744852237802
+     ],
+     [
+      "example 2",
+      0.8807970748869044
+     ],
+     [
+      "example 3",
+      0.2227001286489517
+     ],
+     [
+      "example 4",
+      0.7772998613396869
+     ],
+     [
+      "example 5",
+      0.07585817327725534
+     ],
+     [
+      "example 6",
+      0.37754066913918677
+     ],
+     [
+      "example 7",
+      0.880797082841865
+     ]
+    ],
+    "valid": false,
+    "support": 0.6594515503467292,
+    "option_p": null
+   },
+   {
+    "theory": "The output color is determined by the color of the center cell: gray \u2192 blue, light blue \u2192 red, dark blue \u2192 green, white \u2192 magenta.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9975273770579138
+     ],
+     [
+      "example 2",
+      0.977022627583914
+     ],
+     [
+      "example 3",
+      0.022977372423041136
+     ],
+     [
+      "example 4",
+      0.9626731105206349
+     ],
+     [
+      "example 5",
+      0.037326889493738705
+     ],
+     [
+      "example 6",
+      0.3208213073990971
+     ],
+     [
+      "example 7",
+      0.9770226275855972
+     ]
+    ],
+    "valid": false,
+    "support": 0.712065656606816,
+    "option_p": null
+   },
+   {
+    "theory": "If the center cell is gray, output a solid blue square; otherwise, output a solid red square.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9770226275835814
+     ],
+     [
+      "example 2",
+      0.00026119031017991437
+     ],
+     [
+      "example 3",
+      0.8807970826753636
+     ],
+     [
+      "example 4",
+      1.76034300348606e-06
+     ],
+     [
+      "example 5",
+      6.144177531823252e-06
+     ],
+     [
+      "example 6",
+      0.00033535003175755784
+     ],
+     [
+      "example 7",
+      6.144177531845991e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.309738089825991,
+    "option_p": null
+   },
+   {
+    "theory": "Output a solid green square if the bottom-left cell is white and the center cell is not white; otherwise, output a solid red square.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      1.8553914607249321e-07
+     ],
+     [
+      "example 2",
+      7.484626299727711e-05
+     ],
+     [
+      "example 3",
+      0.0007096703049887373
+     ],
+     [
+      "example 4",
+      0.010986941579657477
+     ],
+     [
+      "example 5",
+      0.005220125636195169
+     ],
+     [
+      "example 6",
+      1.3709578605756168e-06
+     ],
+     [
+      "example 7",
+      1.7603430034833927e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.00283245251411712,
+    "option_p": null
+   },
+   {
+    "theory": "The output is a solid magenta square if and only if the center cell is white and the bottom-left cell is gray.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0001584362359975467
+     ],
+     [
+      "example 2",
+      8.315279285342725e-07
+     ],
+     [
+      "example 3",
+      0.14804719436820005
+     ],
+     [
+      "example 4",
+      7.88926446688699e-06
+     ],
+     [
+      "example 5",
+      6.1441775318176785e-06
+     ],
+     [
+      "example 6",
+      7.889264466900033e-06
+     ],
+     [
+      "example 7",
+      3.7266388399011e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.024705213324917184,
+    "option_p": null
+   },
+   {
+    "theory": "The output color is determined by the majority color among the center cell and the four corner cells: if the majority is gray, output gray; if the majority is white, output magenta; otherwise, output the color of the center cell.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      1.6701429809407847e-05
+     ],
+     [
+      "example 2",
+      0.0040701377850518835
+     ],
+     [
+      "example 3",
+      0.0007096703051779873
+     ],
+     [
+      "example 4",
+      0.00857748525858809
+     ],
+     [
+      "example 5",
+      0.0019267342945231431
+     ],
+     [
+      "example 6",
+      0.010986941585079355
+     ],
+     [
+      "example 7",
+      0.6791786928230465
+     ]
+    ],
+    "valid": false,
+    "support": 0.1175749436752445,
+    "option_p": null
+   },
+   {
+    "theory": "If the center cell is gray and the top-left cell is white, output a solid blue square.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      1.3007123813645786e-05
+     ],
+     [
+      "example 2",
+      3.224186633289041e-08
+     ],
+     [
+      "example 3",
+      8.764248496030285e-08
+     ],
+     [
+      "example 4",
+      4.13993754737963e-08
+     ],
+     [
+      "example 5",
+      5.3157849718265966e-08
+     ],
+     [
+      "example 6",
+      4.5397852419073064e-05
+     ],
+     [
+      "example 7",
+      2.38236966791942e-07
+     ]
+    ],
+    "valid": false,
+    "support": 9.80423548494386e-06,
+    "option_p": null
+   },
+   {
+    "theory": "If the center cell is gray and the top-left cell is gray, output a solid gray square.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      6.475945666001924e-07
+     ],
+     [
+      "example 2",
+      3.059023363222049e-07
+     ],
+     [
+      "example 3",
+      1.760343003475476e-06
+     ],
+     [
+      "example 4",
+      1.8553914607169883e-07
+     ],
+     [
+      "example 5",
+      3.9278634073523e-07
+     ],
+     [
+      "example 6",
+      6.475945666009432e-07
+     ],
+     [
+      "example 7",
+      1.3709578605648525e-06
+     ]
+    ],
+    "valid": false,
+    "support": 8.541964457164832e-07,
+    "option_p": null
+   },
+   {
+    "theory": "If the center cell is gray and the top-left cell is light blue, output a solid magenta square.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      2.5109990926833405e-08
+     ],
+     [
+      "example 2",
+      5.043476486860593e-07
+     ],
+     [
+      "example 3",
+      1.855391460716842e-07
+     ],
+     [
+      "example 4",
+      5.315784971821456e-08
+     ],
+     [
+      "example 5",
+      1.1253517546957234e-07
+     ],
+     [
+      "example 6",
+      1.1253517546975503e-07
+     ],
+     [
+      "example 7",
+      1.444980209564584e-07
+     ]
+    ],
+    "valid": false,
+    "support": 1.8543550272862398e-07,
+    "option_p": null
+   },
+   {
+    "theory": "If the center cell is light blue and the bottom-left cell is white, output a solid green square.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      1.5229979512722855e-08
+     ],
+     [
+      "example 2",
+      1.9555680705379353e-08
+     ],
+     [
+      "example 3",
+      4.139937547383179e-08
+     ],
+     [
+      "example 4",
+      0.0007096703048536984
+     ],
+     [
+      "example 5",
+      0.005220125634172797
+     ],
+     [
+      "example 6",
+      4.1399375473795214e-08
+     ],
+     [
+      "example 7",
+      1.955568070539455e-08
+     ]
+    ],
+    "valid": false,
+    "support": 0.0009883196415231422,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Fill the entire output grid with the color that appears in the center cell of the input grid."
+    ],
+    "P": {
+     "A": 0.39672037702321333,
+     "B": 0.05369027973873218,
+     "C": 0.3089662571595973,
+     "D": 0.24062308607845725
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Fill the entire output grid with the color that appears in the center cell of the input grid."
+    ],
+    "P": {
+     "A": 0.39672037702321333,
+     "B": 0.05369027973873218,
+     "C": 0.3089662571595973,
+     "D": 0.24062308607845725
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Fill the entire output grid with the color that appears in the center cell of the input grid."
+    ],
+    "P": {
+     "A": 0.39672037702321333,
+     "B": 0.05369027973873218,
+     "C": 0.3089662571595973,
+     "D": 0.24062308607845725
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.39672037702321333,
+   "B": 0.05369027973873218,
+   "C": 0.3089662571595973,
+   "D": 0.24062308607845725
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 4467,
+   "ct": 139,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 712,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 712,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 712,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 712,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 712,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 712,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 712,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4753,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4753,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4753,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4753,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 5678,
+   "ct": 133,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 5944,
+   "ct": 94,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5056,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

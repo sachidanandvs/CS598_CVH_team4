@@ -1,0 +1,325 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B"
+ ],
+ "eliminated": {
+  "C": "Change all white cells that are adjacent to green cells to light blue.",
+  "D": "Change all white cells that are adjacent to green cells to light blue."
+ },
+ "duel_p": {
+  "A>B": 0.679178699175393,
+  "B>A": 0.0052201259885692065
+ },
+ "duel_score": {
+  "A": 0.8369792865934119,
+  "B": 0.16302071340658808
+ },
+ "ranking": [
+  "A",
+  "B"
+ ],
+ "top_margin": 0.8369792865934119,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Change all white cells that are adjacent to green cells to light blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999921107355334
+     ],
+     [
+      "example 2",
+      0.9999869928761868
+     ],
+     [
+      "example 3",
+      0.9999832985701909
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999874673939703,
+    "option_p": {
+     "A": 0.9988304896998718,
+     "B": 0.9399133496401172,
+     "C": 0.037326889537428555,
+     "D": 0.03732688953118563
+    }
+   },
+   {
+    "theory": "Fill in all white cells that are directly below a green cell with light blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999251537370152
+     ],
+     [
+      "example 2",
+      0.9999546021475804
+     ],
+     [
+      "example 3",
+      0.9997388096898229
+     ]
+    ],
+    "valid": true,
+    "support": 0.9998728551914727,
+    "option_p": {
+     "A": 0.9980732657066439,
+     "B": 0.9241418267986355,
+     "C": 0.02931223275272809,
+     "D": 0.03732688953601787
+    }
+   },
+   {
+    "theory": "Convert every white cell that touches a green cell (including diagonally) to light blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999921107355334
+     ],
+     [
+      "example 2",
+      0.9999785550413591
+     ],
+     [
+      "example 3",
+      0.9999646437450666
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999784365073197,
+    "option_p": {
+     "A": 0.9984988180065971,
+     "B": 0.9241418268079931,
+     "C": 0.029312232743428614,
+     "D": 0.02297737244353789
+    }
+   },
+   {
+    "theory": "For each green cell, change the color of the white cell directly beneath it to light blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997388096898411
+     ],
+     [
+      "example 2",
+      0.9996646499683376
+     ],
+     [
+      "example 3",
+      0.9975273770571038
+     ]
+    ],
+    "valid": true,
+    "support": 0.9989769455717609,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Change all white cells that are adjacent to green cells to light blue.",
+     "Convert every white cell that touches a green cell (including diagonally) to light blue.",
+     "Fill in all white cells that are directly below a green cell with light blue."
+    ],
+    "P": {
+     "A": 0.9802531839333974,
+     "B": 0.019647312403694977,
+     "C": 4.870081842386796e-05,
+     "D": 5.080284448375145e-05
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.9802531839333974,
+   "B": 0.019647312403694977,
+   "C": 4.870081842386796e-05,
+   "D": 5.080284448375145e-05
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1863,
+   "ct": 78,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 562,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 634,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 706,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 564,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 636,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 708,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 566,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 638,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 567,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 711,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2126,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2126,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2126,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2126,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2130,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2130,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2130,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2130,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2128,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2128,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2128,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2128,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2416,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

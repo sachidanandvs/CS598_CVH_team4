@@ -1,0 +1,441 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.9046505453836383,
+  "A>C": 0.43782349911420193,
+  "A>D": 0.32082129433083023,
+  "B>A": 0.6791787056691697,
+  "B>C": 0.817574478416099,
+  "B>D": 0.8519528019683105,
+  "C>A": 0.43782349911420193,
+  "C>B": 0.3775406687981454,
+  "C>D": 0.731058584489497,
+  "D>A": 0.9947798740065946,
+  "D>B": 0.9933071489271196,
+  "D>C": 0.9859363718203602
+ },
+ "duel_score": {
+  "A": 1.2757566300193521,
+  "B": 1.536603811472338,
+  "C": 1.1525442015255916,
+  "D": 2.035095356982718
+ },
+ "ranking": [
+  "D",
+  "B",
+  "A",
+  "C"
+ ],
+ "top_margin": 0.5706771734794046,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "For each colored cell in the input, draw a vertical stripe of the same color spanning the entire height of the grid, alternating colors starting with the leftmost cell's color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9984988180064077
+     ],
+     [
+      "example 2",
+      0.9933071487362414
+     ],
+     [
+      "example 3",
+      0.06008665040830712
+     ],
+     [
+      "example 4",
+      0.22270013886839135
+     ]
+    ],
+    "valid": false,
+    "support": 0.5686481890048369,
+    "option_p": null
+   },
+   {
+    "theory": "Draw vertical stripes across the entire grid, alternating between the colors of the input cells, starting from the leftmost column.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.995929862217154
+     ],
+     [
+      "example 2",
+      0.9399133496321418
+     ],
+     [
+      "example 3",
+      9.61023921432749e-05
+     ],
+     [
+      "example 4",
+      4.539785242012375e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.4839961780234648,
+    "option_p": null
+   },
+   {
+    "theory": "Create vertical stripes of alternating colors based on the input cells' colors, starting from the leftmost cell and repeating the pattern across the grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9046505377620135
+     ],
+     [
+      "example 2",
+      0.43782349932708636
+     ],
+     [
+      "example 3",
+      0.0002611903105845276
+     ],
+     [
+      "example 4",
+      0.0024726229455317972
+     ]
+    ],
+    "valid": false,
+    "support": 0.33630196258630407,
+    "option_p": null
+   },
+   {
+    "theory": "Generate vertical stripes of the same color as each input cell, alternating colors from left to right, covering the entire grid height.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9046505377477028
+     ],
+     [
+      "example 2",
+      0.8175744851923322
+     ],
+     [
+      "example 3",
+      0.008577485273978816
+     ],
+     [
+      "example 4",
+      0.029312232774867487
+     ]
+    ],
+    "valid": false,
+    "support": 0.44002868524722033,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, draw a horizontal stripe of the same color spanning the entire width of the grid, alternating colors starting with the topmost cell's color.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9706877672942981
+     ],
+     [
+      "example 2",
+      0.8519528001242552
+     ],
+     [
+      "example 3",
+      0.6224593313723448
+     ],
+     [
+      "example 4",
+      0.9626731105191992
+     ]
+    ],
+    "valid": true,
+    "support": 0.8519432523275243,
+    "option_p": {
+     "A": 0.9241418268505536,
+     "B": 0.9770226276402638,
+     "C": 0.377540669159106,
+     "D": 0.8175744853774612
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 1,
+    "valid_new": 1,
+    "survivors": [
+     "For each colored cell in the input, draw a horizontal stripe of the same color spanning the entire width of the grid, alternating colors starting with the topmost cell's color."
+    ],
+    "P": {
+     "A": 0.20374861901665103,
+     "B": 0.7111524101658988,
+     "C": 0.010144045446068076,
+     "D": 0.0749549253713821
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.20374861901665103,
+   "B": 0.7111524101658988,
+   "C": 0.010144045446068076,
+   "D": 0.0749549253713821
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1227,
+   "ct": 123,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 403,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 331,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 367,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 392,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 320,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 356,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 284,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 396,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 324,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 360,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 288,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 393,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 321,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 357,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 285,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1459,
+   "ct": 151,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 403,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 331,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 367,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1385,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1385,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1385,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1385,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1528,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

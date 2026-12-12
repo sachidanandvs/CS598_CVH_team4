@@ -1,0 +1,353 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B",
+  "C"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "B>C": 0.2689414272294874,
+  "C>B": 0.04742587401904765
+ },
+ "duel_score": {
+  "B": 0.6107577766052199,
+  "C": 0.3892422233947801
+ },
+ "ranking": [
+  "B",
+  "C"
+ ],
+ "top_margin": 0.6107577766052199,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the chair is viewed from a slightly lower angle than in the first image",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.11920292325872417
+     ]
+    ],
+    "valid": false,
+    "support": 0.11920292325872417,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is positioned closer to the camera than in the first image",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.0758581769100406
+     ]
+    ],
+    "valid": false,
+    "support": 0.0758581769100406,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is rotated slightly to the right compared to the first image",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.09534946584600304
+     ]
+    ],
+    "valid": false,
+    "support": 0.09534946584600304,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is shown with a more frontal perspective than in the first image",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.09534946544894636
+     ]
+    ],
+    "valid": false,
+    "support": 0.09534946544894636,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is viewed from a slightly higher angle than in the first image",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.09534946734176
+     ]
+    ],
+    "valid": false,
+    "support": 0.09534946734176,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is positioned further from the camera than in the first image",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.04742587616648408
+     ]
+    ],
+    "valid": false,
+    "support": 0.04742587616648408,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is rotated slightly to the left compared to the first image",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.022977373160310927
+     ]
+    ],
+    "valid": false,
+    "support": 0.022977373160310927,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is shown with a more rearward perspective than in the first image",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.14804720729725468
+     ]
+    ],
+    "valid": false,
+    "support": 0.14804720729725468,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is viewed from a directly frontal perspective",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.09534946668454489
+     ]
+    ],
+    "valid": false,
+    "support": 0.09534946668454489,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is centered in the frame",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.5000000137021272
+     ]
+    ],
+    "valid": true,
+    "support": 0.5000000137021272,
+    "option_p": {
+     "A": 0.268941427429692,
+     "B": 0.8807970855779257,
+     "C": 0.8807970853449084
+    }
+   },
+   {
+    "theory": "the chair is shown without any visible background elements",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.006692851455407453
+     ]
+    ],
+    "valid": false,
+    "support": 0.006692851455407453,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is depicted with a consistent lighting condition",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.014063626816307642
+     ]
+    ],
+    "valid": false,
+    "support": 0.014063626816307642,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "the chair is centered in the frame"
+    ],
+    "P": {
+     "A": 0.024288896720510017,
+     "B": 0.4878555521811056,
+     "C": 0.4878555510983844
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.024288896720510017,
+   "B": 0.4878555521811056,
+   "C": 0.4878555510983844
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 532,
+   "ct": 69,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 279,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 279,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 682,
+   "ct": 70,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 279,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 280,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 793,
+   "ct": 49,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 274,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 274,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 274,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 332,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 332,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 332,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 410,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 410,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

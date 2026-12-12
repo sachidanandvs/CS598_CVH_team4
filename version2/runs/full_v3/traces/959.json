@@ -1,0 +1,461 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "A",
+  "C"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>C": 0.04742587115801276,
+  "C>A": 0.060086654802596735
+ },
+ "duel_score": {
+  "A": 0.49366960817770794,
+  "C": 0.506330391822292
+ },
+ "ranking": [
+  "C",
+  "A"
+ ],
+ "top_margin": 0.506330391822292,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the chair is viewed from a slightly lower angle than the first image",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.11920292976521071
+     ]
+    ],
+    "valid": false,
+    "support": 0.11920292976521071,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is centered in the frame with equal space on both sides",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.5000000192028158
+     ]
+    ],
+    "valid": true,
+    "support": 0.5000000192028158,
+    "option_p": {
+     "A": 0.0600866535333524,
+     "B": 0.22270014444757438,
+     "C": 0.32082131760469496
+    }
+   },
+   {
+    "theory": "the carpet pattern is visible and consistent with the first image",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.07585818268764231
+     ]
+    ],
+    "valid": false,
+    "support": 0.07585818268764231,
+    "option_p": null
+   },
+   {
+    "theory": "the computer tower is visible under the desk to the right of the chair",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.5000000178618791
+     ]
+    ],
+    "valid": true,
+    "support": 0.5000000178618791,
+    "option_p": {
+     "A": 0.9859363740870388,
+     "B": 0.9859363737983893,
+     "C": 0.982013788492934
+    }
+   },
+   {
+    "theory": "the chair is viewed from directly behind with no visible side of the chair",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.880797087768862
+     ]
+    ],
+    "valid": true,
+    "support": 0.880797087768862,
+    "option_p": {
+     "A": 0.9820137884554319,
+     "B": 0.9770226280990437,
+     "C": 0.9959298623050415
+    }
+   },
+   {
+    "theory": "the chair is centered in the frame with the desk edge aligned vertically",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.8807970861691985
+     ]
+    ],
+    "valid": true,
+    "support": 0.8807970861691985,
+    "option_p": {
+     "A": 0.7310586050026948,
+     "B": 0.6791786977269643,
+     "C": 0.8519528045831185
+    }
+   },
+   {
+    "theory": "the computer tower is visible under the desk to the left of the chair",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.008577485592328352
+     ]
+    ],
+    "valid": false,
+    "support": 0.008577485592328352,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is viewed from a higher angle than the first image",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.014063628138804718
+     ]
+    ],
+    "valid": false,
+    "support": 0.014063628138804718,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is viewed from directly behind with the backrest fully visible and no side profile",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.9525741283478953
+     ]
+    ],
+    "valid": true,
+    "support": 0.9525741283478953,
+    "option_p": {
+     "A": 0.9984988180375531,
+     "B": 0.9984988180335901,
+     "C": 0.9994472214571175
+    }
+   },
+   {
+    "theory": "the computer tower is visible under the desk to the right of the chair and positioned close to the chair's right side",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.9046505408256202
+     ]
+    ],
+    "valid": true,
+    "support": 0.9046505408256202,
+    "option_p": {
+     "A": 0.9914225149983941,
+     "B": 0.962673111962004,
+     "C": 0.9820137887080033
+    }
+   },
+   {
+    "theory": "the chair is centered in the frame with the desk edge aligned vertically and the carpet pattern matches the first image",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.03732689333918637
+     ]
+    ],
+    "valid": false,
+    "support": 0.03732689333918637,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "the chair is centered in the frame with equal space on both sides",
+     "the computer tower is visible under the desk to the right of the chair"
+    ],
+    "P": {
+     "A": 0.2187815326071796,
+     "B": 0.354037448891817,
+     "C": 0.42718101850100343
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "the chair is viewed from directly behind with no visible side of the chair",
+     "the chair is centered in the frame with the desk edge aligned vertically",
+     "the chair is centered in the frame with equal space on both sides"
+    ],
+    "P": {
+     "A": 0.19916165193094887,
+     "B": 0.17505138470167259,
+     "C": 0.6257869633673787
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 3,
+    "valid_new": 2,
+    "survivors": [
+     "the chair is viewed from directly behind with the backrest fully visible and no side profile",
+     "the computer tower is visible under the desk to the right of the chair and positioned close to the chair's right side",
+     "the chair is viewed from directly behind with no visible side of the chair"
+    ],
+    "P": {
+     "A": 0.3169071406744679,
+     "B": 0.1619025781087879,
+     "C": 0.5211902812167443
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.3169071406744679,
+   "B": 0.1619025781087879,
+   "C": 0.5211902812167443
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 532,
+   "ct": 66,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 276,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 279,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 338,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 338,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 338,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 674,
+   "ct": 68,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 279,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 279,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 277,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 338,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 338,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 338,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 799,
+   "ct": 89,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 282,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 288,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 342,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 342,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 342,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 410,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 410,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

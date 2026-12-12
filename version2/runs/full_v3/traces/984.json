@@ -1,0 +1,178 @@
+{
+ "family": "kiva",
+ "mode": "theories_confident",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "B": 0.0
+ },
+ "ranking": [
+  "B"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "rotated 90 degrees clockwise",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.017986212523716738
+     ]
+    ],
+    "valid": false,
+    "support": 0.017986212523716738,
+    "option_p": null
+   },
+   {
+    "theory": "flipped left-right",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.970687767798258
+     ]
+    ],
+    "valid": true,
+    "support": 0.970687767798258,
+    "option_p": {
+     "A": 0.5000000106878512,
+     "B": 0.9046505405225552,
+     "C": 2.2603251055110528e-06
+    }
+   },
+   {
+    "theory": "translated 100 pixels right",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.8175744783635138
+     ]
+    ],
+    "valid": true,
+    "support": 0.8175744783635138,
+    "option_p": {
+     "A": 0.1192029467056421,
+     "B": 0.14804722390722533,
+     "C": 3.92786339163627e-07
+    }
+   },
+   {
+    "theory": "scaled horizontally by 1.2x",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.11920292750969563
+     ]
+    ],
+    "valid": false,
+    "support": 0.11920292750969563,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "flipped left-right",
+     "translated 100 pixels right"
+    ],
+    "P": {
+     "A": 0.20401849189781907,
+     "B": 0.7958723275498059,
+     "C": 0.00010918055237535303
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.20401849189781907,
+   "B": 0.7958723275498059,
+   "C": 0.00010918055237535303
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 287,
+   "ct": 41,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 222,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 227,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 255,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 255,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 255,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

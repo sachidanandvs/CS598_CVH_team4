@@ -1,0 +1,1047 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.9706877671287282,
+  "A>C": 0.029312232871271868,
+  "A>D": 0.0024726235953839277,
+  "B>A": 0.0293122277834748,
+  "B>C": 0.006692850528029811,
+  "B>D": 0.005220125021320715,
+  "C>A": 0.43782349911420193,
+  "C>B": 0.9859363755394684,
+  "C>D": 0.04742587014823577,
+  "D>A": 0.994779875293035,
+  "D>B": 0.9999251537808534,
+  "D>C": 0.7772998663336158
+ },
+ "duel_score": {
+  "A": 1.2702785107023362,
+  "B": 0.04233795344188751,
+  "C": 1.8289403975344944,
+  "D": 2.858443138321282
+ },
+ "ranking": [
+  "D",
+  "C",
+  "A",
+  "B"
+ ],
+ "top_margin": 0.86493699809269,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Fill all cells that are in the same row or column as any colored cell with the same color, leaving the center cell white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.060086654463503454
+     ],
+     [
+      "example 2",
+      0.32082128820759725
+     ],
+     [
+      "example 3",
+      0.731058578850237
+     ],
+     [
+      "example 4",
+      0.3775406689783756
+     ],
+     [
+      "example 5",
+      0.18242551545347507
+     ],
+     [
+      "example 6",
+      0.9626731152210539
+     ]
+    ],
+    "valid": false,
+    "support": 0.5149038333421478,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, color the entire row and column of that cell in the output, except the center cell which remains white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.43782349996891745
+     ],
+     [
+      "example 2",
+      0.5621765015263085
+     ],
+     [
+      "example 3",
+      0.9770226304412846
+     ],
+     [
+      "example 4",
+      0.8519528039191516
+     ],
+     [
+      "example 5",
+      0.6224593316341605
+     ],
+     [
+      "example 6",
+      0.9525741219794389
+     ]
+    ],
+    "valid": true,
+    "support": 0.7932370779000688,
+    "option_p": {
+     "A": 0.14804720022319595,
+     "B": 0.14804719905932864,
+     "C": 0.3775406697311326,
+     "D": 0.32082130772650985
+    }
+   },
+   {
+    "theory": "Color the output grid such that any cell in the output that shares a row or column with a colored input cell becomes the same color as the input cell, unless it is the center cell, which is always white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.6224593317910467
+     ],
+     [
+      "example 2",
+      0.7310585671921794
+     ],
+     [
+      "example 3",
+      0.9626731158976746
+     ],
+     [
+      "example 4",
+      0.8175744763063264
+     ],
+     [
+      "example 5",
+      0.6224593317326731
+     ],
+     [
+      "example 6",
+      0.9859363754096955
+     ]
+    ],
+    "valid": true,
+    "support": 0.8239403733193844,
+    "option_p": {
+     "A": 0.18242553072723758,
+     "B": 0.2689414166284493,
+     "C": 0.4378234997974008,
+     "D": 0.5000000003708096
+    }
+   },
+   {
+    "theory": "In the output, color every cell that is in the same row or column as any non-white cell in the input, except the center cell, which is always white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9399133507405738
+     ],
+     [
+      "example 2",
+      0.9399133544986976
+     ],
+     [
+      "example 3",
+      0.9980732654782087
+     ],
+     [
+      "example 4",
+      0.8175744762767931
+     ],
+     [
+      "example 5",
+      0.9399133494774758
+     ],
+     [
+      "example 6",
+      0.9984988176500945
+     ]
+    ],
+    "valid": true,
+    "support": 0.9632624275690101,
+    "option_p": {
+     "A": 0.26894142159608847,
+     "B": 0.32082130826733446,
+     "C": 0.37754066944642145,
+     "D": 0.5000000002847289
+    }
+   },
+   {
+    "theory": "Color the output grid with the same color as the input grid's non-white cells, but only for cells that are in the same row or column as any colored input cell, leaving the center cell white. The color of the output is determined by the color of the input cell in the top-right corner of the input gri",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.37754066992768
+     ],
+     [
+      "example 2",
+      0.14804719464167446
+     ],
+     [
+      "example 3",
+      0.6791786997188073
+     ],
+     [
+      "example 4",
+      0.6791787124801726
+     ],
+     [
+      "example 5",
+      0.43782349989976893
+     ],
+     [
+      "example 6",
+      0.43782349970842366
+     ]
+    ],
+    "valid": true,
+    "support": 0.5223090163469705,
+    "option_p": null
+   },
+   {
+    "theory": "Color the output grid such that any cell in the output that shares a row or column with a colored input cell becomes the same color as the input cell, unless it is the center cell, which is always white. The color is determined by the color of the input cell in the top-right corner if it is colored,",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.11920291403672453
+     ],
+     [
+      "example 2",
+      0.03732688793229472
+     ],
+     [
+      "example 3",
+      0.3208212895537253
+     ],
+     [
+      "example 4",
+      0.11920291187121296
+     ],
+     [
+      "example 5",
+      0.060086651871165915
+     ],
+     [
+      "example 6",
+      0.18242551591146072
+     ]
+    ],
+    "valid": false,
+    "support": 0.1603478566488579,
+    "option_p": null
+   },
+   {
+    "theory": "Color the entire row and column of each colored cell in the input, except the center cell which remains white. The color of the output is determined by the color of the input cell in the top-right corner of the input grid if it is colored, otherwise use the color of the input cell in the bottom-left",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.4378235010480248
+     ],
+     [
+      "example 2",
+      0.14804720100378024
+     ],
+     [
+      "example 3",
+      0.6791787064495267
+     ],
+     [
+      "example 4",
+      0.43782350044067675
+     ],
+     [
+      "example 5",
+      0.22270014628599535
+     ],
+     [
+      "example 6",
+      0.5000000011590231
+     ]
+    ],
+    "valid": false,
+    "support": 0.45550517107664934,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the input, color the entire row and column of that cell in the output, except the center cell which remains white. The color used is the color of the input cell in the top-right corner if it is colored, otherwise use the color of the input cell in the bottom-left corner if i",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.1824255253971291
+     ],
+     [
+      "example 2",
+      0.14804720692883863
+     ],
+     [
+      "example 3",
+      0.5621765023249089
+     ],
+     [
+      "example 4",
+      0.377540669727982
+     ],
+     [
+      "example 5",
+      0.268941422836751
+     ],
+     [
+      "example 6",
+      0.500000001077396
+     ]
+    ],
+    "valid": false,
+    "support": 0.3782168242728334,
+    "option_p": null
+   },
+   {
+    "theory": "Color the output grid such that any cell in the output that shares a row or column with a colored input cell becomes the same color as the input cell, unless it is the center cell, which is always white. The color is determined by the color of the input cell in the bottom-left corner if it is colore",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.014063627895802759
+     ],
+     [
+      "example 2",
+      0.060086650249819566
+     ],
+     [
+      "example 3",
+      0.03732688461560371
+     ],
+     [
+      "example 4",
+      0.02931223131341961
+     ],
+     [
+      "example 5",
+      0.060086651540578385
+     ],
+     [
+      "example 6",
+      0.07585817277881352
+     ]
+    ],
+    "valid": false,
+    "support": 0.052534118099646955,
+    "option_p": null
+   },
+   {
+    "theory": "Color the output grid such that any cell in the output that shares a row or column with a colored input cell becomes the same color as the input cell, unless it is the center cell, which is always white. The color is determined by the color of the input cell in the top-left corner if it is colored, ",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.1192029261840098
+     ],
+     [
+      "example 2",
+      0.01798620882970518
+     ],
+     [
+      "example 3",
+      0.37754066302554323
+     ],
+     [
+      "example 4",
+      0.014063624136805779
+     ],
+     [
+      "example 5",
+      0.26894142318054415
+     ],
+     [
+      "example 6",
+      0.7772998721822648
+     ]
+    ],
+    "valid": false,
+    "support": 0.3121942186804134,
+    "option_p": null
+   },
+   {
+    "theory": "Color the output grid such that any cell in the output that shares a row or column with a colored input cell becomes the same color as the input cell, unless it is the center cell, which is always white. The color is determined by the color of the input cell in the bottom-right corner if it is color",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.02931222847589585
+     ],
+     [
+      "example 2",
+      0.014063630069282521
+     ],
+     [
+      "example 3",
+      0.07585818455406936
+     ],
+     [
+      "example 4",
+      0.047425875758628305
+     ],
+     [
+      "example 5",
+      0.017986207427736534
+     ],
+     [
+      "example 6",
+      0.04742587878533757
+     ]
+    ],
+    "valid": false,
+    "support": 0.043601675000333524,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "In the output, color every cell that is in the same row or column as any non-white cell in the input, except the center cell, which is always white.",
+     "Color the output grid such that any cell in the output that shares a row or column with a colored input cell becomes the same color as the input cell, unless it is the center cell, which is always white.",
+     "For each colored cell in the input, color the entire row and column of that cell in the output, except the center cell which remains white."
+    ],
+    "P": {
+     "A": 0.12947954437479714,
+     "B": 0.1674611853796612,
+     "C": 0.3081348385118967,
+     "D": 0.3949244317336449
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "In the output, color every cell that is in the same row or column as any non-white cell in the input, except the center cell, which is always white.",
+     "Color the output grid such that any cell in the output that shares a row or column with a colored input cell becomes the same color as the input cell, unless it is the center cell, which is always white.",
+     "For each colored cell in the input, color the entire row and column of that cell in the output, except the center cell which remains white."
+    ],
+    "P": {
+     "A": 0.12947954437479714,
+     "B": 0.1674611853796612,
+     "C": 0.3081348385118967,
+     "D": 0.3949244317336449
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 3,
+    "valid_new": 0,
+    "survivors": [
+     "In the output, color every cell that is in the same row or column as any non-white cell in the input, except the center cell, which is always white.",
+     "Color the output grid such that any cell in the output that shares a row or column with a colored input cell becomes the same color as the input cell, unless it is the center cell, which is always white.",
+     "For each colored cell in the input, color the entire row and column of that cell in the output, except the center cell which remains white."
+    ],
+    "P": {
+     "A": 0.12947954437479714,
+     "B": 0.1674611853796612,
+     "C": 0.3081348385118967,
+     "D": 0.3949244317336449
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.12947954437479714,
+   "B": 0.1674611853796612,
+   "C": 0.3081348385118967,
+   "D": 0.3949244317336449
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 3843,
+   "ct": 143,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 699,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 699,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 699,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 699,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 699,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 699,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4144,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4144,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4144,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4144,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4153,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4153,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4153,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4153,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4139,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4139,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4139,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 4139,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 4726,
+   "ct": 315,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 719,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 719,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 719,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 719,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 719,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 719,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 5005,
+   "ct": 319,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4432,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

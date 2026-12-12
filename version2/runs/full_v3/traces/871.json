@@ -1,0 +1,520 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.02931223350724656,
+  "A>C": 0.22270014398423355,
+  "A>D": 0.04742587166290125,
+  "B>A": 0.8175744806385543,
+  "B>C": 0.622459338205511,
+  "B>D": 0.7310585669110203,
+  "C>A": 0.6791787121629466,
+  "C>B": 0.04742587233608593,
+  "C>D": 0.6224593312018545,
+  "D>A": 0.14804720179063335,
+  "D>B": 0.060086648490884395,
+  "D>C": 0.320821300824607
+ },
+ "duel_score": {
+  "A": 0.8273189272811237,
+  "B": 2.5171338157104346,
+  "C": 1.5915415663432677,
+  "D": 1.0640056906651743
+ },
+ "ranking": [
+  "B",
+  "C",
+  "D",
+  "A"
+ ],
+ "top_margin": 0.7875167329347126,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Stack all colored blocks vertically in order of their topmost row, left to right.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.4378234992162155
+     ],
+     [
+      "example 2",
+      0.029312232733770482
+     ],
+     [
+      "example 3",
+      0.1824255149580309
+     ]
+    ],
+    "valid": false,
+    "support": 0.21652041563600563,
+    "option_p": null
+   },
+   {
+    "theory": "Arrange all non-blue blocks in the output in rows from top to bottom, maintaining their original left-to-right order within each row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.4378234991994914
+     ],
+     [
+      "example 2",
+      0.060086650422819965
+     ],
+     [
+      "example 3",
+      0.2689414214462476
+     ]
+    ],
+    "valid": false,
+    "support": 0.2556171903561863,
+    "option_p": null
+   },
+   {
+    "theory": "For each row in the input, collect all colored blocks and stack them vertically in the output, preserving their horizontal order and color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.029312232737829364
+     ],
+     [
+      "example 2",
+      0.0024726229463282964
+     ],
+     [
+      "example 3",
+      0.010986941589503056
+     ]
+    ],
+    "valid": false,
+    "support": 0.014257265757886906,
+    "option_p": null
+   },
+   {
+    "theory": "Group all colored regions by their topmost row, then stack these groups vertically in the output from top to bottom, left to right.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.06008665041747209
+     ],
+     [
+      "example 2",
+      0.006692851269586284
+     ],
+     [
+      "example 3",
+      0.014063626433852321
+     ]
+    ],
+    "valid": false,
+    "support": 0.0269477093736369,
+    "option_p": null
+   },
+   {
+    "theory": "Sort all colored blocks by their topmost row, then arrange them in the output from top to bottom, left to right, stacking each block vertically.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.11920291738215374
+     ],
+     [
+      "example 2",
+      0.010986941588483462
+     ],
+     [
+      "example 3",
+      0.029312232732804363
+     ]
+    ],
+    "valid": false,
+    "support": 0.05316736390114719,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored block in the input, place it in the output in the order of its topmost row, left to right, stacking vertically in the output.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0758581732813175
+     ],
+     [
+      "example 2",
+      0.008577485264505417
+     ],
+     [
+      "example 3",
+      0.022977372435164196
+     ]
+    ],
+    "valid": false,
+    "support": 0.03580434366032904,
+    "option_p": null
+   },
+   {
+    "theory": "Arrange all non-blue blocks in the output in rows from top to bottom, preserving their original left-to-right order within each row, stacking vertically.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.5000000000762799
+     ],
+     [
+      "example 2",
+      0.06008665042277643
+     ],
+     [
+      "example 3",
+      0.2689414214745554
+     ]
+    ],
+    "valid": false,
+    "support": 0.2763426906578706,
+    "option_p": null
+   },
+   {
+    "theory": "Group all colored blocks by their topmost row, then stack these groups vertically in the output from top to bottom, left to right.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0600866504229051
+     ],
+     [
+      "example 2",
+      0.005220125638860344
+     ],
+     [
+      "example 3",
+      0.014063626433823044
+     ]
+    ],
+    "valid": false,
+    "support": 0.02645680083186283,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored region, place it in the output in the order of its topmost row, left to right, stacking vertically.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.11920291741916463
+     ],
+     [
+      "example 2",
+      0.010986941585539577
+     ],
+     [
+      "example 3",
+      0.02931223273598793
+     ]
+    ],
+    "valid": false,
+    "support": 0.053167363913564046,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 1,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1395,
+   "ct": 107,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 493,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 493,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 457,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 502,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 502,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 466,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 502,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 502,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 466,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 503,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 503,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 467,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1623,
+   "ct": 129,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 506,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 506,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 470,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 508,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 508,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 472,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 469,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 503,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 503,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 467,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1829,
+   "ct": 111,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 502,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 502,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 466,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1552,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

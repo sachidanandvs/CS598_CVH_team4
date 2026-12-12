@@ -1,0 +1,502 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C",
+  "D"
+ ],
+ "eliminated": {
+  "A": "Divide the grid into 2x2 blocks and color each block with the color of the top-left cell in that block from the input.",
+  "B": "Divide the grid into 2x2 blocks and color each block with the color of the top-left cell in that block from the input."
+ },
+ "duel_p": {
+  "C>D": 0.09534945718704856,
+  "D>C": 0.07585818158818373
+ },
+ "duel_score": {
+  "C": 0.5097456377994324,
+  "D": 0.4902543622005676
+ },
+ "ranking": [
+  "C",
+  "D"
+ ],
+ "top_margin": 0.5097456377994324,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Divide the grid into 2x2 blocks and color each block with the color of the top-left cell in that block from the input.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.5000000001690695
+     ],
+     [
+      "example 2",
+      0.437823499199798
+     ],
+     [
+      "example 3",
+      0.989013058422687
+     ]
+    ],
+    "valid": true,
+    "support": 0.6422788525971849,
+    "option_p": {
+     "A": 0.008577485265399434,
+     "B": 0.014063626454441312,
+     "C": 0.11920291764427988,
+     "D": 0.18242551527493223
+    }
+   },
+   {
+    "theory": "For each row in the input, create a new row in the output by repeating the color of the first non-white cell in that row across the entire row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.03732688968652281
+     ],
+     [
+      "example 2",
+      0.880797082927922
+     ],
+     [
+      "example 3",
+      0.9525741265083125
+     ]
+    ],
+    "valid": false,
+    "support": 0.6235660330409191,
+    "option_p": null
+   },
+   {
+    "theory": "Take the color of the leftmost non-white cell in each row and repeat it across the entire row in the output.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.07585817335976772
+     ],
+     [
+      "example 2",
+      0.8807970827452013
+     ],
+     [
+      "example 3",
+      0.8519528001540909
+     ]
+    ],
+    "valid": false,
+    "support": 0.6028693520863533,
+    "option_p": null
+   },
+   {
+    "theory": "For each column in the input, create a new column in the output by repeating the color of the first non-white cell in that column down the entire column.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.2689414224213512
+     ],
+     [
+      "example 2",
+      0.7310585789239866
+     ],
+     [
+      "example 3",
+      0.679178693061863
+     ]
+    ],
+    "valid": false,
+    "support": 0.559726231469067,
+    "option_p": null
+   },
+   {
+    "theory": "For each row in the output, assign the color of the topmost non-white cell in that row's corresponding input row, and repeat it across all columns in the output row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.6224593315013692
+     ],
+     [
+      "example 2",
+      0.9770226275909791
+     ],
+     [
+      "example 3",
+      0.9859363735817207
+     ]
+    ],
+    "valid": true,
+    "support": 0.8618061108913563,
+    "option_p": {
+     "A": 0.022977372491001857,
+     "B": 0.029312232783964155,
+     "C": 0.2227001346866682,
+     "D": 0.8175744749971053
+    }
+   },
+   {
+    "theory": "Take the color of the first non-white cell in each row of the input and assign it to the entire row in the output, preserving the row order and color sequence.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.222700139143715
+     ],
+     [
+      "example 2",
+      0.9525741265058452
+     ],
+     [
+      "example 3",
+      0.9525741265011101
+     ]
+    ],
+    "valid": false,
+    "support": 0.7092827973835568,
+    "option_p": null
+   },
+   {
+    "theory": "For each row in the output, use the color of the first non-white cell in the corresponding input row, and extend it horizontally across the entire output row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.2227001391770551
+     ],
+     [
+      "example 2",
+      0.9046505378582798
+     ],
+     [
+      "example 3",
+      0.9525741265153123
+     ]
+    ],
+    "valid": false,
+    "support": 0.6933082678502157,
+    "option_p": null
+   },
+   {
+    "theory": "Assign to each output row the color of the topmost non-white cell in the corresponding input row, repeating it across all columns in that output row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.5000000010881785
+     ],
+     [
+      "example 2",
+      0.9525741265574336
+     ],
+     [
+      "example 3",
+      0.9706877673093212
+     ]
+    ],
+    "valid": true,
+    "support": 0.8077539649849778,
+    "option_p": {
+     "A": 0.18242551577331986,
+     "B": 0.2227001351091892,
+     "C": 0.7772998624632556,
+     "D": 0.9046505291913224
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Divide the grid into 2x2 blocks and color each block with the color of the top-left cell in that block from the input."
+    ],
+    "P": {
+     "A": 0.02268515483673926,
+     "B": 0.03740149637252816,
+     "C": 0.3548555177396428,
+     "D": 0.5850578310510898
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "For each row in the output, assign the color of the topmost non-white cell in that row's corresponding input row, and repeat it across all columns in the output row.",
+     "Assign to each output row the color of the topmost non-white cell in the corresponding input row, repeating it across all columns in that output row.",
+     "Divide the grid into 2x2 blocks and color each block with the color of the top-left cell in that block from the input."
+    ],
+    "P": {
+     "A": 0.011956963377621952,
+     "B": 0.016669512044869293,
+     "C": 0.17899006145445803,
+     "D": 0.7923834631230506
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.011956963377621952,
+   "B": 0.016669512044869293,
+   "C": 0.17899006145445803,
+   "D": 0.7923834631230506
+  },
+  "loop_answer": "D",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1899,
+   "ct": 128,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 648,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 648,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2751,
+   "ct": 137,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 656,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 656,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 654,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 654,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 688,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2202,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2202,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2202,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2202,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2196,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2196,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2196,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2196,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2488,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

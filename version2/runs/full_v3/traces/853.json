@@ -1,0 +1,508 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.679178699175393,
+  "A>C": 0.06008665185713089,
+  "A>D": 0.037326887879581695,
+  "B>A": 0.26894142722948744,
+  "B>C": 0.1192029173285386,
+  "B>D": 0.022977370579070188,
+  "C>A": 0.2689414213699951,
+  "C>B": 0.6791787121629466,
+  "C>D": 0.047425873682455294,
+  "D>A": 0.8175744695262775,
+  "D>B": 0.8519528019683105,
+  "D>C": 0.6791786926816161
+ },
+ "duel_score": {
+  "A": 1.2105674603931726,
+  "B": 0.600405750915223,
+  "C": 1.568538872674056,
+  "D": 2.6204879160175487
+ },
+ "ranking": [
+  "D",
+  "C",
+  "A",
+  "B"
+ ],
+ "top_margin": 0.8158764094995804,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Change the color of every cell that is adjacent (horizontally or vertically) to a pink cell to red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729534282
+     ],
+     [
+      "example 2",
+      0.9998766053808312
+     ],
+     [
+      "example 3",
+      0.0007096703046774645
+     ]
+    ],
+    "valid": false,
+    "support": 0.6667942828796457,
+    "option_p": null
+   },
+   {
+    "theory": "For each cell that is part of the connected pink region, change the color of its top and left neighbors to red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169309333
+     ],
+     [
+      "example 2",
+      0.9975273770571311
+     ],
+     [
+      "example 3",
+      0.017986211938744442
+     ]
+    ],
+    "valid": false,
+    "support": 0.6707803019756029,
+    "option_p": null
+   },
+   {
+    "theory": "Color red all cells that are directly above or to the left of any pink cell.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9992903296951343
+     ],
+     [
+      "example 2",
+      0.9988304896996486
+     ],
+     [
+      "example 3",
+      0.0011695103002488617
+     ]
+    ],
+    "valid": false,
+    "support": 0.666430109898344,
+    "option_p": null
+   },
+   {
+    "theory": "Set the color of every cell that shares an edge with a pink cell to red, regardless of its original color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9998415637640086
+     ],
+     [
+      "example 2",
+      0.9999038976078566
+     ],
+     [
+      "example 3",
+      0.00033535003159747555
+     ]
+    ],
+    "valid": false,
+    "support": 0.6666936038011543,
+    "option_p": null
+   },
+   {
+    "theory": "Color red all cells that are in the top row or leftmost column of the grid.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.999738809689847
+     ],
+     [
+      "example 2",
+      0.851952800106216
+     ],
+     [
+      "example 3",
+      0.9820137881319789
+     ]
+    ],
+    "valid": true,
+    "support": 0.944568465976014,
+    "option_p": {
+     "A": 0.5000000003565861,
+     "B": 0.7310585788735638,
+     "C": 0.6224593315752001,
+     "D": 0.9525741265390331
+    }
+   },
+   {
+    "theory": "Color red all cells that are directly adjacent (horizontally or vertically) to any pink cell.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.999986992876187
+     ],
+     [
+      "example 2",
+      0.999972464312179
+     ],
+     [
+      "example 3",
+      0.0005527785523453733
+     ]
+    ],
+    "valid": false,
+    "support": 0.6668374119135705,
+    "option_p": null
+   },
+   {
+    "theory": "Color red the cells that form the outermost perimeter of the pink shape.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9998766053808352
+     ],
+     [
+      "example 2",
+      0.9997965729534253
+     ],
+     [
+      "example 3",
+      0.01406362643065071
+     ]
+    ],
+    "valid": false,
+    "support": 0.6712456015883038,
+    "option_p": null
+   },
+   {
+    "theory": "Color red all cells that are in the same row as any pink cell or in the same column as any pink cell.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087274933
+     ],
+     [
+      "example 2",
+      0.999796572953427
+     ],
+     [
+      "example 3",
+      0.0019267342934198284
+     ]
+    ],
+    "valid": false,
+    "support": 0.6672216719914467,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Color red all cells that are in the top row or leftmost column of the grid."
+    ],
+    "P": {
+     "A": 0.039288809887244786,
+     "B": 0.10679805795824808,
+     "C": 0.06477629657210943,
+     "D": 0.7891368355823978
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.039288809887244786,
+   "B": 0.10679805795824808,
+   "C": 0.06477629657210943,
+   "D": 0.7891368355823978
+  },
+  "loop_answer": "D",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 97,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2157,
+   "ct": 81,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

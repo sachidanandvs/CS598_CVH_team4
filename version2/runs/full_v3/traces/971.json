@@ -1,0 +1,164 @@
+{
+ "family": "generic",
+ "mode": "theories_confident",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "D": 0.0
+ },
+ "ranking": [
+  "D"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "The blue cube remains unchanged in shape and position, with no additional objects present.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.37754067176665734
+     ]
+    ],
+    "valid": false,
+    "support": 0.37754067176665734,
+    "option_p": null
+   },
+   {
+    "theory": "A small black sphere appears next to the blue cube, maintaining the same spatial relationship as in the previous step.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9706877675117733
+     ]
+    ],
+    "valid": true,
+    "support": 0.9706877675117733,
+    "option_p": {
+     "A": 0.029312233046024237,
+     "B": 1.0129987357488421e-05,
+     "C": 8.315279285092446e-07,
+     "D": 0.9992903297020425
+    }
+   },
+   {
+    "theory": "The blue cube is transformed into a different geometric shape, such as a pyramid or sphere, while keeping the same color and material.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.006692851481697119
+     ]
+    ],
+    "valid": false,
+    "support": 0.006692851481697119,
+    "option_p": null
+   },
+   {
+    "theory": "The blue cube is rotated or viewed from a different angle, but no new objects are introduced.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.18242551730287315
+     ]
+    ],
+    "valid": false,
+    "support": 0.18242551730287315,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "A small black sphere appears next to the blue cube, maintaining the same spatial relationship as in the previous step."
+    ],
+    "P": {
+     "A": 2.1444944045727462e-05,
+     "B": 7.10229980028524e-08,
+     "C": 7.10229980028524e-08,
+     "D": 0.9999784130099583
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 2.1444944045727462e-05,
+   "B": 7.10229980028524e-08,
+   "C": 7.10229980028524e-08,
+   "D": 0.9999784130099583
+  },
+  "loop_answer": "D",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 15650,
+   "ct": 94,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 8441,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 8447,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 8451,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 8444,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 10229,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 10229,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 10229,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 10229,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

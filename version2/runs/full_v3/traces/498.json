@@ -1,0 +1,524 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A"
+ ],
+ "eliminated": {
+  "B": "Single object centered in frame",
+  "C": "Single object centered in frame",
+  "D": "Single object centered in frame",
+  "E": "Single object centered in frame",
+  "F": "Single object centered in frame",
+  "G": "Single object centered in frame",
+  "H": "Single object centered in frame"
+ },
+ "duel_p": {},
+ "duel_score": {
+  "A": 0.0
+ },
+ "ranking": [
+  "A"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Single object centered in frame",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9998415637725956
+     ],
+     [
+      "example 2",
+      0.9984988181817149
+     ],
+     [
+      "example 3",
+      0.14804732618017324
+     ],
+     [
+      "example 4",
+      0.9820137951596871
+     ],
+     [
+      "example 5",
+      0.999964643747125
+     ],
+     [
+      "example 6",
+      0.9996646499560892
+     ]
+    ],
+    "valid": true,
+    "support": 0.9959966941634424,
+    "option_p": {
+     "A": 0.679178818848787,
+     "B": 0.0024726244433828383,
+     "C": 0.0024726243589327495,
+     "D": 0.005220128584683174,
+     "E": 5.8291271563714226e-05,
+     "F": 9.61023901536927e-05,
+     "G": 0.0017007243837683554,
+     "H": 0.022977384813205933
+    }
+   },
+   {
+    "theory": "Symmetrical composition",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9988304897117052
+     ],
+     [
+      "example 2",
+      0.9999038976071772
+     ],
+     [
+      "example 3",
+      0.679178835007696
+     ],
+     [
+      "example 4",
+      0.9626731183606277
+     ],
+     [
+      "example 5",
+      0.9999038976071795
+     ],
+     [
+      "example 6",
+      0.047425891896399446
+     ]
+    ],
+    "valid": true,
+    "support": 0.9280980476588772,
+    "option_p": {
+     "A": 0.43782361354773724,
+     "B": 0.9968273169267997,
+     "C": 0.9933071490591943,
+     "D": 0.9997965729647331,
+     "E": 0.9997965729677947,
+     "F": 0.999986992876601,
+     "G": 0.9914225180570067,
+     "H": 0.9996646499930789
+    }
+   },
+   {
+    "theory": "Circular framing",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.14804725292818327
+     ],
+     [
+      "example 2",
+      0.06008669246107389
+     ],
+     [
+      "example 3",
+      0.562176710593695
+     ],
+     [
+      "example 4",
+      0.14804727902343812
+     ],
+     [
+      "example 5",
+      0.999841563748719
+     ],
+     [
+      "example 6",
+      0.005220128600085612
+     ]
+    ],
+    "valid": false,
+    "support": 0.38363989975102186,
+    "option_p": null
+   },
+   {
+    "theory": "Minimalist subject isolation",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9988304897316276
+     ],
+     [
+      "example 2",
+      0.9859363736685902
+     ],
+     [
+      "example 3",
+      0.9975273767254074
+     ],
+     [
+      "example 4",
+      0.5621765765215213
+     ],
+     [
+      "example 5",
+      0.9999417087302703
+     ],
+     [
+      "example 6",
+      0.99956944292356
+     ]
+    ],
+    "valid": true,
+    "support": 0.9963610783558912,
+    "option_p": {
+     "A": 0.9984988180183555,
+     "B": 0.14804724017411283,
+     "C": 0.43782354520703337,
+     "D": 0.5621765452337792,
+     "E": 0.8175745156928379,
+     "F": 0.0031726834100982587,
+     "G": 0.11920300871122892,
+     "H": 0.060086670922045934
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Minimalist subject isolation",
+     "Single object centered in frame",
+     "Symmetrical composition"
+    ],
+    "P": {
+     "A": 0.7277131607417568,
+     "B": 0.0040446539374394234,
+     "C": 0.00251710752056241,
+     "D": 0.0567424616361209,
+     "E": 0.057617714642514396,
+     "F": 0.11219805472662193,
+     "G": 0.0016626893235878611,
+     "H": 0.03750415747139617
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.7277131607417568,
+   "B": 0.0040446539374394234,
+   "C": 0.00251710752056241,
+   "D": 0.0567424616361209,
+   "E": 0.057617714642514396,
+   "F": 0.11219805472662193,
+   "G": 0.0016626893235878611,
+   "H": 0.03750415747139617
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 29,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

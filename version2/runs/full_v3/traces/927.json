@@ -1,0 +1,348 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "D"
+ ],
+ "eliminated": {
+  "A": "If the center cell is the same color as any of its adjacent cells (up, down, left, right), color the entire middle row and middle column gray; otherwise, color the entire grid white.",
+  "B": "If the center cell is the same color as any of its adjacent cells (up, down, left, right), color the entire middle row and middle column gray; otherwise, color the entire grid white.",
+  "C": "If the center cell is the same color as any of its adjacent cells (up, down, left, right), color the entire middle row and middle column gray; otherwise, color the entire grid white."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "D": 0.0
+ },
+ "ranking": [
+  "D"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "If the center cell is the same color as any of its adjacent cells (up, down, left, right), color the entire middle row and middle column gray; otherwise, color the entire grid white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.985936371954159
+     ],
+     [
+      "example 2",
+      0.9990889486413973
+     ],
+     [
+      "example 3",
+      0.989013058424287
+     ],
+     [
+      "example 4",
+      0.9914225137408668
+     ]
+    ],
+    "valid": true,
+    "support": 0.9913652231901775,
+    "option_p": {
+     "A": 0.0009110513592809729,
+     "B": 0.0003353500322096374,
+     "C": 0.0011695103016839848,
+     "D": 0.9706877679835659
+    }
+   },
+   {
+    "theory": "Color gray all cells that are in the same row or column as the center cell, and white for all others.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9996646499683713
+     ],
+     [
+      "example 2",
+      0.999941708727495
+     ],
+     [
+      "example 3",
+      0.9994472214476459
+     ],
+     [
+      "example 4",
+      0.9968273169315541
+     ]
+    ],
+    "valid": true,
+    "support": 0.9989702242687666,
+    "option_p": {
+     "A": 0.003172683070709492,
+     "B": 0.0011695103024897749,
+     "C": 0.0019267342969689473,
+     "D": 0.9947798743893097
+    }
+   },
+   {
+    "theory": "If the center cell's color appears in at least two other cells in the same row or column, color the entire middle row and middle column gray; otherwise, color the entire grid white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9968273165568194
+     ],
+     [
+      "example 2",
+      0.9997965729534518
+     ],
+     [
+      "example 3",
+      0.9933071487380846
+     ],
+     [
+      "example 4",
+      0.9859363703293851
+     ]
+    ],
+    "valid": true,
+    "support": 0.9939668521444353,
+    "option_p": {
+     "A": 0.00015843623606303208,
+     "B": 7.484626298677206e-05,
+     "C": 0.00026119031040279587,
+     "D": 0.9820137925854764
+    }
+   },
+   {
+    "theory": "Color gray the middle row and middle column if the center cell is surrounded by cells of the same color; otherwise, color the entire grid white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8807970749656505
+     ],
+     [
+      "example 2",
+      0.9770226275884256
+     ],
+     [
+      "example 3",
+      0.9241418195003775
+     ],
+     [
+      "example 4",
+      0.8519528058451
+     ]
+    ],
+    "valid": true,
+    "support": 0.9084785819748884,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Color gray all cells that are in the same row or column as the center cell, and white for all others.",
+     "If the center cell's color appears in at least two other cells in the same row or column, color the entire middle row and middle column gray; otherwise, color the entire grid white.",
+     "If the center cell is the same color as any of its adjacent cells (up, down, left, right), color the entire middle row and middle column gray; otherwise, color the entire grid white."
+    ],
+    "P": {
+     "A": 1.567022411811623e-05,
+     "B": 6.0183810983050366e-06,
+     "C": 1.662106506789063e-05,
+     "D": 0.9999616903297157
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 1.567022411811623e-05,
+   "B": 6.0183810983050366e-06,
+   "C": 1.662106506789063e-05,
+   "D": 0.9999616903297157
+  },
+  "loop_answer": "D",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 2595,
+   "ct": 142,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 697,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 697,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 697,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 697,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2885,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2885,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2885,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2885,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2900,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2900,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2900,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2900,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2903,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2903,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2903,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2903,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

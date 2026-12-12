@@ -1,0 +1,1071 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "F",
+ "answer_before_round2": "F",
+ "shortlist": [
+  "B",
+  "C",
+  "D",
+  "F",
+  "G"
+ ],
+ "eliminated": {
+  "A": "triangle with zigzag left side and diagonal line intersecting bottom vertex",
+  "E": "diagonal line intersecting a triangular shape made of zigzag strokes",
+  "H": "diagonal line intersecting a triangular shape made of zigzag strokes"
+ },
+ "duel_p": {
+  "B>C": 0.6224593241981982,
+  "B>D": 0.9980732653133901,
+  "B>F": 0.1480471999111614,
+  "B>G": 0.6224593382055109,
+  "C>B": 0.4378234991142018,
+  "C>D": 0.9626731145299533,
+  "C>F": 0.07585818367743737,
+  "C>G": 0.7310585727705127,
+  "D>B": 0.5,
+  "D>C": 0.029312230486366886,
+  "D>F": 0.02297737158263709,
+  "D>G": 0.11920293140927593,
+  "F>B": 0.9968273169204088,
+  "F>C": 0.9997965731001239,
+  "F>D": 0.9996646500128009,
+  "F>G": 0.9997388097567032,
+  "G>B": 0.18242552380635635,
+  "G>C": 0.22270013366638422,
+  "G>D": 0.5621765008857982,
+  "G>F": 0.047425869979939604
+ },
+ "duel_score": {
+  "B": 2.1369813938936466,
+  "C": 2.166572554320516,
+  "D": 0.5744525013681687,
+  "F": 3.8508593623194307,
+  "G": 1.2711341880982379
+ },
+ "ranking": [
+  "F",
+  "C",
+  "B",
+  "G",
+  "D"
+ ],
+ "top_margin": 0.9619691947113432,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "zigzag stroke forming a triangle with a diagonal line",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9914225229155836
+     ],
+     [
+      "example 2",
+      0.7310588380367727
+     ],
+     [
+      "example 3",
+      0.9706877885171754
+     ],
+     [
+      "example 4",
+      0.9820138064507533
+     ],
+     [
+      "example 5",
+      0.8175745741628334
+     ],
+     [
+      "example 6",
+      0.8807971740121746
+     ]
+    ],
+    "valid": true,
+    "support": 0.928499173211704,
+    "option_p": {
+     "A": 0.9241418924763681,
+     "B": 0.9046506495445873,
+     "C": 0.9706877951829915,
+     "D": 0.9399133949389259,
+     "E": 0.3208216601342156,
+     "F": 0.9706877903085129,
+     "G": 0.9626731568471829,
+     "H": 0.22270041130322135
+    }
+   },
+   {
+    "theory": "triangle composed of alternating zigzag and straight segments",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.22270040724788376
+     ],
+     [
+      "example 2",
+      0.07585827454734596
+     ],
+     [
+      "example 3",
+      0.09534956488124341
+     ],
+     [
+      "example 4",
+      0.6224595930352778
+     ],
+     [
+      "example 5",
+      0.06008669819365496
+     ],
+     [
+      "example 6",
+      0.18242571920725764
+     ]
+    ],
+    "valid": false,
+    "support": 0.23975871178380173,
+    "option_p": null
+   },
+   {
+    "theory": "diagonal line intersecting a triangular shape made of zigzag strokes",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9626731438362431
+     ],
+     [
+      "example 2",
+      0.37754088178515577
+     ],
+     [
+      "example 3",
+      0.952574160541107
+     ],
+     [
+      "example 4",
+      0.989013067291193
+     ],
+     [
+      "example 5",
+      0.060086703711788994
+     ],
+     [
+      "example 6",
+      0.679178955413462
+     ]
+    ],
+    "valid": true,
+    "support": 0.7921960417734322,
+    "option_p": {
+     "A": 0.6791788764623444,
+     "B": 0.7310588706680411,
+     "C": 0.8807971487183311,
+     "D": 0.5621767185214842,
+     "E": 0.02931226319478472,
+     "F": 0.3775409127119369,
+     "G": 0.7773000589353521,
+     "H": 0.07585825425137675
+    }
+   },
+   {
+    "theory": "closed triangular shape with one side replaced by a zigzag pattern",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.1824256682630713
+     ],
+     [
+      "example 2",
+      0.029312264984686785
+     ],
+     [
+      "example 3",
+      0.0758582547945069
+     ],
+     [
+      "example 4",
+      0.18242569651604304
+     ],
+     [
+      "example 5",
+      0.2689415504189748
+     ],
+     [
+      "example 6",
+      0.26894156080196496
+     ]
+    ],
+    "valid": false,
+    "support": 0.1957185461589122,
+    "option_p": null
+   },
+   {
+    "theory": "triangle with zigzag left side and diagonal line intersecting top vertex",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9046506924108346
+     ],
+     [
+      "example 2",
+      0.06008675605082492
+     ],
+     [
+      "example 3",
+      0.731058822518261
+     ],
+     [
+      "example 4",
+      0.924141923253242
+     ],
+     [
+      "example 5",
+      0.1824256987357182
+     ],
+     [
+      "example 6",
+      0.2689417259585195
+     ]
+    ],
+    "valid": false,
+    "support": 0.6022437725753151,
+    "option_p": null
+   },
+   {
+    "theory": "triangle with zigzag bottom side and diagonal line intersecting top vertex",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8807972462888003
+     ],
+     [
+      "example 2",
+      0.03732694052849587
+     ],
+     [
+      "example 3",
+      0.939913435630568
+     ],
+     [
+      "example 4",
+      0.9399134280458454
+     ],
+     [
+      "example 5",
+      0.0758582630387378
+     ],
+     [
+      "example 6",
+      0.6791790388038776
+     ]
+    ],
+    "valid": false,
+    "support": 0.7031322823615659,
+    "option_p": null
+   },
+   {
+    "theory": "triangle with zigzag right side and diagonal line intersecting top vertex",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9046506946230223
+     ],
+     [
+      "example 2",
+      0.09534959310381162
+     ],
+     [
+      "example 3",
+      0.8519529568336743
+     ],
+     [
+      "example 4",
+      0.924141941070621
+     ],
+     [
+      "example 5",
+      0.09534957238271427
+     ],
+     [
+      "example 6",
+      0.5621768634537019
+     ]
+    ],
+    "valid": false,
+    "support": 0.6676544098169662,
+    "option_p": null
+   },
+   {
+    "theory": "triangle with zigzag left side and diagonal line intersecting bottom vertex",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9241419449995215
+     ],
+     [
+      "example 2",
+      0.09534960314090458
+     ],
+     [
+      "example 3",
+      0.8519529537177482
+     ],
+     [
+      "example 4",
+      0.924141921384748
+     ],
+     [
+      "example 5",
+      0.377540973468026
+     ],
+     [
+      "example 6",
+      0.3208216627936631
+     ]
+    ],
+    "valid": true,
+    "support": 0.6797198912727414,
+    "option_p": {
+     "A": 0.09534958496845607,
+     "B": 0.6791791702974047,
+     "C": 0.562176816342363,
+     "D": 0.7310588240147504,
+     "E": 0.0011695133476319348,
+     "F": 0.6224596254754082,
+     "G": 0.5000004205223377,
+     "H": 0.03732696954006777
+    }
+   },
+   {
+    "theory": "triangle with zigzag top side and diagonal line intersecting bottom vertex",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9525741879366683
+     ],
+     [
+      "example 2",
+      0.1480473694133312
+     ],
+     [
+      "example 3",
+      0.7773001398728424
+     ],
+     [
+      "example 4",
+      0.9399134263575175
+     ],
+     [
+      "example 5",
+      0.3208215505836417
+     ],
+     [
+      "example 6",
+      0.37754106738112975
+     ]
+    ],
+    "valid": true,
+    "support": 0.6736300744263599,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "zigzag stroke forming a triangle with a diagonal line",
+     "diagonal line intersecting a triangular shape made of zigzag strokes"
+    ],
+    "P": {
+     "A": 0.1023253528733701,
+     "B": 0.09996991544125641,
+     "C": 0.3091382422954183,
+     "D": 0.10419492435484573,
+     "E": 0.0029838002088104125,
+     "F": 0.18054197470139935,
+     "G": 0.1978269605597063,
+     "H": 0.0030188295651934027
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "zigzag stroke forming a triangle with a diagonal line",
+     "diagonal line intersecting a triangular shape made of zigzag strokes",
+     "triangle with zigzag left side and diagonal line intersecting bottom vertex"
+    ],
+    "P": {
+     "A": 0.08778466434131492,
+     "B": 0.12206818789644071,
+     "C": 0.28261453577094864,
+     "D": 0.13645284666373753,
+     "E": 0.002525499914234083,
+     "F": 0.18125368088212684,
+     "G": 0.18406785703005088,
+     "H": 0.003232727501146292
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 1,
+    "valid_new": 1,
+    "survivors": [
+     "zigzag stroke forming a triangle with a diagonal line",
+     "diagonal line intersecting a triangular shape made of zigzag strokes",
+     "triangle with zigzag left side and diagonal line intersecting bottom vertex"
+    ],
+    "P": {
+     "A": 0.08778466434131492,
+     "B": 0.12206818789644071,
+     "C": 0.28261453577094864,
+     "D": 0.13645284666373753,
+     "E": 0.002525499914234083,
+     "F": 0.18125368088212684,
+     "G": 0.18406785703005088,
+     "H": 0.003232727501146292
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.08778466434131492,
+   "B": 0.12206818789644071,
+   "C": 0.28261453577094864,
+   "D": 0.13645284666373753,
+   "E": 0.002525499914234083,
+   "F": 0.18125368088212684,
+   "G": 0.18406785703005088,
+   "H": 0.003232727501146292
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 59,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2722,
+   "ct": 67,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2861,
+   "ct": 67,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

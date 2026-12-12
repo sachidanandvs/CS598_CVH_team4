@@ -1,0 +1,155 @@
+{
+ "family": "kiva",
+ "mode": "theories_confident",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "A": 0.0
+ },
+ "ranking": [
+  "A"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "number of objects decreased by 2",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.9995694429097919
+     ]
+    ],
+    "valid": true,
+    "support": 0.9995694429097919,
+    "option_p": {
+     "A": 0.8519528052043974,
+     "B": 0.4378235108625604,
+     "C": 0.2227001400310114
+    }
+   },
+   {
+    "theory": "moved 1 unit down",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.0007096703785946509
+     ]
+    ],
+    "valid": false,
+    "support": 0.0007096703785946509,
+    "option_p": null
+   },
+   {
+    "theory": "moved 1 unit left",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.0001584362353055539
+     ]
+    ],
+    "valid": false,
+    "support": 0.0001584362353055539,
+    "option_p": null
+   },
+   {
+    "theory": "moved 1 unit right",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.0019267346093905177
+     ]
+    ],
+    "valid": false,
+    "support": 0.0019267346093905177,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "number of objects decreased by 2"
+    ],
+    "P": {
+     "A": 0.8437947330168712,
+     "B": 0.1141952017072162,
+     "C": 0.042010065275912584
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.8437947330168712,
+   "B": 0.1141952017072162,
+   "C": 0.042010065275912584
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 287,
+   "ct": 37,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 224,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 224,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 224,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 191,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 191,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 191,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

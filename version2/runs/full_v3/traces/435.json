@@ -1,0 +1,1393 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "H"
+ ],
+ "eliminated": {
+  "F": "object with a reflective surface",
+  "G": "objects with blurred or out-of-focus backgrounds"
+ },
+ "duel_p": {
+  "A>B": 0.0011695102214028265,
+  "A>C": 0.02297736807015313,
+  "A>D": 0.0040701368400538045,
+  "A>E": 0.00116951014837637,
+  "A>H": 0.1824255326961778,
+  "B>A": 0.9999984465019309,
+  "B>C": 0.9999898700084529,
+  "B>D": 0.9992903297310106,
+  "B>E": 0.9984988180301382,
+  "B>H": 0.9998766054530059,
+  "C>A": 0.5,
+  "C>B": 0.001926734894808311,
+  "C>D": 0.014063625299913476,
+  "C>E": 0.00407013683061585,
+  "C>H": 0.029312231069343643,
+  "D>A": 0.977022630466312,
+  "D>B": 0.001926734905554037,
+  "D>C": 0.37754066879814546,
+  "D>E": 0.014063627895541195,
+  "D>H": 0.8807970779778824,
+  "E>A": 0.9999993524052875,
+  "E>B": 0.9706877662807618,
+  "E>C": 0.9999869928676932,
+  "E>D": 0.9626731135929119,
+  "E>H": 0.9999997897565632,
+  "H>A": 0.14804720179063333,
+  "H>B": 0.0009110512295805916,
+  "H>C": 0.04742587637519415,
+  "H>D": 0.008577485326593245,
+  "H>E": 0.001169510207531879
+ },
+ "duel_score": {
+  "A": 0.7933722134060002,
+  "B": 4.510516136096215,
+  "C": 1.5507259759875212,
+  "D": 2.631338024626476,
+  "E": 4.457187705895507,
+  "H": 1.0568599439882802
+ },
+ "ranking": [
+  "B",
+  "E",
+  "D",
+  "C",
+  "H",
+  "A"
+ ],
+ "top_margin": 0.5139055258746882,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "glasses with condensation droplets",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999546021456283
+     ],
+     [
+      "example 2",
+      0.9999785550612924
+     ],
+     [
+      "example 3",
+      1.0677029948820737e-06
+     ],
+     [
+      "example 4",
+      0.0002034270535488036
+     ],
+     [
+      "example 5",
+      0.9999646437469177
+     ],
+     [
+      "example 6",
+      8.315279267381792e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.6000204591420764,
+    "option_p": null
+   },
+   {
+    "theory": "security cameras in outdoor settings",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      2.1024339029332618e-07
+     ],
+     [
+      "example 2",
+      1.6373770500946183e-07
+     ],
+     [
+      "example 3",
+      0.9999785550606957
+     ],
+     [
+      "example 4",
+      3.7266391415146026e-06
+     ],
+     [
+      "example 5",
+      1.6373770524019657e-07
+     ],
+     [
+      "example 6",
+      0.9999869928755228
+     ]
+    ],
+    "valid": false,
+    "support": 0.3999939297112911,
+    "option_p": null
+   },
+   {
+    "theory": "distorted reflections in mirrored surfaces",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.07585820226393539
+     ],
+     [
+      "example 2",
+      0.0953495170251698
+     ],
+     [
+      "example 3",
+      8.315279274468218e-07
+     ],
+     [
+      "example 4",
+      0.9046506828022961
+     ],
+     [
+      "example 5",
+      0.01798621683999896
+     ],
+     [
+      "example 6",
+      8.315279269888011e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.21876909009186557,
+    "option_p": null
+   },
+   {
+    "theory": "objects with reversed text overlay",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.00015843623473539944
+     ],
+     [
+      "example 2",
+      0.0007096706506875498
+     ],
+     [
+      "example 3",
+      9.610239133701791e-05
+     ],
+     [
+      "example 4",
+      0.9947798757537097
+     ],
+     [
+      "example 5",
+      0.0001584362348206845
+     ],
+     [
+      "example 6",
+      0.0002611903067611556
+     ]
+    ],
+    "valid": false,
+    "support": 0.1992135218361429,
+    "option_p": null
+   },
+   {
+    "theory": "objects with water droplets on their surfaces",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999038976079515
+     ],
+     [
+      "example 2",
+      0.9999952149057506
+     ],
+     [
+      "example 3",
+      1.8553914587948357e-07
+     ],
+     [
+      "example 4",
+      4.222834884130021e-06
+     ],
+     [
+      "example 5",
+      0.9999417087247909
+     ],
+     [
+      "example 6",
+      1.7603430011519667e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.5999693608832757,
+    "option_p": null
+   },
+   {
+    "theory": "objects with distorted views through them",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9998415637577721
+     ],
+     [
+      "example 2",
+      0.9992903296328699
+     ],
+     [
+      "example 3",
+      0.02297738034655788
+     ],
+     [
+      "example 4",
+      0.5621769708203618
+     ],
+     [
+      "example 5",
+      0.999978555042054
+     ],
+     [
+      "example 6",
+      0.0001233946182212949
+     ]
+    ],
+    "valid": false,
+    "support": 0.7168529599199231,
+    "option_p": null
+   },
+   {
+    "theory": "objects with reversed or mirrored text on them",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      5.8291272143608526e-05
+     ],
+     [
+      "example 2",
+      0.0005527788572938112
+     ],
+     [
+      "example 3",
+      2.144495848803262e-05
+     ],
+     [
+      "example 4",
+      0.9890130612618878
+     ],
+     [
+      "example 5",
+      2.753568768743259e-05
+     ],
+     [
+      "example 6",
+      5.829127215640228e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.1979419916702338,
+    "option_p": null
+   },
+   {
+    "theory": "objects with blurred or out-of-focus backgrounds",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087248484
+     ],
+     [
+      "example 2",
+      0.9914225149938133
+     ],
+     [
+      "example 3",
+      0.999997097688153
+     ],
+     [
+      "example 4",
+      0.32082188126656774
+     ],
+     [
+      "example 5",
+      0.18242559282743936
+     ],
+     [
+      "example 6",
+      0.9999962733612712
+     ]
+    ],
+    "valid": true,
+    "support": 0.8624358952069308,
+    "option_p": {
+     "A": 0.37754084385393355,
+     "B": 0.9999785550607646,
+     "C": 0.9999962733613007,
+     "D": 0.9995694430888082,
+     "E": 0.2689416052725215,
+     "F": 0.9999991684720858,
+     "G": 0.04742589893619369,
+     "H": 0.7310587264694483
+    }
+   },
+   {
+    "theory": "object with a blurred background and a sharp foreground subject",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9999938558227172
+     ],
+     [
+      "example 2",
+      0.9999869928769556
+     ],
+     [
+      "example 3",
+      0.9999977396749656
+     ],
+     [
+      "example 4",
+      0.9706878028603428
+     ],
+     [
+      "example 5",
+      0.999841563757942
+     ],
+     [
+      "example 6",
+      0.9999898700130655
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999620044291291,
+    "option_p": {
+     "A": 0.9999898700130702,
+     "B": 0.9999869928755074,
+     "C": 0.9999970976878648,
+     "D": 0.9999724643110152,
+     "E": 0.9999832985852896,
+     "F": 0.9999986290421692,
+     "G": 0.9525741471129779,
+     "H": 0.9914225184653402
+    }
+   },
+   {
+    "theory": "object with a symmetrical composition",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9998766053824564
+     ],
+     [
+      "example 2",
+      0.9999546021479224
+     ],
+     [
+      "example 3",
+      0.04742592808580953
+     ],
+     [
+      "example 4",
+      0.07585860293546165
+     ],
+     [
+      "example 5",
+      0.9999646437439772
+     ],
+     [
+      "example 6",
+      0.437823714301132
+     ]
+    ],
+    "valid": false,
+    "support": 0.7026956337021899,
+    "option_p": null
+   },
+   {
+    "theory": "object with a reflective surface",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9994472214887464
+     ],
+     [
+      "example 2",
+      0.9997965729632342
+     ],
+     [
+      "example 3",
+      0.43782376298969267
+     ],
+     [
+      "example 4",
+      0.9980732701145502
+     ],
+     [
+      "example 5",
+      0.9992903296184641
+     ],
+     [
+      "example 6",
+      0.2689415974591369
+     ]
+    ],
+    "valid": true,
+    "support": 0.8868862314349375,
+    "option_p": {
+     "A": 0.9999938558281136,
+     "B": 0.9968273175439679,
+     "C": 0.9968273177457452,
+     "D": 0.9890130618486186,
+     "E": 0.9994472214840935,
+     "F": 4.539785198922628e-05,
+     "G": 0.00033535042152909466,
+     "H": 0.14804732059807163
+    }
+   },
+   {
+    "theory": "object with a shallow depth of field",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729559571
+     ],
+     [
+      "example 2",
+      0.9399133739173186
+     ],
+     [
+      "example 3",
+      0.9999898700130594
+     ],
+     [
+      "example 4",
+      0.43782415363135196
+     ],
+     [
+      "example 5",
+      0.851952850019857
+     ],
+     [
+      "example 6",
+      0.9999546021457546
+     ]
+    ],
+    "valid": true,
+    "support": 0.9583214538103894,
+    "option_p": {
+     "A": 0.8175745645444965,
+     "B": 0.999738809707873,
+     "C": 0.9999646437440115,
+     "D": 0.9933071518934445,
+     "E": 0.8807971313423352,
+     "F": 0.999992110735785,
+     "G": 0.2227002573092097,
+     "H": 0.9968273175685409
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "objects with blurred or out-of-focus backgrounds"
+    ],
+    "P": {
+     "A": 1.8765088337335254e-05,
+     "B": 0.30935283404406544,
+     "C": 0.30935283404406544,
+     "D": 0.0718257115520123,
+     "E": 1.1381603576450698e-05,
+     "F": 0.30935283404406544,
+     "G": 1.5403319812037213e-06,
+     "H": 8.409929189649502e-05
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "object with a blurred background and a sharp foreground subject",
+     "object with a shallow depth of field",
+     "object with a reflective surface"
+    ],
+    "P": {
+     "A": 0.2604758941449918,
+     "B": 0.1295902623497463,
+     "C": 0.21623381034859177,
+     "D": 0.0736636070347497,
+     "E": 0.10442367411860815,
+     "F": 0.21024635770552813,
+     "G": 0.00014436952493895294,
+     "H": 0.005222024772845251
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.2604758941449918,
+   "B": 0.1295902623497463,
+   "C": 0.21623381034859177,
+   "D": 0.0736636070347497,
+   "E": 0.10442367411860815,
+   "F": 0.21024635770552813,
+   "G": 0.00014436952493895294,
+   "H": 0.005222024772845251
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 38,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1881,
+   "ct": 45,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2802,
+   "ct": 43,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

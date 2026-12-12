@@ -1,0 +1,831 @@
+{
+ "family": "matrix",
+ "mode": "duel_all",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.029312228419449384,
+  "A>C": 0.005220125142226767,
+  "A>D": 0.679178699175393,
+  "A>E": 0.9820137896431163,
+  "A>F": 0.14804719239327382,
+  "A>G": 0.962673116404036,
+  "A>H": 0.182425528251267,
+  "B>A": 0.9992903294331418,
+  "B>C": 0.09534945975773548,
+  "B>D": 0.9933071496577147,
+  "B>E": 0.9997388097981214,
+  "B>F": 0.9399133443558416,
+  "B>G": 0.9980732649140074,
+  "B>H": 0.9770226278319489,
+  "C>A": 0.9999898700103258,
+  "C>B": 0.9990889486241895,
+  "C>D": 0.9999417087147963,
+  "C>E": 0.9999832985728713,
+  "C>F": 0.9999646437487314,
+  "C>G": 0.9999921107407127,
+  "C>H": 0.9999546021318472,
+  "D>A": 0.7772998663336158,
+  "D>B": 0.1824255304737224,
+  "D>C": 0.014063627094899759,
+  "D>E": 0.9959298621179958,
+  "D>F": 0.6224593312018545,
+  "D>G": 0.9914225143328517,
+  "D>H": 0.5,
+  "E>A": 0.3775406687981454,
+  "E>B": 0.0953494629710942,
+  "E>C": 0.006692852001603376,
+  "E>D": 0.07585817166422973,
+  "E>F": 0.11920293453832884,
+  "E>G": 0.320821300824607,
+  "E>H": 0.1824255326961778,
+  "F>A": 0.6224593312018546,
+  "F>B": 0.09534945975773548,
+  "F>C": 0.005220125064846893,
+  "F>D": 0.6224593312018546,
+  "F>E": 0.9770226316789552,
+  "F>G": 0.6791786926816161,
+  "F>H": 0.4378234991142019,
+  "G>A": 0.26894141551050293,
+  "G>B": 0.0293122339312297,
+  "G>C": 0.001926734837050034,
+  "G>D": 0.18242553047372237,
+  "G>E": 0.4378234991142019,
+  "G>F": 0.04742587486052853,
+  "G>H": 0.02931222937341129,
+  "H>A": 0.9399133552961427,
+  "H>B": 0.3775406687981454,
+  "H>C": 0.01798620575097472,
+  "H>D": 0.851952809486198,
+  "H>E": 0.9980732656375528,
+  "H>F": 0.817574478416099,
+  "H>G": 0.9859363715620888
+ },
+ "duel_score": {
+  "A": 2.5017179214225167,
+  "B": 5.5971582263864725,
+  "C": 6.926228026447069,
+  "D": 3.3392386655905155,
+  "E": 0.893652883465686,
+  "F": 3.3724626355932035,
+  "G": 1.0295350733203636,
+  "H": 4.340006567774173
+ },
+ "ranking": [
+  "C",
+  "B",
+  "H",
+  "F",
+  "D",
+  "A",
+  "G",
+  "E"
+ ],
+ "top_margin": 0.9518697444332269,
+ "resolved": true,
+ "contrasts": {
+  "0,2": "Panel 1 contains a hexagon and a square, while panel 2 contains two triangles.",
+  "0,1": "Panel 1 contains two polygons (a hexagon and a square) with black outlines and no fill, while panel 2 contains two triangles with different fills (light gray and solid black).",
+  "0,3": "The hexagon and square in panel 2 are swapped in position compared to panel 1.",
+  "0,6": "Panel 2 contains filled, colored shapes with varying shades and sizes, while Panel 1 contains only outlined, unfilled shapes.",
+  "0,4": "Panel 2 contains a filled dark hexagon and a small pentagon not present in panel 1, while panel 1 has only outlined shapes.",
+  "0,5": "Panel 1 contains a hexagon and a square, while panel 2 contains a pentagon and a circle.",
+  "0,7": "Panel 1 contains a hexagon and a square, while panel 2 contains a circle and a pentagon.",
+  "1,0": "Panel 1 contains two triangles while panel 2 contains a hexagon and a square.",
+  "1,3": "Panel 1 contains two triangles (one shaded gray, one black), while panel 2 contains a square and a hexagon, both outlined and unshaded.",
+  "1,4": "Panel 1 contains only triangles, while panel 2 contains a mix of pentagons, hexagons, and a circle.",
+  "1,2": "Panel 1 contains two filled triangles (grey and black), while panel 2 contains two outlined triangles (white with black borders).",
+  "1,5": "Panel 1 contains two triangles (one shaded grey, one black), while panel 2 contains a pentagon and a circle, all outlined and unshaded.",
+  "1,6": "Panel 1 contains two triangles while panel 2 contains two circles and two pentagons.",
+  "1,7": "Panel 1 contains two triangles while panel 2 contains a circle and a pentagon.",
+  "2,0": "Panel 1 contains two triangles while panel 2 contains a hexagon and a square.",
+  "2,1": "Panel 2 contains two filled triangles (grey and black) while panel 1 contains two outlined triangles.",
+  "2,4": "Panel 2 contains a variety of shapes including a pentagon, hexagons, and a circle, while panel 1 only contains triangles.",
+  "2,3": "Panel 1 contains two triangles while panel 2 contains a square and a hexagon.",
+  "2,5": "Panel 1 contains two triangles while panel 2 contains a pentagon and a circle.",
+  "3,0": "Panel 2 has the square on the right, while in panel 1 the square is on the left.",
+  "2,7": "Panel 2 contains a circle and a pentagon, while panel 1 contains two triangles.",
+  "2,6": "Panel 2 contains circles and pentagons with varying shades and sizes, while panel 1 contains only two identical outlined triangles.",
+  "3,1": "Panel 2 contains triangles with shading, while panel 1 contains an outlined square and hexagon.",
+  "3,2": "Panel 1 contains a square and a hexagon, while panel 2 contains two triangles.",
+  "3,4": "Panel 2 contains a filled dark hexagon and a small pentagon not present in panel 1, while panel 1 has only outlined shapes.",
+  "3,5": "Panel 1 contains a square and a hexagon, while panel 2 contains a pentagon and a circle.",
+  "3,6": "Panel 2 contains filled, colored shapes with varying shades and sizes, while Panel 1 contains only outlined, unfilled shapes.",
+  "4,0": "Panel 1 contains a pentagon, a filled hexagon, an unfilled hexagon, and a circle, while panel 2 contains only a hexagon and a square.",
+  "3,7": "Panel 1 contains a square and a hexagon, while panel 2 contains a circle and a pentagon.",
+  "4,1": "Panel 1 contains polygons including a pentagon, hexagons, and a circle, while panel 2 contains only triangles.",
+  "4,2": "Panel 1 contains a mix of polygons including a pentagon, hexagons, and a circle, while panel 2 contains only two identical triangles.",
+  "4,6": "Panel 2 contains only pentagons and circles, while panel 1 contains pentagons, hexagons, and a circle.",
+  "4,5": "Panel 2 has a pentagon where panel 1 has a hexagon, and panel 1 has a shaded hexagon while panel 2 has no shaded shapes.",
+  "4,3": "Panel 1 has three shapes (pentagon, hexagon, circle) with varying sizes and one shaded hexagon, while panel 2 has only two shapes (square, hexagon) of uniform size and no shading.",
+  "4,7": "Panel 1 has three hexagons and one pentagon, while panel 2 has one circle and one pentagon.",
+  "5,0": "Panel 1 contains a pentagon and a circle, while panel 2 contains a hexagon and a square.",
+  "5,2": "Panel 1 contains a pentagon and a circle, while panel 2 contains two triangles.",
+  "5,1": "Panel 1 contains only outlined shapes (pentagon and circle), while panel 2 contains filled shapes (grey and black triangles).",
+  "5,3": "Panel 1 contains a pentagon and a circle, while panel 2 contains a square and a hexagon.",
+  "6,0": "Panel 1 contains filled circles and pentagons with varying shades, while panel 2 contains unfilled hexagons and squares with uniform outlines.",
+  "5,7": "Panel 2 has a pentagon on the right while panel 1 has a pentagon on the left.",
+  "5,4": "Panel 2 contains a filled dark hexagon and a smaller pentagon not present in panel 1.",
+  "5,6": "Panel 2 contains filled shapes with varying shades and sizes, while Panel 1 contains only outlined shapes.",
+  "6,1": "Panel 1 contains circles and pentagons while panel 2 contains triangles.",
+  "6,2": "Panel 1 contains circles and pentagons with varying shades and sizes, while Panel 2 contains only two identical outlined triangles.",
+  "6,3": "Panel 1 contains filled circles and pentagons, while panel 2 contains an outlined square and hexagon.",
+  "6,4": "Panel 1 contains pentagons and circles, while panel 2 contains pentagons and hexagons.",
+  "6,7": "Panel 1 contains filled circles and pentagons with varying shades and sizes, while Panel 2 contains only outlined shapes \u2014 a circle and a pentagon \u2014 with no fill or shading.",
+  "6,5": "Panel 1 contains filled circles and pentagons, while panel 2 contains only outlined shapes.",
+  "7,0": "Panel 1 contains a circle and a pentagon, while panel 2 contains a hexagon and a square.",
+  "7,1": "Panel 1 contains only outlined shapes (circle and pentagon), while panel 2 contains filled shapes (grey and black triangles).",
+  "7,2": "Panel 1 contains a circle and a pentagon, while panel 2 contains two triangles.",
+  "7,3": "Panel 1 contains a circle and a pentagon, while panel 2 contains a square and a hexagon.",
+  "7,4": "Panel 2 contains a filled dark hexagon and a small pentagon not present in panel 1.",
+  "7,6": "Panel 2 contains filled shapes with varying shades and sizes, while Panel 1 contains only outlined shapes.",
+  "7,5": "The circle and pentagon are swapped in position between the two panels."
+ },
+ "round2": null,
+ "stage1": null,
+ "calls": [
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 39,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 27,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 31,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 34,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 28,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 27,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 34,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 30,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2838,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 19,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2826,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 23,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2830,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 27,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 21,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 31,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2833,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2827,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2826,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 27,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2833,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 37,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 27,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 32,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 29,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 35,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 46,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2829,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 26,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2818,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2822,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 27,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2826,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 31,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 23,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2820,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2830,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 17,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 27,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2826,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2826,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2836,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2828,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2831,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2834,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 39,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 21,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2845,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2825,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 27,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 20,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2826,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 24,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 22,
+   "cached": false
+  },
+  {
+   "role": "contraster",
+   "pt": 517,
+   "ct": 15,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2830,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2822,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2816,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2826,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2838,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2820,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2826,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2819,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2823,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2821,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2814,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

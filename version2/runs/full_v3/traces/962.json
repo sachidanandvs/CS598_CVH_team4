@@ -1,0 +1,399 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "A",
+  "C"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>C": 0.022977370495439617,
+  "C>A": 0.07585817688736327
+ },
+ "duel_score": {
+  "A": 0.4735595968040382,
+  "C": 0.5264404031959617
+ },
+ "ranking": [
+  "C",
+  "A"
+ ],
+ "top_margin": 0.5264404031959617,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the price tag is visible and positioned on the left side of the laptop",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.0229773732043207
+     ]
+    ],
+    "valid": false,
+    "support": 0.0229773732043207,
+    "option_p": null
+   },
+   {
+    "theory": "the laptop has a blue keyboard and a visible price tag showing 2,842.23",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9626731181829286
+     ]
+    ],
+    "valid": true,
+    "support": 0.9626731181829286,
+    "option_p": {
+     "A": 0.017986212057115883,
+     "B": 0.9984988180224212,
+     "C": 0.9997965729555077
+    }
+   },
+   {
+    "theory": "the laptop is shown from a slightly elevated angle with the screen open",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.8175744983307904
+     ]
+    ],
+    "valid": true,
+    "support": 0.8175744983307904,
+    "option_p": {
+     "A": 0.9890130574992918,
+     "B": 0.9890130587387725,
+     "C": 0.982013788696692
+    }
+   },
+   {
+    "theory": "the laptop has a sticker on the lower right corner of the keyboard area",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9241418292357118
+     ]
+    ],
+    "valid": true,
+    "support": 0.9241418292357118,
+    "option_p": {
+     "A": 0.9399133504871641,
+     "B": 0.8807970853305727,
+     "C": 0.9626731117364237
+    }
+   },
+   {
+    "theory": "the price tag is visible and positioned on the right side of the laptop",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9046505322039803
+     ]
+    ],
+    "valid": true,
+    "support": 0.9046505322039803,
+    "option_p": null
+   },
+   {
+    "theory": "the laptop has a blue keyboard and no visible price tag",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.32082131894573784
+     ]
+    ],
+    "valid": false,
+    "support": 0.32082131894573784,
+    "option_p": null
+   },
+   {
+    "theory": "the laptop is shown from a direct front angle with the screen open",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.4378235320773582
+     ]
+    ],
+    "valid": false,
+    "support": 0.4378235320773582,
+    "option_p": null
+   },
+   {
+    "theory": "the laptop has a sticker on the lower left corner of the keyboard area",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9706877683404959
+     ]
+    ],
+    "valid": true,
+    "support": 0.9706877683404959,
+    "option_p": {
+     "A": 0.9992903296991719,
+     "B": 0.9706877678881178,
+     "C": 0.924141829458973
+    }
+   },
+   {
+    "theory": "the laptop has a blue keyboard and a price tag showing 2,842.23",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.9241418266027104
+     ]
+    ],
+    "valid": true,
+    "support": 0.9241418266027104,
+    "option_p": null
+   },
+   {
+    "theory": "the laptop is shown from a slightly elevated angle with the screen closed",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.00033535004674787146
+     ]
+    ],
+    "valid": false,
+    "support": 0.00033535004674787146,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "the laptop has a blue keyboard and a visible price tag showing 2,842.23",
+     "the laptop has a sticker on the lower right corner of the keyboard area",
+     "the laptop is shown from a slightly elevated angle with the screen open"
+    ],
+    "P": {
+     "A": 0.19489318807589984,
+     "B": 0.18613089843400699,
+     "C": 0.6189759134900932
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "the laptop has a sticker on the lower left corner of the keyboard area",
+     "the laptop has a blue keyboard and a visible price tag showing 2,842.23",
+     "the laptop has a sticker on the lower right corner of the keyboard area"
+    ],
+    "P": {
+     "A": 0.4441239708301987,
+     "B": 0.09343231272932705,
+     "C": 0.4624437164404742
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 2,
+    "valid_new": 1,
+    "survivors": [
+     "the laptop has a sticker on the lower left corner of the keyboard area",
+     "the laptop has a blue keyboard and a visible price tag showing 2,842.23",
+     "the laptop has a sticker on the lower right corner of the keyboard area"
+    ],
+    "P": {
+     "A": 0.4441239708301987,
+     "B": 0.09343231272932705,
+     "C": 0.4624437164404742
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.4441239708301987,
+   "B": 0.09343231272932705,
+   "C": 0.4624437164404742
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 532,
+   "ct": 77,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 279,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 279,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 338,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 338,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 338,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 693,
+   "ct": 67,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 279,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 276,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 279,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 781,
+   "ct": 76,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 285,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 410,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 410,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

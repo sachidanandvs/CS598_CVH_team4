@@ -1,0 +1,479 @@
+diff -ruN -x __pycache__ /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/src/baselines.py cs598_cvh/src/baselines.py
+--- /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/src/baselines.py	2026-12-10 15:29:27.000000000 -0600
++++ cs598_cvh/src/baselines.py	2026-12-10 17:13:45.000000000 -0600
+@@ -44,7 +44,7 @@
+     for i in range(n):
+         out = llm.chat(_question(item, prompts.COT), item_id=item.id, method="vote",
+                        step="sample", max_tokens=cfg["max_tokens"],
+-                       temperature=VOTE_TEMPERATURE, sample_idx=i)
++                       temperature=VOTE_TEMPERATURE, sample_idx=i, seed=i)
+         votes.append(parse_choice(out, item.labels))
+     pred = majority(votes)
+     return {"id": item.id, "method": "vote", "pred": pred, "n_calls": n,
+diff -ruN -x __pycache__ /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/src/llm.py cs598_cvh/src/llm.py
+--- /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/src/llm.py	2026-12-10 14:43:48.000000000 -0600
++++ cs598_cvh/src/llm.py	2026-12-10 17:13:45.000000000 -0600
+@@ -210,12 +210,13 @@
+ 
+ def summarize_costs(log_path: Path | str) -> dict:
+     """Per (method, item): calls and tokens. A rerun that hits the cache appends
+-    duplicate rows, so rows are de-duplicated on (item, method, step, cache_key,
+-    sample_idx) first."""
++    duplicate rows, and a step whose prompt repeats an earlier step of the same
++    item is a cache hit, so rows are de-duplicated on (item, method, cache_key,
++    sample_idx) first: each distinct request is counted once."""
+     seen, out = set(), {}
+     for line in Path(log_path).read_text().splitlines():
+         r = json.loads(line)
+-        k = (r["item_id"], r["method"], r["step"], r["cache_key"], r["sample_idx"])
++        k = (r["item_id"], r["method"], r["cache_key"], r["sample_idx"])
+         if k in seen:
+             continue
+         seen.add(k)
+diff -ruN -x __pycache__ /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/src/parsing.py cs598_cvh/src/parsing.py
+--- /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/src/parsing.py	2026-12-10 15:30:41.000000000 -0600
++++ cs598_cvh/src/parsing.py	2026-12-10 17:13:45.000000000 -0600
+@@ -4,7 +4,8 @@
+ import json
+ import re
+ 
+-_ANSWER = re.compile(r"answer\s*(?:is)?\s*[:：]?\s*[\(\[\*\s]*(?:option\s+)?([A-H])\b", re.IGNORECASE)
++# The option letter itself must be upper case, so "the answer is a triangle" is not read as A.
++_ANSWER = re.compile(r"answer\s*(?:is)?\s*[:：]?\s*[\(\[\*\s]*(?:option\s+)?((?-i:[A-H]))\b", re.IGNORECASE)
+ _BARE = re.compile(r"^\W*(?:option\s+)?([A-H])\W*$", re.IGNORECASE)
+ 
+ 
+diff -ruN -x __pycache__ /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/src/pipeline.py cs598_cvh/src/pipeline.py
+--- /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/src/pipeline.py	2026-12-10 15:33:34.000000000 -0600
++++ cs598_cvh/src/pipeline.py	2026-12-10 17:13:31.000000000 -0600
+@@ -12,16 +12,27 @@
+ 
+ Ablations of the full system (cfg flags):
+   verifier_sees_rationale  the verifier is also given the proposer's explanation
+-  no_history               no rule record across rounds: the proposer is not
+-                           told what was examined, and selection uses only the
+-                           current round's rules
++  no_history               no memory across rounds: each round after a failed
++                           final check is an independent restart. The proposer
++                           is not told what was examined, rules are not
++                           de-duplicated against earlier rounds, selection uses
++                           only the current round's rules, and options rejected
++                           by earlier final checks are not remembered. Because a
++                           memoryless greedy restart would repeat round 1
++                           exactly, the proposer of a restart samples at
++                           restart_temperature (seeded by round); every other
++                           step stays greedy. Round 1 is identical in both
++                           variants.
+ 
+ Calls per round: 1 propose + up to max_rules verify + predict + match + final
+ check. With the defaults that is at most 8 per round, 24 over three rounds,
+-plus at most one fallback choice.
++plus at most one fallback choice. n_calls counts distinct requests: a step
++whose prompt repeats an earlier step of the same item is answered from the
++cache and not counted again.
+ """
+ from __future__ import annotations
+ 
++import json
+ from dataclasses import asdict, dataclass, field
+ 
+ import prompts
+@@ -36,6 +47,7 @@
+     "choice_max_tokens": 16,
+     "verifier_sees_rationale": False,
+     "no_history": False,
++    "restart_temperature": 0.7,   # proposer of a no_history restart (rounds >= 2)
+ }
+ 
+ 
+@@ -46,11 +58,17 @@
+     def __init__(self, llm, item_id: str, method: str) -> None:
+         self.llm, self.item_id, self.method = llm, item_id, method
+         self.n_calls = 0
++        self._seen: set[str] = set()
+ 
+-    def ask(self, step: str, parts: list, max_tokens: int) -> str:
+-        self.n_calls += 1
++    def ask(self, step: str, parts: list, max_tokens: int,
++            temperature: float = 0.0, sample_idx: int = 0) -> str:
++        fingerprint = json.dumps([[str(p) for p in parts], max_tokens, temperature, sample_idx])
++        if fingerprint not in self._seen:   # a repeated prompt is a cache hit, not a new call
++            self._seen.add(fingerprint)
++            self.n_calls += 1
+         return self.llm.chat([user(*parts)], item_id=self.item_id, method=self.method,
+-                             step=step, max_tokens=max_tokens, temperature=0.0)
++                             step=step, max_tokens=max_tokens, temperature=temperature,
++                             sample_idx=sample_idx, seed=sample_idx if temperature > 0 else None)
+ 
+ 
+ class SingleConversation(Fresh):
+@@ -60,11 +78,13 @@
+         super().__init__(llm, item_id, method)
+         self.history: list[dict] = []
+ 
+-    def ask(self, step: str, parts: list, max_tokens: int) -> str:
+-        self.n_calls += 1
++    def ask(self, step: str, parts: list, max_tokens: int,
++            temperature: float = 0.0, sample_idx: int = 0) -> str:
++        self.n_calls += 1   # the conversation grows, so no two requests are identical
+         self.history.append(user(*parts))
+         out = self.llm.chat(self.history, item_id=self.item_id, method=self.method,
+-                            step=step, max_tokens=max_tokens, temperature=0.0)
++                            step=step, max_tokens=max_tokens, temperature=temperature,
++                            sample_idx=sample_idx, seed=sample_idx if temperature > 0 else None)
+         self.history.append(assistant(out))
+         return out
+ 
+@@ -97,14 +117,17 @@
+     def __init__(self) -> None:
+         self.rules: list[Rule] = []
+         self.contradictions: set[tuple[str, int]] = set()   # (option, rule id) from final checks
++        self.failed_options: list[str] = []                 # options a final check rejected
+         self.snapshots: list[list[dict]] = []               # rule history after each round
+ 
+-    def add(self, round_: int, raw: dict) -> Rule:
++    def add(self, round_: int, raw: dict, across_rounds: bool = True) -> Rule:
++        """across_rounds=False (no memory): de-duplicate only within this round."""
+         direction = str(raw.get("direction", "")).strip().lower()
+         direction = "column" if direction.startswith("col") else "row"
+         r = Rule(len(self.rules) + 1, round_, str(raw.get("attribute", "")).strip(),
+                  direction, str(raw.get("rule", "")).strip(), str(raw.get("rationale", "")).strip())
+-        prior = next((p for p in self.rules if p.key() == r.key()), None)
++        prior = next((p for p in self.rules if p.key() == r.key()
++                      and (across_rounds or p.round == round_)), None)
+         if prior is not None:   # a rule that reappears keeps its earlier verdict
+             r.verdict, r.duplicate_of = "duplicate", prior.id
+         self.rules.append(r)
+@@ -136,10 +159,13 @@
+ def propose(ctx, item: Item, tracker: Tracker, round_: int, cfg: dict) -> tuple[list[Rule], str]:
+     history = "" if cfg["no_history"] else tracker.history_text()
+     text = prompts.PROPOSE.format(max_rules=cfg["max_rules"], history=history)
+-    out = ctx.ask(f"r{round_}.propose", [text, *grid_parts(item)], cfg["max_tokens"])
++    restart = cfg["no_history"] and round_ > 1      # memoryless restart: sample, seeded by round
++    out = ctx.ask(f"r{round_}.propose", [text, *grid_parts(item)], cfg["max_tokens"],
++                  temperature=cfg["restart_temperature"] if restart else 0.0,
++                  sample_idx=round_ if restart else 0)
+     data = parse_json(out)
+     raw_rules = data.get("rules", []) if isinstance(data, dict) else data if isinstance(data, list) else []
+-    rules = [tracker.add(round_, r) for r in raw_rules[: cfg["max_rules"]]
++    rules = [tracker.add(round_, r, across_rounds=not cfg["no_history"]) for r in raw_rules[: cfg["max_rules"]]
+              if isinstance(r, dict) and str(r.get("rule", "")).strip()]
+     return rules, out
+ 
+@@ -225,12 +251,22 @@
+     return parse_choice(out, labels), out
+ 
+ 
+-def _best(item: Item, satisfied: dict[str, set], tracker: Tracker) -> tuple[list[str], dict[str, int]]:
++def _candidates(item: Item, tracker: Tracker, cfg: dict) -> list[str]:
++    """With memory, options a final check already rejected are out of the running
++    (unless every option has been rejected). Without memory, all options remain."""
++    if cfg["no_history"]:
++        return item.labels
++    left = [label for label in item.labels if label not in tracker.failed_options]
++    return left or item.labels
++
++
++def _best(item: Item, satisfied: dict[str, set], tracker: Tracker,
++          candidates: list[str]) -> tuple[list[str], dict[str, int]]:
+     scores = {label: len({r for r in satisfied.get(label, set())
+                           if (label, r) not in tracker.contradictions})
+               for label in item.labels}
+-    top = max(scores.values())
+-    return [label for label in item.labels if scores[label] == top], scores
++    top = max(scores[label] for label in candidates)
++    return [label for label in candidates if scores[label] == top], scores
+ 
+ 
+ # ---- the schedule -----------------------------------------------------------
+@@ -259,7 +295,7 @@
+ 
+         prediction, log["predict_output"] = predict(ctx, item, accepted, rnd, cfg)
+         satisfied, stated, log["match_output"] = match(ctx, item, accepted, prediction, rnd, cfg)
+-        tied, log["scores"] = _best(item, satisfied, tracker)
++        tied, log["scores"] = _best(item, satisfied, tracker, _candidates(item, tracker, cfg))
+         if len(tied) == 1:
+             choice = tied[0]
+         elif stated in tied:          # tie: the selector's own pick among the tied options
+@@ -273,17 +309,27 @@
+ 
+         failed, cells, perr, log["final_check_output"] = final_check(ctx, item, choice, accepted, rnd, cfg)
+         log["final_check"] = {"contradicted_rules": failed, "cells": cells, "parse_error": perr}
++        if perr:
++            # The check gave no usable answer; a repeat of the same prompt would give the
++            # same output. Keep the rule-based choice, but do not report it as verified.
++            pred, stop = choice, "final_check_unparsed"
++            fallbacks.append("final_check_unparsed")
++            if "tie" in log:
++                fallbacks.append("tie")
++            break
+         if not failed:
+             pred, stop = choice, "verified"
+             if "tie" in log:
+                 fallbacks.append("tie")
+             break
+         tracker.contradictions |= {(choice, r) for r in failed}
++        if choice not in tracker.failed_options:
++            tracker.failed_options.append(choice)
+ 
+     if pred is None:
+         have_rules = bool(satisfied) and bool(tracker.accepted())
+         if have_rules:
+-            tied, scores = _best(item, satisfied, tracker)
++            tied, scores = _best(item, satisfied, tracker, _candidates(item, tracker, cfg))
+             if len(tied) == 1:
+                 pred = tied[0]
+             else:
+@@ -303,6 +349,7 @@
+             "rules": [asdict(r) for r in tracker.rules],
+             "rule_history_by_round": tracker.snapshots,
+             "contradictions": [list(c) for c in sorted(tracker.contradictions)],
++            "failed_options": tracker.failed_options,
+             "rounds": rounds,
+         },
+     }
+diff -ruN -x __pycache__ /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/src/run.py cs598_cvh/src/run.py
+--- /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/src/run.py	2026-12-10 15:30:41.000000000 -0600
++++ cs598_cvh/src/run.py	2026-12-10 17:13:45.000000000 -0600
+@@ -15,6 +15,7 @@
+ 
+ import argparse
+ import json
++import os
+ import sys
+ from concurrent.futures import ThreadPoolExecutor, as_completed
+ from pathlib import Path
+@@ -87,7 +88,8 @@
+     ap.add_argument("--run", type=Path, required=True, help="run directory")
+     ap.add_argument("--base-url", default="http://localhost:8000/v1")
+     ap.add_argument("--model", default="Qwen/Qwen2.5-VL-7B-Instruct")
+-    ap.add_argument("--api-key", default="EMPTY")
++    ap.add_argument("--api-key", default=os.environ.get("VLLM_API_KEY", "EMPTY"),
++                    help="default: $VLLM_API_KEY (keeps the key out of the process list)")
+     ap.add_argument("--workers", type=int, default=8)
+     ap.add_argument("--limit", type=int)
+     ap.add_argument("--ids-file", type=Path, help="JSON list of item ids to run (e.g. the ablation subset)")
+diff -ruN -x __pycache__ /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/eval/score.py cs598_cvh/eval/score.py
+--- /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/eval/score.py	2026-12-10 15:31:17.000000000 -0600
++++ cs598_cvh/eval/score.py	2026-12-10 17:14:44.000000000 -0600
+@@ -5,7 +5,11 @@
+ 
+ Prints (and saves to <run>/scores.json):
+   * accuracy per method, per dataset, with invalid answers counted as wrong
+-  * accuracy by MaRs distractor type and by difficulty (when the key has it)
++  * accuracy by MaRs distractor type, by difficulty and by source (when the key has them)
++  * with --manifest / --ids-file: items that have no prediction (a call failed)
++    are added as invalid answers, so they count as wrong instead of vanishing
++  * for the pipeline methods: accuracy of the first round's choice vs the final
++    answer on the same items (what the later rounds corrected or overturned)
+   * mean calls and tokens per item, from calls.jsonl
+   * paired comparison of method a vs b on the items both answered:
+     corrected / overturned counts, accuracy difference, 95% cluster-bootstrap
+@@ -43,6 +47,17 @@
+     return int(row["pred"] is not None and row["pred"] == key[row["id"]]["gold"])
+ 
+ 
++def add_missing(preds, expected: list[str]) -> dict[str, int]:
++    """Add every expected item without a prediction as an invalid answer."""
++    missing = {}
++    for method, by_id in preds.items():
++        absent = [i for i in expected if i not in by_id]
++        for i in absent:
++            by_id[i] = {"id": i, "method": method, "pred": None, "n_calls": 0, "trace": {"missing": True}}
++        missing[method] = len(absent)
++    return missing
++
++
+ def accuracy_table(preds, key) -> list[dict]:
+     rows = []
+     for method, by_id in preds.items():
+@@ -54,10 +69,34 @@
+                 "method": method, "dataset": ds, "n": len(rs),
+                 "accuracy": sum(correct(r, key) for r in rs) / len(rs),
+                 "invalid": sum(r["pred"] is None for r in rs),
++                "missing": sum(bool(r.get("trace", {}).get("missing")) for r in rs),
+             })
+     return rows
+ 
+ 
++def first_round_table(preds, key) -> list[dict]:
++    """Pipeline methods: the first round's choice vs the final answer, same items."""
++    rows = []
++    for method, by_id in preds.items():
++        pairs = []
++        for r in by_id.values():
++            rounds = r.get("trace", {}).get("rounds", [])
++            first = next((x for x in rounds if x.get("round") == 1 and "choice" in x), None)
++            if first is not None:
++                pairs.append((int(first["choice"] == key[r["id"]]["gold"]), correct(r, key)))
++        if not pairs:
++            continue
++        n = len(pairs)
++        rows.append({
++            "method": method, "items_with_round1_choice": n,
++            "round1_accuracy": sum(a for a, _ in pairs) / n,
++            "final_accuracy": sum(b for _, b in pairs) / n,
++            "later_rounds_corrected": sum(a == 0 and b == 1 for a, b in pairs),
++            "later_rounds_overturned": sum(a == 1 and b == 0 for a, b in pairs),
++        })
++    return rows
++
++
+ def breakdown(preds, key, field: str) -> list[dict]:
+     rows = []
+     for method, by_id in preds.items():
+@@ -205,17 +244,30 @@
+     ap.add_argument("--n-boot", type=int, default=10000)
+     ap.add_argument("--seed", type=int, default=598)
+     ap.add_argument("--audit", type=int, default=0)
++    ap.add_argument("--manifest", type=Path, action="append", default=[],
++                    help="items expected in the run; missing predictions count as invalid")
++    ap.add_argument("--ids-file", type=Path, help="restrict the expected items to these ids")
+     args = ap.parse_args()
+ 
+     key = {k["id"]: k for k in jsonl(args.key)}
+     preds = load_preds(args.run)
+     if not preds:
+         raise SystemExit(f"no preds_*.jsonl in {args.run}")
++    if args.manifest:
++        expected = [r["id"] for m in args.manifest for r in jsonl(m)]
++        if args.ids_file:
++            keep = set(json.loads(args.ids_file.read_text()))
++            expected = [i for i in expected if i in keep]
++        missing = add_missing(preds, expected)
++        if any(missing.values()):
++            print(f"items without a prediction (scored as invalid): {missing}")
+ 
+     result = {
+         "accuracy": accuracy_table(preds, key),
+         "by_distractor_type": breakdown(preds, key, "distractor_type"),
+         "by_difficulty": breakdown(preds, key, "difficulty"),
++        "by_source": breakdown(preds, key, "source"),
++        "first_round_vs_final": first_round_table(preds, key),
+         "cost": cost_table(args.run, preds),
+         "process": process_table(preds),
+         "paired": (paired(preds, key, args.a, args.b, args.n_boot, args.seed)
+@@ -224,6 +276,8 @@
+     show("Accuracy (invalid answers count as wrong)", result["accuracy"])
+     show("Accuracy by MaRs distractor type", result["by_distractor_type"])
+     show("Accuracy by difficulty", result["by_difficulty"])
++    show("Accuracy by source", result["by_source"])
++    show("Pipeline: first round's choice vs final answer (same items)", result["first_round_vs_final"])
+     show("Cost per item", result["cost"])
+     show("Pipeline process statistics", result["process"])
+     show(f"Paired comparison: {args.a} (a) vs {args.b} (b); corrected = b wrong -> a right",
+diff -ruN -x __pycache__ /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/tests/test_fixes.py cs598_cvh/tests/test_fixes.py
+--- /tmp/claude-1302238/s/615775843983/scratchpad/orig/cs598_cvh/tests/test_fixes.py	1969-12-31 18:00:00.000000000 -0600
++++ cs598_cvh/tests/test_fixes.py	2026-12-10 17:19:46.000000000 -0600
+@@ -0,0 +1,111 @@
++"""Regression tests for the fixes made on 2026-12-10 (see session_logs plan, section 2)."""
++import json
++import re
++import sys
++from pathlib import Path
++
++import pytest
++
++ROOT = Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(ROOT / "src"))
++sys.path.insert(0, str(ROOT / "eval"))
++sys.path.insert(0, str(ROOT / "tests"))
++
++import pipeline  # noqa: E402
++import score  # noqa: E402
++from llm import summarize_costs  # noqa: E402
++from parsing import parse_choice  # noqa: E402
++from test_methods import FakeLLM, item, needs_data  # noqa: E402,F401
++
++RULE = {"rules": [{"attribute": "color", "direction": "row", "rule": "each color once per row", "rationale": "r1"}]}
++CONTRADICT = "contradict every listed rule"   # sentinel: the fake final check rejects all rule ids shown
++
++
++def contradict_all(text):
++    ids = sorted({int(x) for x in re.findall(r"\[(\d+)\] attribute", text)})
++    return json.dumps({"results": [{"rule_id": i, "holds": False, "cells": ["r3c3"]} for i in ids]})
++
++
++def brain_factory(final_check_reply, match_reply=None):
++    def brain(kind, text, req):
++        if kind == "propose":
++            return json.dumps(RULE)
++        if kind == "verify":
++            return json.dumps({"checks": [], "verdict": "accepted", "contradicting_cells": []})
++        if kind == "predict":
++            return json.dumps({"features": [], "description": "blue"})
++        if kind == "match":
++            return match_reply or json.dumps({"satisfied": {"A": [1], "B": [1], "C": [], "D": []}, "choice": "A"})
++        if kind == "final_check":
++            return contradict_all(text) if final_check_reply == CONTRADICT else final_check_reply
++        return "C"
++    return brain
++
++
++def test_parse_choice_letter_must_be_upper_case():
++    assert parse_choice("The answer is a triangle with two dots.", list("ABCD")) is None
++    assert parse_choice("Answer: a larger shape", list("ABCD")) is None
++    assert parse_choice("so the answer is B", list("ABCD")) == "B"
++    assert parse_choice(" (c). ", list("ABCD")) == "C"      # a bare letter is unambiguous
++
++
++@needs_data
++def test_unparsed_final_check_is_not_reported_as_verified(tmp_path, item):
++    row = pipeline.full(FakeLLM(tmp_path, brain_factory('{"results": [{"rule_id": 1, "holds": fal')), item, {})
++    assert row["pred"] == "A"
++    assert row["trace"]["stop"] == "final_check_unparsed"
++    assert "final_check_unparsed" in row["trace"]["fallbacks"]
++    assert row["trace"]["n_rounds"] == 1
++
++
++@needs_data
++def test_no_history_restarts_are_sampled_and_reverified(tmp_path, item):
++    llm = FakeLLM(tmp_path, brain_factory(CONTRADICT))
++    row = pipeline.full_no_history(llm, item, {})
++    t = row["trace"]
++    # the same rule re-proposed in a restart is verified again, not dropped as a duplicate
++    assert [(r["round"], r["verdict"]) for r in t["rules"]] == [(1, "accepted"), (2, "accepted"), (3, "accepted")]
++    assert [x["accepted"] for x in t["rounds"] if "round" in x] == [[1], [2], [3]]
++    calls = [json.loads(line) for line in (tmp_path / "calls.jsonl").read_text().splitlines()]
++    props = [c for c in calls if c["step"].endswith("propose")]
++    assert [(c["temperature"], c["sample_idx"]) for c in props] == [(0.0, 0), (0.7, 2), (0.7, 3)]
++    # every other step stays greedy
++    assert all(c["temperature"] == 0.0 for c in calls if not c["step"].endswith("propose"))
++    # without memory, an option rejected in round 1 may be picked again
++    assert [x["choice"] for x in t["rounds"] if "round" in x] == ["A", "A", "A"]
++
++
++@needs_data
++def test_round_one_is_identical_with_and_without_memory(tmp_path, item):
++    a = FakeLLM(tmp_path / "a", brain_factory(CONTRADICT))
++    b = FakeLLM(tmp_path / "b", brain_factory(CONTRADICT))
++    pipeline.full(a, item, {})
++    pipeline.full_no_history(b, item, {})
++    first = lambda llm: [(r["kind"], r["text"]) for r in llm.requests][:5]  # noqa: E731  (round 1: 5 calls)
++    assert first(a) == first(b)
++
++
++@needs_data
++def test_with_memory_a_rejected_option_is_not_picked_again(tmp_path, item):
++    row = pipeline.full(FakeLLM(tmp_path, brain_factory(CONTRADICT)), item, {})
++    choices = [x["choice"] for x in row["trace"]["rounds"] if "round" in x]
++    assert len(set(choices)) == len(choices), choices
++    assert row["trace"]["failed_options"] == choices
++    assert row["pred"] not in row["trace"]["failed_options"]
++
++
++@needs_data
++def test_n_calls_counts_distinct_requests(tmp_path, item):
++    llm = FakeLLM(tmp_path, brain_factory(CONTRADICT))
++    row = pipeline.full(llm, item, {})
++    assert row["n_calls"] == len(llm.requests)        # cache hits are not counted again
++    costs = summarize_costs(tmp_path / "calls.jsonl")
++    assert costs[("full", item.id)]["calls"] == len(llm.requests)
++
++
++def test_missing_items_count_as_invalid():
++    preds = {"full": {"a": {"id": "a", "pred": "A", "trace": {}}}}
++    key = {"a": {"id": "a", "dataset": "d", "gold": "A"}, "b": {"id": "b", "dataset": "d", "gold": "B"}}
++    assert score.add_missing(preds, ["a", "b"]) == {"full": 1}
++    row = score.accuracy_table(preds, key)[0]
++    assert (row["n"], row["accuracy"], row["invalid"], row["missing"]) == (2, 0.5, 1, 1)

@@ -1,0 +1,365 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B"
+ ],
+ "eliminated": {
+  "C": "For each yellow square, add yellow squares in the positions directly above and to the right, stopping at the red row.",
+  "D": "For each yellow square, add yellow squares in the positions directly above and to the right, stopping at the red row."
+ },
+ "duel_p": {
+  "A>B": 0.9980732657378463,
+  "B>A": 0.00026119020491855333
+ },
+ "duel_score": {
+  "A": 0.9989060377664638,
+  "B": 0.0010939622335361388
+ },
+ "ranking": [
+  "A",
+  "B"
+ ],
+ "top_margin": 0.9989060377664638,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Add a diagonal pattern of yellow squares above the red row, starting from the yellow square directly above the red row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169310172
+     ],
+     [
+      "example 2",
+      0.9988304896996983
+     ],
+     [
+      "example 3",
+      0.9046505376889716
+     ],
+     [
+      "example 4",
+      0.9933071487375553
+     ]
+    ],
+    "valid": true,
+    "support": 0.9734038732643107,
+    "option_p": null
+   },
+   {
+    "theory": "For each yellow square, add yellow squares in the positions directly above and to the right, stopping at the red row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9975273770570756
+     ],
+     [
+      "example 2",
+      0.9994472214475661
+     ],
+     [
+      "example 3",
+      0.9626731105238879
+     ],
+     [
+      "example 4",
+      0.9975273770573639
+     ]
+    ],
+    "valid": true,
+    "support": 0.9892937715214734,
+    "option_p": {
+     "A": 0.3775406689488403,
+     "B": 0.2227001390288752,
+     "C": 0.0002611903104294285,
+     "D": 0.00012339461916964625
+    }
+   },
+   {
+    "theory": "Extend the yellow pattern diagonally upward and to the right from each existing yellow square, until reaching the red row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9959298622163943
+     ],
+     [
+      "example 2",
+      0.9988304896996311
+     ],
+     [
+      "example 3",
+      0.9525741264999721
+     ],
+     [
+      "example 4",
+      0.9706877672953971
+     ]
+    ],
+    "valid": true,
+    "support": 0.9795055614278486,
+    "option_p": {
+     "A": 0.5000000002274037,
+     "B": 0.18242551524690795,
+     "C": 0.000552778552900637,
+     "D": 0.00020342704657406595
+    }
+   },
+   {
+    "theory": "Fill in the yellow squares in a diagonal fashion starting from each existing yellow square, moving up and right, until blocked by the red row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9984988180063105
+     ],
+     [
+      "example 2",
+      0.9995694429072881
+     ],
+     [
+      "example 3",
+      0.9947798743654269
+     ],
+     [
+      "example 4",
+      0.9984988180064327
+     ]
+    ],
+    "valid": true,
+    "support": 0.9978367383213645,
+    "option_p": {
+     "A": 0.6224593313683332,
+     "B": 0.22270013930667934,
+     "C": 0.0007096703055658369,
+     "D": 0.0002611903101736325
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Fill in the yellow squares in a diagonal fashion starting from each existing yellow square, moving up and right, until blocked by the red row.",
+     "For each yellow square, add yellow squares in the positions directly above and to the right, stopping at the red row.",
+     "Extend the yellow pattern diagonally upward and to the right from each existing yellow square, until reaching the red row."
+    ],
+    "P": {
+     "A": 0.7829479145603504,
+     "B": 0.21653710931013903,
+     "C": 0.000369021686761034,
+     "D": 0.00014595444274963427
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.7829479145603504,
+   "B": 0.21653710931013903,
+   "C": 0.000369021686761034,
+   "D": 0.00014595444274963427
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1767,
+   "ct": 109,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 499,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 463,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 391,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 535,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 500,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 464,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 392,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 536,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 499,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 463,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 391,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 535,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 504,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 468,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 396,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 540,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1972,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1972,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1972,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1972,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1968,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1968,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1968,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1968,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1967,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1967,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1967,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1967,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2176,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2176,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

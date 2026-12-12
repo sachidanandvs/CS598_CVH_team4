@@ -1,0 +1,783 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.3208212878370535,
+  "A>C": 0.14804719991116141,
+  "A>D": 0.14804720179063333,
+  "B>A": 0.1192029235866439,
+  "B>C": 0.5,
+  "B>D": 0.07585817532042316,
+  "C>A": 0.14804719803168948,
+  "C>B": 0.1480471923932738,
+  "C>D": 0.04742587216778976,
+  "D>A": 0.26894142722948733,
+  "D>B": 0.2227001439842336,
+  "D>C": 0.43782349911420193
+ },
+ "duel_score": {
+  "A": 1.5403620703455139,
+  "B": 1.5017462373462531,
+  "C": 1.128824781783695,
+  "D": 1.829066910524538
+ },
+ "ranking": [
+  "D",
+  "A",
+  "B",
+  "C"
+ ],
+ "top_margin": 0.5604471127194269,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Expand the input grid by a factor of 2 in both dimensions, placing the original grid in the top-left corner and filling the rest with white cells.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.952574126489579
+     ],
+     [
+      "example 2",
+      0.8175744850969665
+     ],
+     [
+      "example 3",
+      0.09534946235993558
+     ]
+    ],
+    "valid": false,
+    "support": 0.6218326913154937,
+    "option_p": null
+   },
+   {
+    "theory": "Duplicate the input grid in a diagonal pattern across a 5x5 grid, starting from the top-left, with each subsequent copy shifted right and down by one cell.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169309498
+     ],
+     [
+      "example 2",
+      0.9975273770572836
+     ],
+     [
+      "example 3",
+      0.9626731105240307
+     ]
+    ],
+    "valid": true,
+    "support": 0.9856759348374213,
+    "option_p": {
+     "A": 0.9399133497517745,
+     "B": 0.9820137881994911,
+     "C": 0.996827316936402,
+     "D": 0.9933071487510249
+    }
+   },
+   {
+    "theory": "Create a 5x5 grid where each cell is colored based on the position of the corresponding cell in the 3x3 input grid, with the input grid placed in the top-left 3x3 region and the rest filled with white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.731058578692831
+     ],
+     [
+      "example 2",
+      0.0373268895220757
+     ],
+     [
+      "example 3",
+      0.017986211891161712
+     ]
+    ],
+    "valid": false,
+    "support": 0.26212389336868946,
+    "option_p": null
+   },
+   {
+    "theory": "Scale the input grid to twice its size and place it in the top-left corner of a larger grid, then fill the remaining cells with white.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.7772998612372207
+     ],
+     [
+      "example 2",
+      0.6224593312888924
+     ],
+     [
+      "example 3",
+      0.07585817327395557
+     ]
+    ],
+    "valid": false,
+    "support": 0.49187245526668955,
+    "option_p": null
+   },
+   {
+    "theory": "Place the input grid in the top-left 3x3 region of a 5x5 grid, then replicate each colored cell diagonally down and right to fill the remaining cells in the 5x5 grid.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9996646499683506
+     ],
+     [
+      "example 2",
+      0.9990889486414769
+     ],
+     [
+      "example 3",
+      0.9984988180065407
+     ]
+    ],
+    "valid": true,
+    "support": 0.9990841388721227,
+    "option_p": {
+     "A": 0.9975273770594193,
+     "B": 0.9988304897012222,
+     "C": 0.9995694429076891,
+     "D": 0.9995694429079496
+    }
+   },
+   {
+    "theory": "For each colored cell in the 3x3 input, place it in the corresponding position in the 5x5 output grid and also place a copy of that cell at positions shifted right and down by one cell, continuing until the grid is filled.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9399133496457278
+     ],
+     [
+      "example 2",
+      0.9525741265127607
+     ],
+     [
+      "example 3",
+      0.9241418195113449
+     ]
+    ],
+    "valid": true,
+    "support": 0.9388764318899444,
+    "option_p": null
+   },
+   {
+    "theory": "Create a 5x5 output grid by placing the 3x3 input grid in the top-left corner, then for each colored cell, place copies in the positions diagonally down-right, forming a diagonal pattern across the output grid.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9980732657064669
+     ],
+     [
+      "example 2",
+      0.9980732657067021
+     ],
+     [
+      "example 3",
+      0.9959298622174907
+     ]
+    ],
+    "valid": true,
+    "support": 0.9973587978768865,
+    "option_p": {
+     "A": 0.9890130584355521,
+     "B": 0.9947798743730801,
+     "C": 0.9988304897010194,
+     "D": 0.9975273770609524
+    }
+   },
+   {
+    "theory": "Replicate the 3x3 input grid in a diagonal fashion across the 5x5 output grid, starting from the top-left corner, such that each cell in the input is duplicated at positions (i+j, i+j) for i, j starting from 0.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9770226278426467
+     ],
+     [
+      "example 2",
+      0.970687767678661
+     ],
+     [
+      "example 3",
+      0.904650524884272
+     ]
+    ],
+    "valid": true,
+    "support": 0.9507869734685266,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored cell in the 3x3 input, place a copy in the 5x5 output grid at positions that form a diagonal line extending down and to the right, starting from the original position, and continue until the grid boundary is reached, with the color preserved.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9859363735820444
+     ],
+     [
+      "example 2",
+      0.9770226275970182
+     ],
+     [
+      "example 3",
+      0.9706877707518197
+     ]
+    ],
+    "valid": true,
+    "support": 0.9778822573102941,
+    "option_p": null
+   },
+   {
+    "theory": "The output is formed by replicating each colored cell of the 3x3 input grid diagonally down and to the right in the 5x5 grid, such that each colored cell appears in positions (i+1, j+1), (i+2, j+2), ..., until the 5x5 grid boundary is exceeded, preserving the original color.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9992903296951818
+     ],
+     [
+      "example 2",
+      0.9975273770576334
+     ],
+     [
+      "example 3",
+      0.9968273169313817
+     ]
+    ],
+    "valid": true,
+    "support": 0.9978816745613989,
+    "option_p": {
+     "A": 0.9959298622211761,
+     "B": 0.9959298622237116,
+     "C": 0.9996646499685984,
+     "D": 0.9990889486423974
+    }
+   },
+   {
+    "theory": "Place the 3x3 input grid in the top-left 3x3 region of the 5x5 output grid, then for each colored cell, place identical colored copies diagonally down and to the right in subsequent cells, maintaining the original color and filling the diagonal path.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9770226275980202
+     ],
+     [
+      "example 2",
+      0.9933071487384849
+     ],
+     [
+      "example 3",
+      0.9820137881434018
+     ]
+    ],
+    "valid": true,
+    "support": 0.9841145214933023,
+    "option_p": null
+   },
+   {
+    "theory": "Transform the 3x3 input into a 5x5 output by placing each colored cell at its original position and then copying it diagonally down and to the right in the 5x5 grid, with the color unchanged, until the grid boundary is reached.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9988304896996939
+     ],
+     [
+      "example 2",
+      0.9968273169311926
+     ],
+     [
+      "example 3",
+      0.9959298622168041
+     ]
+    ],
+    "valid": true,
+    "support": 0.9971958896158969,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Duplicate the input grid in a diagonal pattern across a 5x5 grid, starting from the top-left, with each subsequent copy shifted right and down by one cell."
+    ],
+    "P": {
+     "A": 0.02935683846734201,
+     "B": 0.10246542386740437,
+     "C": 0.5896478225338028,
+     "D": 0.27852991513145087
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Place the input grid in the top-left 3x3 region of a 5x5 grid, then replicate each colored cell diagonally down and right to fill the remaining cells in the 5x5 grid.",
+     "Create a 5x5 output grid by placing the 3x3 input grid in the top-left corner, then for each colored cell, place copies in the positions diagonally down-right, forming a diagonal pattern across the output grid.",
+     "Duplicate the input grid in a diagonal pattern across a 5x5 grid, starting from the top-left, with each subsequent copy shifted right and down by one cell."
+    ],
+    "P": {
+     "A": 0.05256908866756427,
+     "B": 0.12417166653716398,
+     "C": 0.5109629361523651,
+     "D": 0.3122963086429066
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Place the input grid in the top-left 3x3 region of a 5x5 grid, then replicate each colored cell diagonally down and right to fill the remaining cells in the 5x5 grid.",
+     "The output is formed by replicating each colored cell of the 3x3 input grid diagonally down and to the right in the 5x5 grid, such that each colored cell appears in positions (i+1, j+1), (i+2, j+2), ..., until the 5x5 grid boundary is exceeded, preserving the original color.",
+     "Create a 5x5 output grid by placing the 3x3 input grid in the top-left corner, then for each colored cell, place copies in the positions diagonally down-right, forming a diagonal pattern across the output grid."
+    ],
+    "P": {
+     "A": 0.06017623706941931,
+     "B": 0.10746671835744427,
+     "C": 0.5335142868157247,
+     "D": 0.29884275775741187
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.06017623706941931,
+   "B": 0.10746671835744427,
+   "C": 0.5335142868157247,
+   "D": 0.29884275775741187
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 155,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 706,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 706,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 706,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2209,
+   "ct": 201,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 707,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 707,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 707,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 712,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 712,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 712,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2282,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2282,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2282,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2282,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2998,
+   "ct": 255,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2314,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2314,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2314,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2314,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

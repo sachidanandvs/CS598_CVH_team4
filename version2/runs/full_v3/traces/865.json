@@ -1,0 +1,639 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.9770226277483183,
+  "A>C": 0.5621765008857981,
+  "A>D": 0.07585817897661679,
+  "B>A": 0.002472622898209262,
+  "B>C": 0.5621765008857981,
+  "B>D": 0.006692850980008224,
+  "C>A": 0.005220124629585127,
+  "C>B": 0.18242552602881168,
+  "C>D": 0.0009110513563131805,
+  "D>A": 0.5,
+  "D>B": 0.3208212878370535,
+  "D>C": 0.9914225161861047
+ },
+ "duel_score": {
+  "A": 2.0536822800414694,
+  "B": 1.0455362665749162,
+  "C": 0.5363905920285046,
+  "D": 2.36439086135511
+ },
+ "ranking": [
+  "D",
+  "A",
+  "B",
+  "C"
+ ],
+ "top_margin": 0.7120709105116916,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Replace the top-left 2x2 square with blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9975273770570385
+     ],
+     [
+      "example 2",
+      3.9278634073812767e-07
+     ],
+     [
+      "example 3",
+      8.315279285367167e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.33250953379043596,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the bottom-left 2x2 square with blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9890130584223461
+     ],
+     [
+      "example 2",
+      1.300712381371908e-05
+     ],
+     [
+      "example 3",
+      0.9241418267786004
+     ]
+    ],
+    "valid": false,
+    "support": 0.6377226307749201,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the top-right 2x2 square with blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.004070137784288537
+     ],
+     [
+      "example 2",
+      0.9706877672887364
+     ],
+     [
+      "example 3",
+      0.022977372427389686
+     ]
+    ],
+    "valid": false,
+    "support": 0.3325784258334715,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the bottom-right 2x2 square with blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      9.610239214659454e-05
+     ],
+     [
+      "example 2",
+      0.9933071487353923
+     ],
+     [
+      "example 3",
+      0.0009110513589521449
+     ]
+    ],
+    "valid": false,
+    "support": 0.33143810082883035,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the 2x2 square at the center of the grid with blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.060086650401556016
+     ],
+     [
+      "example 2",
+      0.0015011819944273199
+     ],
+     [
+      "example 3",
+      0.0019267342967216675
+     ]
+    ],
+    "valid": false,
+    "support": 0.021171522230901667,
+    "option_p": null
+   },
+   {
+    "theory": "Change the color of the 2x2 block located at the geometric center of the grid to blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9995694428560271
+     ],
+     [
+      "example 2",
+      0.9399133496203221
+     ],
+     [
+      "example 3",
+      0.26894142147034594
+     ]
+    ],
+    "valid": false,
+    "support": 0.7361414046488983,
+    "option_p": null
+   },
+   {
+    "theory": "Fill the central 2x2 region of the grid with blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743647672
+     ],
+     [
+      "example 2",
+      0.0024726229433062424
+     ],
+     [
+      "example 3",
+      0.00015843623598771792
+     ]
+    ],
+    "valid": false,
+    "support": 0.33247031118135373,
+    "option_p": null
+   },
+   {
+    "theory": "Color the middle 2x2 area of the grid blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.7772998611966261
+     ],
+     [
+      "example 2",
+      0.0011695103006554976
+     ],
+     [
+      "example 3",
+      0.0002611903104878464
+     ]
+    ],
+    "valid": false,
+    "support": 0.25957685393592317,
+    "option_p": null
+   },
+   {
+    "theory": "Color the 2x2 region at the geometric center of the grid blue.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729534252
+     ],
+     [
+      "example 2",
+      0.222700138839222
+     ],
+     [
+      "example 3",
+      0.07585817325249558
+     ]
+    ],
+    "valid": false,
+    "support": 0.43278496168171426,
+    "option_p": null
+   },
+   {
+    "theory": "Fill the central 2x2 area with blue.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169310009
+     ],
+     [
+      "example 2",
+      0.037326889491364756
+     ],
+     [
+      "example 3",
+      0.0015011819947934996
+     ]
+    ],
+    "valid": false,
+    "support": 0.3452184628057197,
+    "option_p": null
+   },
+   {
+    "theory": "Change the color of the middle 2x2 block to blue.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9999785550413596
+     ],
+     [
+      "example 2",
+      0.9994472214475937
+     ],
+     [
+      "example 3",
+      0.8175744851623008
+     ]
+    ],
+    "valid": true,
+    "support": 0.9390000872170847,
+    "option_p": {
+     "A": 0.000552778552687124,
+     "B": 0.001926734296854932,
+     "C": 5.829127250768605e-05,
+     "D": 7.484626298540027e-05
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 3,
+    "valid_new": 1,
+    "survivors": [
+     "Change the color of the middle 2x2 block to blue."
+    ],
+    "P": {
+     "A": 0.2061011069051178,
+     "B": 0.7193635196039797,
+     "C": 0.03726768674545128,
+     "D": 0.03726768674545128
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.2061011069051178,
+   "B": 0.7193635196039797,
+   "C": 0.03726768674545128,
+   "D": 0.03726768674545128
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 3
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 59,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2131,
+   "ct": 75,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2271,
+   "ct": 68,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

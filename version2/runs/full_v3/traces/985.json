@@ -1,0 +1,268 @@
+{
+ "family": "kiva",
+ "mode": "theories_confident",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "C": 0.0
+ },
+ "ranking": [
+  "C"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "rotated 90 degrees clockwise",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.2689414261494761
+     ]
+    ],
+    "valid": false,
+    "support": 0.2689414261494761,
+    "option_p": null
+   },
+   {
+    "theory": "flipped vertically",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.32082131492452454
+     ]
+    ],
+    "valid": false,
+    "support": 0.32082131492452454,
+    "option_p": null
+   },
+   {
+    "theory": "reflected over a vertical axis",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.09534946463406109
+     ]
+    ],
+    "valid": false,
+    "support": 0.09534946463406109,
+    "option_p": null
+   },
+   {
+    "theory": "mirrored horizontally",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.4378235099244358
+     ]
+    ],
+    "valid": false,
+    "support": 0.4378235099244358,
+    "option_p": null
+   },
+   {
+    "theory": "reflected over a horizontal axis",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.006692851532753514
+     ]
+    ],
+    "valid": false,
+    "support": 0.006692851532753514,
+    "option_p": null
+   },
+   {
+    "theory": "rotated 180 degrees",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.6791787131723173
+     ]
+    ],
+    "valid": true,
+    "support": 0.6791787131723173,
+    "option_p": {
+     "A": 0.02931223625839555,
+     "B": 0.0953494686998472,
+     "C": 0.9046505417744677
+    }
+   },
+   {
+    "theory": "flipped upside down",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.2689414314405384
+     ]
+    ],
+    "valid": false,
+    "support": 0.2689414314405384,
+    "option_p": null
+   },
+   {
+    "theory": "inverted vertically",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.5000000082328877
+     ]
+    ],
+    "valid": true,
+    "support": 0.5000000082328877,
+    "option_p": {
+     "A": 0.06008665369366985,
+     "B": 0.22270014408071043,
+     "C": 0.817574488948488
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "rotated 180 degrees",
+     "inverted vertically"
+    ],
+    "P": {
+     "A": 0.006063508316131427,
+     "B": 0.02496577773244378,
+     "C": 0.9689707139514249
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.006063508316131427,
+   "B": 0.02496577773244378,
+   "C": 0.9689707139514249
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 244,
+   "ct": 34,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 182,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 178,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 181,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 178,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 359,
+   "ct": 35,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 181,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 182,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 179,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 178,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 190,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 190,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 190,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 186,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 186,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 186,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

@@ -1,0 +1,1201 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "H"
+ ],
+ "eliminated": {
+  "A": "a person holding an orange",
+  "G": "a person holding an orange"
+ },
+ "duel_p": {
+  "B>C": 0.001169510343249587,
+  "B>D": 0.9999417087347396,
+  "B>E": 0.5,
+  "B>F": 0.7310585727705126,
+  "B>H": 0.9959298613818351,
+  "C>B": 0.9999921107393122,
+  "C>D": 0.9999997300421904,
+  "C>E": 0.9999999317439139,
+  "C>F": 0.9999996072137529,
+  "C>H": 0.9999999634651879,
+  "D>B": 0.14804719427274568,
+  "D>C": 0.005220126784131223,
+  "D>E": 0.6224593312018545,
+  "D>F": 0.880797081106935,
+  "D>H": 0.9997388097565436,
+  "E>B": 0.006692850196785377,
+  "E>C": 0.00043055714745907547,
+  "E>D": 0.9984988176055839,
+  "E>F": 0.07585818524437761,
+  "E>H": 0.904650527388829,
+  "F>B": 0.014063626165122663,
+  "F>C": 0.00015843617316480297,
+  "F>D": 0.9859363732279395,
+  "F>E": 0.18242553047372242,
+  "F>H": 0.817574478416099,
+  "H>B": 0.0005527786301060685,
+  "H>C": 0.00015843622984929945,
+  "H>D": 0.9997388097565436,
+  "H>E": 0.006692849905785608,
+  "H>F": 0.017986212462442634
+ },
+ "duel_score": {
+  "B": 3.5293755466131325,
+  "C": 4.996427138263252,
+  "D": 1.3360735518776066,
+  "E": 2.337276647128879,
+  "F": 2.1472293928290136,
+  "H": 0.6536177232881162
+ },
+ "ranking": [
+  "C",
+  "B",
+  "E",
+  "F",
+  "D",
+  "H"
+ ],
+ "top_margin": 0.9994113001980313,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a person holding an orange",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999646437501964
+     ],
+     [
+      "example 2",
+      0.9990889497115556
+     ],
+     [
+      "example 3",
+      0.7773001182317495
+     ],
+     [
+      "example 4",
+      0.9999251538134571
+     ],
+     [
+      "example 5",
+      0.9998415638964745
+     ],
+     [
+      "example 6",
+      0.9995121442635366
+     ]
+    ],
+    "valid": true,
+    "support": 0.9996664910870441,
+    "option_p": {
+     "A": 0.04742600350095684,
+     "B": 0.9991959149419448,
+     "C": 0.9999417087298802,
+     "D": 0.999195914674635,
+     "E": 0.9995694432978264,
+     "F": 0.9991959148567932,
+     "G": 0.0017007290962146745,
+     "H": 0.9995694435030592
+    }
+   },
+   {
+    "theory": "a person interacting with citrus fruit",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999646437492073
+     ],
+     [
+      "example 2",
+      0.9999810748550337
+     ],
+     [
+      "example 3",
+      0.9975273792141311
+     ],
+     [
+      "example 4",
+      0.9997388099668657
+     ],
+     [
+      "example 5",
+      0.999988521242305
+     ],
+     [
+      "example 6",
+      0.9996646505574996
+     ]
+    ],
+    "valid": true,
+    "support": 0.9998675400741822,
+    "option_p": {
+     "A": 0.999978555062286,
+     "B": 0.9998415639069096,
+     "C": 0.9999970976879664,
+     "D": 0.9996646499590164,
+     "E": 0.9999599363078139,
+     "F": 0.9998415639080308,
+     "G": 0.02931229022399233,
+     "H": 0.9999724643128363
+    }
+   },
+   {
+    "theory": "a person posing with oranges",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9986749784810673
+     ],
+     [
+      "example 2",
+      0.9999810748544335
+     ],
+     [
+      "example 3",
+      0.8175746345585269
+     ],
+     [
+      "example 4",
+      0.9890130715158962
+     ],
+     [
+      "example 5",
+      0.9999756997735989
+     ],
+     [
+      "example 6",
+      0.9982992833541716
+     ]
+    ],
+    "valid": true,
+    "support": 0.9971888215958336,
+    "option_p": {
+     "A": 0.0024726353319169374,
+     "B": 0.851952993376209,
+     "C": 0.9997965731552265,
+     "D": 0.9995694432064236,
+     "E": 0.9914225200512162,
+     "F": 0.9859363804067778,
+     "G": 0.0017007273170500294,
+     "H": 0.7773002688827443
+    }
+   },
+   {
+    "theory": "a person choosing a healthy snack",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.999447221766582
+     ],
+     [
+      "example 2",
+      0.9399134086142963
+     ],
+     [
+      "example 3",
+      0.8175746559381779
+     ],
+     [
+      "example 4",
+      0.9706878072903491
+     ],
+     [
+      "example 5",
+      0.9990889497395861
+     ],
+     [
+      "example 6",
+      0.999738810156863
+     ]
+    ],
+    "valid": true,
+    "support": 0.9817752395135353,
+    "option_p": null
+   },
+   {
+    "theory": "a pregnant woman holding an orange",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9999885212422344
+     ],
+     [
+      "example 2",
+      8.315279993888452e-07
+     ],
+     [
+      "example 3",
+      2.1024338638034544e-07
+     ],
+     [
+      "example 4",
+      2.1024338785028284e-07
+     ],
+     [
+      "example 5",
+      2.1444939826749038e-05
+     ],
+     [
+      "example 6",
+      4.785095456951842e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.20000315860978107,
+    "option_p": null
+   },
+   {
+    "theory": "a girl hugging oranges",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.0006263339008545574
+     ],
+     [
+      "example 2",
+      0.999933947907915
+     ],
+     [
+      "example 3",
+      2.102434103789419e-07
+     ],
+     [
+      "example 4",
+      1.8553914279966228e-07
+     ],
+     [
+      "example 5",
+      0.001169513367096119
+     ],
+     [
+      "example 6",
+      0.0031727158318165735
+     ]
+    ],
+    "valid": false,
+    "support": 0.20098054425021852,
+    "option_p": null
+   },
+   {
+    "theory": "a man eating an orange slice",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      5.3157848718733095e-08
+     ],
+     [
+      "example 2",
+      1.637377007299298e-07
+     ],
+     [
+      "example 3",
+      0.9994472217823852
+     ],
+     [
+      "example 4",
+      0.005220138439059716
+     ],
+     [
+      "example 5",
+      6.605216700635163e-05
+     ],
+     [
+      "example 6",
+      1.3007127393042974e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.20094931665070903,
+    "option_p": null
+   },
+   {
+    "theory": "a couple holding oranges in bed",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      7.734421996884938e-08
+     ],
+     [
+      "example 2",
+      9.931194314544665e-08
+     ],
+     [
+      "example 3",
+      6.023574066752599e-08
+     ],
+     [
+      "example 4",
+      6.023574092525727e-08
+     ],
+     [
+      "example 5",
+      0.9993736665153974
+     ],
+     [
+      "example 6",
+      2.2603233654515386e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.19987523274613336,
+    "option_p": null
+   },
+   {
+    "theory": "a person with oranges",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9996646499739128
+     ],
+     [
+      "example 2",
+      0.9999852610265211
+     ],
+     [
+      "example 3",
+      0.7773000644186155
+     ],
+     [
+      "example 4",
+      0.9947798813921659
+     ],
+     [
+      "example 5",
+      0.9999785550615482
+     ],
+     [
+      "example 6",
+      0.9988304942384812
+     ]
+    ],
+    "valid": true,
+    "support": 0.9986477683385259,
+    "option_p": {
+     "A": 0.9999038976965647,
+     "B": 0.9706877983264127,
+     "C": 0.9999646437451832,
+     "D": 0.9998204721430811,
+     "E": 0.9998766054881209,
+     "F": 0.999290330001408,
+     "G": 0.268941864155076,
+     "H": 0.9996646502732341
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "a person interacting with citrus fruit",
+     "a person holding an orange",
+     "a person posing with oranges"
+    ],
+    "P": {
+     "A": 0.06023611407276057,
+     "B": 0.060905881909076504,
+     "C": 0.4609207198089422,
+     "D": 0.14383340803568567,
+     "E": 0.10766043106109498,
+     "F": 0.06376760992024046,
+     "G": 2.8870416709892674e-07,
+     "H": 0.10267554648803241
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "a person interacting with citrus fruit",
+     "a person holding an orange",
+     "a person posing with oranges"
+    ],
+    "P": {
+     "A": 0.06023611407276057,
+     "B": 0.060905881909076504,
+     "C": 0.4609207198089422,
+     "D": 0.14383340803568567,
+     "E": 0.10766043106109498,
+     "F": 0.06376760992024046,
+     "G": 2.8870416709892674e-07,
+     "H": 0.10267554648803241
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 1,
+    "valid_new": 1,
+    "survivors": [
+     "a person interacting with citrus fruit",
+     "a person holding an orange",
+     "a person with oranges"
+    ],
+    "P": {
+     "A": 0.1472613130540527,
+     "B": 0.06079227806197031,
+     "C": 0.32894283716862954,
+     "D": 0.08904496155950914,
+     "E": 0.17291510594838327,
+     "F": 0.07277936021732834,
+     "G": 3.419587525864417e-06,
+     "H": 0.12826072440260067
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.1472613130540527,
+   "B": 0.06079227806197031,
+   "C": 0.32894283716862954,
+   "D": 0.08904496155950914,
+   "E": 0.17291510594838327,
+   "F": 0.07277936021732834,
+   "G": 3.419587525864417e-06,
+   "H": 0.12826072440260067
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 4766,
+   "ct": 37,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 828,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 212,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 162,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 126,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 846,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2628,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 829,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 213,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 163,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 847,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2629,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 828,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 212,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 162,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 126,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 846,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2628,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 829,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 213,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 163,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 847,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2629,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1009,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 232,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 205,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 141,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 154,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 445,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 216,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1008,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 231,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 204,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 140,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 153,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 444,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 708,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 216,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1008,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 231,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 204,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 140,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 153,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 444,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 708,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 4889,
+   "ct": 38,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 829,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 213,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 163,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 847,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2629,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 828,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 212,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 162,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 126,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 846,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2628,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 829,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 213,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 163,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 847,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2629,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 829,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 213,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 163,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 847,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2629,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 5036,
+   "ct": 35,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 827,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 211,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 161,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 125,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 845,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2627,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 215,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 1007,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 230,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 203,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 139,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 152,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 443,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 707,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5894,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5921,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5843,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5830,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5053,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 6398,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5117,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5921,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5066,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5894,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5026,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5621,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5039,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5117,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5594,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5830,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5053,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4975,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5066,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5026,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5530,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5843,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 4975,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5039,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5543,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 6398,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5594,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5621,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5530,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 5543,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

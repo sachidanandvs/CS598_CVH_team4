@@ -1,0 +1,243 @@
+{
+  "accuracy": [
+    {
+      "method": "direct",
+      "dataset": "cogsense_fluid",
+      "n": 30,
+      "accuracy": 0.3,
+      "invalid": 0,
+      "missing": 0
+    },
+    {
+      "method": "full",
+      "dataset": "cogsense_fluid",
+      "n": 30,
+      "accuracy": 0.16666666666666666,
+      "invalid": 0,
+      "missing": 0
+    },
+    {
+      "method": "full_no_history",
+      "dataset": "cogsense_fluid",
+      "n": 30,
+      "accuracy": 0.26666666666666666,
+      "invalid": 0,
+      "missing": 0
+    }
+  ],
+  "by_distractor_type": [],
+  "by_difficulty": [],
+  "by_source": [
+    {
+      "method": "direct",
+      "dataset": "cogsense_fluid",
+      "source": "mars",
+      "n": 5,
+      "accuracy": 0.0
+    },
+    {
+      "method": "direct",
+      "dataset": "cogsense_fluid",
+      "source": "pgm",
+      "n": 10,
+      "accuracy": 0.2
+    },
+    {
+      "method": "direct",
+      "dataset": "cogsense_fluid",
+      "source": "raven_center_single",
+      "n": 5,
+      "accuracy": 0.6
+    },
+    {
+      "method": "direct",
+      "dataset": "cogsense_fluid",
+      "source": "raven_distribute_four",
+      "n": 5,
+      "accuracy": 0.4
+    },
+    {
+      "method": "direct",
+      "dataset": "cogsense_fluid",
+      "source": "raven_distribute_nine",
+      "n": 5,
+      "accuracy": 0.4
+    },
+    {
+      "method": "full",
+      "dataset": "cogsense_fluid",
+      "source": "mars",
+      "n": 5,
+      "accuracy": 0.0
+    },
+    {
+      "method": "full",
+      "dataset": "cogsense_fluid",
+      "source": "pgm",
+      "n": 10,
+      "accuracy": 0.0
+    },
+    {
+      "method": "full",
+      "dataset": "cogsense_fluid",
+      "source": "raven_center_single",
+      "n": 5,
+      "accuracy": 0.8
+    },
+    {
+      "method": "full",
+      "dataset": "cogsense_fluid",
+      "source": "raven_distribute_four",
+      "n": 5,
+      "accuracy": 0.2
+    },
+    {
+      "method": "full",
+      "dataset": "cogsense_fluid",
+      "source": "raven_distribute_nine",
+      "n": 5,
+      "accuracy": 0.0
+    },
+    {
+      "method": "full_no_history",
+      "dataset": "cogsense_fluid",
+      "source": "mars",
+      "n": 5,
+      "accuracy": 0.2
+    },
+    {
+      "method": "full_no_history",
+      "dataset": "cogsense_fluid",
+      "source": "pgm",
+      "n": 10,
+      "accuracy": 0.1
+    },
+    {
+      "method": "full_no_history",
+      "dataset": "cogsense_fluid",
+      "source": "raven_center_single",
+      "n": 5,
+      "accuracy": 0.6
+    },
+    {
+      "method": "full_no_history",
+      "dataset": "cogsense_fluid",
+      "source": "raven_distribute_four",
+      "n": 5,
+      "accuracy": 0.4
+    },
+    {
+      "method": "full_no_history",
+      "dataset": "cogsense_fluid",
+      "source": "raven_distribute_nine",
+      "n": 5,
+      "accuracy": 0.2
+    }
+  ],
+  "first_round_vs_final": [
+    {
+      "method": "full",
+      "items_with_round1_choice": 23,
+      "round1_accuracy": 0.08695652173913043,
+      "final_accuracy": 0.13043478260869565,
+      "later_rounds_corrected": 2,
+      "later_rounds_overturned": 1
+    },
+    {
+      "method": "full_no_history",
+      "items_with_round1_choice": 23,
+      "round1_accuracy": 0.08695652173913043,
+      "final_accuracy": 0.17391304347826086,
+      "later_rounds_corrected": 2,
+      "later_rounds_overturned": 0
+    }
+  ],
+  "cost": [
+    {
+      "method": "direct",
+      "items": 30,
+      "calls_per_item": 1.0,
+      "input_tokens_per_item": 1036.0,
+      "output_tokens_per_item": 2.0
+    },
+    {
+      "method": "full",
+      "items": 30,
+      "calls_per_item": 10.666666666666666,
+      "input_tokens_per_item": 12082.933333333332,
+      "output_tokens_per_item": 2369.9
+    },
+    {
+      "method": "full_no_history",
+      "items": 30,
+      "calls_per_item": 13.266666666666667,
+      "input_tokens_per_item": 15228.6,
+      "output_tokens_per_item": 3009.633333333333
+    }
+  ],
+  "process": [
+    {
+      "method": "full",
+      "items": 30,
+      "mean_rounds": 2.066666666666667,
+      "mean_rules": 4.933333333333334,
+      "verdicts": {
+        "rejected": 84,
+        "accepted": 52,
+        "duplicate": 12
+      },
+      "stop": {
+        "verified": 16,
+        "no_rule_survived": 6,
+        "max_rounds": 7,
+        "final_check_unparsed": 1
+      },
+      "fallback_tie": 23,
+      "fallback_no_rule": 6,
+      "items_with_reappearing_rule": 6,
+      "verifier_parse_errors": 0
+    },
+    {
+      "method": "full_no_history",
+      "items": 30,
+      "mean_rounds": 2.0,
+      "mean_rules": 6.8,
+      "verdicts": {
+        "rejected": 126,
+        "accepted": 74,
+        "duplicate": 4
+      },
+      "stop": {
+        "verified": 21,
+        "no_rule_survived": 1,
+        "max_rounds": 7,
+        "final_check_unparsed": 1
+      },
+      "fallback_tie": 28,
+      "fallback_no_rule": 1,
+      "items_with_reappearing_rule": 3,
+      "verifier_parse_errors": 0
+    }
+  ],
+  "paired": [
+    {
+      "a": "full",
+      "b": "full_no_history",
+      "dataset": "cogsense_fluid",
+      "n": 30,
+      "clusters": 30,
+      "acc_a": 0.16666666666666666,
+      "acc_b": 0.26666666666666666,
+      "diff": -0.1,
+      "ci95": [
+        -0.26666666666666666,
+        0.06666666666666667
+      ],
+      "corrected": 2,
+      "overturned": 5,
+      "both_right": 3,
+      "both_wrong": 20,
+      "mcnemar_p": 0.453125
+    }
+  ]
+}

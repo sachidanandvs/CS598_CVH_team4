@@ -1,0 +1,155 @@
+{
+ "family": "generic",
+ "mode": "theories_confident",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "C": 0.0
+ },
+ "ranking": [
+  "C"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the scooter is viewed from the front",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.22270014333900962
+     ]
+    ],
+    "valid": false,
+    "support": 0.22270014333900962,
+    "option_p": null
+   },
+   {
+    "theory": "the person is standing on the right side of the scooter",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.1824255222139094
+     ]
+    ],
+    "valid": false,
+    "support": 0.1824255222139094,
+    "option_p": null
+   },
+   {
+    "theory": "the rear wheel is visible and not blurred",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.6224593442798608
+     ]
+    ],
+    "valid": true,
+    "support": 0.6224593442798608,
+    "option_p": {
+     "A": 0.1824255170912126,
+     "B": 0.008577485298273412,
+     "C": 0.9241418272885423
+    }
+   },
+   {
+    "theory": "the scooter is positioned on a paved surface",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.2689414293583766
+     ]
+    ],
+    "valid": false,
+    "support": 0.2689414293583766,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "the rear wheel is visible and not blurred"
+    ],
+    "P": {
+     "A": 0.017973672468654903,
+     "B": 0.0006969149337162476,
+     "C": 0.981329412597629
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.017973672468654903,
+   "B": 0.0006969149337162476,
+   "C": 0.981329412597629
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 532,
+   "ct": 49,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 276,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 273,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 273,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "A",
+  "C",
+  "D"
+ ],
+ "eliminated": {
+  "B": "In the output, each colored cell in the input becomes a full row and full column of the same color, overlapping at the cell's position."
+ },
+ "duel_p": {
+  "A>C": 0.07585817427579646,
+  "A>D": 0.9241418236349501,
+  "C>A": 0.22270013882530884,
+  "C>D": 0.8519527963298946,
+  "D>A": 0.02931222810146209,
+  "D>C": 0.01798621262693943
+ },
+ "duel_score": {
+  "A": 1.3739938154919877,
+  "C": 1.490404274126234,
+  "D": 0.13560191038177843
+ },
+ "ranking": [
+  "C",
+  "A",
+  "D"
+ ],
+ "top_margin": 0.5734209822747562,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "For each colored cell in the input, draw a horizontal line across the entire grid at that cell's row and a vertical line down the entire grid at that cell's column, using the same color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9994472214475821
+     ],
+     [
+      "example 2",
+      0.9968273169308474
+     ],
+     [
+      "example 3",
+      0.985936373577169
+     ]
+    ],
+    "valid": true,
+    "support": 0.9940703039851995,
+    "option_p": {
+     "A": 0.962673110696811,
+     "B": 0.14804720022071,
+     "C": 0.9820137882100032,
+     "D": 0.3775406696385768
+    }
+   },
+   {
+    "theory": "Extend each colored cell's color to form a full row and a full column in the output grid, preserving the original color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9995694429073453
+     ],
+     [
+      "example 2",
+      0.9984988180063852
+     ],
+     [
+      "example 3",
+      0.9820137881330555
+     ]
+    ],
+    "valid": true,
+    "support": 0.9933606830155953,
+    "option_p": null
+   },
+   {
+    "theory": "For every colored cell, color the entire row and entire column of that cell in the output grid with the same color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9996646499683444
+     ],
+     [
+      "example 2",
+      0.9996646499683356
+     ],
+     [
+      "example 3",
+      0.9933071487356141
+     ]
+    ],
+    "valid": true,
+    "support": 0.9975454828907647,
+    "option_p": {
+     "A": 0.9241418199893164,
+     "B": 0.2689414217902667,
+     "C": 0.9626731107463243,
+     "D": 0.6791786933438979
+    }
+   },
+   {
+    "theory": "In the output, each colored cell in the input becomes a full row and full column of the same color, overlapping at the cell's position.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997965729534397
+     ],
+     [
+      "example 2",
+      0.9994472214476097
+     ],
+     [
+      "example 3",
+      0.9959298622167797
+     ]
+    ],
+    "valid": true,
+    "support": 0.9983912188726096,
+    "option_p": {
+     "A": 0.7310585871546942,
+     "B": 0.060086650677138795,
+     "C": 0.9241418202343474,
+     "D": 0.18242551588686157
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "In the output, each colored cell in the input becomes a full row and full column of the same color, overlapping at the cell's position.",
+     "For every colored cell, color the entire row and entire column of that cell in the output grid with the same color.",
+     "For each colored cell in the input, draw a horizontal line across the entire grid at that cell's row and a vertical line down the entire grid at that cell's column, using the same color."
+    ],
+    "P": {
+     "A": 0.2655217566337209,
+     "B": 0.00516366924695583,
+     "C": 0.7043988329401252,
+     "D": 0.024915741179198123
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.2655217566337209,
+   "B": 0.00516366924695583,
+   "C": 0.7043988329401252,
+   "D": 0.024915741179198123
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1899,
+   "ct": 129,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 588,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 696,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 717,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 572,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 716,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 577,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2177,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2177,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2177,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2177,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2172,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2172,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2172,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2172,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2188,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2188,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2188,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2188,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

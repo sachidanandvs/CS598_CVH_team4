@@ -1,0 +1,1134 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C",
+  "F"
+ ],
+ "eliminated": {
+  "A": "a person in a dimly lit setting",
+  "B": "a person sitting at a table",
+  "D": "a person sitting at a table",
+  "E": "a person in a dimly lit setting",
+  "G": "a person in a dimly lit setting",
+  "H": "a person in a dimly lit setting"
+ },
+ "duel_p": {
+  "C>F": 0.9999991684718796,
+  "F>C": 0.00026119020224347653
+ },
+ "duel_score": {
+  "C": 0.999868989134818,
+  "F": 0.00013101086518196858
+ },
+ "ranking": [
+  "C",
+  "F"
+ ],
+ "top_margin": 0.999868989134818,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a person drinking from a cup",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0031727093627433385
+     ],
+     [
+      "example 2",
+      0.037327043162392146
+     ],
+     [
+      "example 3",
+      0.001325027896162311
+     ],
+     [
+      "example 4",
+      0.09535008080127585
+     ],
+     [
+      "example 5",
+      0.0013250273740952185
+     ],
+     [
+      "example 6",
+      7.889264878777163e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.027699977719333774,
+    "option_p": null
+   },
+   {
+    "theory": "a person eating at a table",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9669141425032026
+     ],
+     [
+      "example 2",
+      0.26894187302777883
+     ],
+     [
+      "example 3",
+      0.005220137702219536
+     ],
+     [
+      "example 4",
+      0.2689423454205845
+     ],
+     [
+      "example 5",
+      0.9626731546688357
+     ],
+     [
+      "example 6",
+      0.00015843806135011791
+     ]
+    ],
+    "valid": false,
+    "support": 0.49453833066452424,
+    "option_p": null
+   },
+   {
+    "theory": "a person holding a pen",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.047426189262796535
+     ],
+     [
+      "example 2",
+      0.996406403794212
+     ],
+     [
+      "example 3",
+      2.561281176862506e-06
+     ],
+     [
+      "example 4",
+      0.37754237969797716
+     ],
+     [
+      "example 5",
+      0.006692868564523351
+     ],
+     [
+      "example 6",
+      8.939691674145319e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.28561535620223666,
+    "option_p": null
+   },
+   {
+    "theory": "a person sitting at a table with candles",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.37754202909957385
+     ],
+     [
+      "example 2",
+      0.0011695132915155258
+     ],
+     [
+      "example 3",
+      0.999769493327976
+     ],
+     [
+      "example 4",
+      0.0002611903292425646
+     ],
+     [
+      "example 5",
+      0.9995694432873298
+     ],
+     [
+      "example 6",
+      2.7535689967943073e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.47566233386712753,
+    "option_p": null
+   },
+   {
+    "theory": "a person sitting at a table",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9995694440716761
+     ],
+     [
+      "example 2",
+      0.9998601779679258
+     ],
+     [
+      "example 3",
+      0.9997388097117508
+     ],
+     [
+      "example 4",
+      0.9996646505770201
+     ],
+     [
+      "example 5",
+      0.9998766054922512
+     ],
+     [
+      "example 6",
+      0.01406376302647108
+     ]
+    ],
+    "valid": true,
+    "support": 0.9997419375641249,
+    "option_p": {
+     "A": 0.9978172890930473,
+     "B": 0.006692886821037574,
+     "C": 0.9902915605016619,
+     "D": 0.00010889746541856389,
+     "E": 0.999569443633385,
+     "F": 0.4378247772572208,
+     "G": 0.9997388101555782,
+     "H": 0.9579124962062577
+    }
+   },
+   {
+    "theory": "a person in a restaurant",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9991959166681937
+     ],
+     [
+      "example 2",
+      0.9999151890426523
+     ],
+     [
+      "example 3",
+      0.9995694433219262
+     ],
+     [
+      "example 4",
+      0.43782433188210923
+     ],
+     [
+      "example 5",
+      0.9999756997739991
+     ],
+     [
+      "example 6",
+      0.7773007287607595
+     ]
+    ],
+    "valid": true,
+    "support": 0.9551913955135062,
+    "option_p": null
+   },
+   {
+    "theory": "a person at a dining table",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9978172919158554
+     ],
+     [
+      "example 2",
+      0.9997388099535498
+     ],
+     [
+      "example 3",
+      0.9994472217953294
+     ],
+     [
+      "example 4",
+      0.9986749807591937
+     ],
+     [
+      "example 5",
+      0.9999151889712591
+     ],
+     [
+      "example 6",
+      0.00857759394933823
+     ]
+    ],
+    "valid": true,
+    "support": 0.9991186986790375,
+    "option_p": {
+     "A": 0.9940889529826837,
+     "B": 0.9999251538866589,
+     "C": 0.9859364161861861,
+     "D": 4.53978561428283e-05,
+     "E": 0.9998601780988837,
+     "F": 0.43782461926401633,
+     "G": 0.9997965733134595,
+     "H": 0.9626732933728344
+    }
+   },
+   {
+    "theory": "a person in a dimly lit setting",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9998601781181709
+     ],
+     [
+      "example 2",
+      1.4738975987447063e-05
+     ],
+     [
+      "example 3",
+      0.999925153809292
+     ],
+     [
+      "example 4",
+      0.9999339479032567
+     ],
+     [
+      "example 5",
+      0.9999599363100385
+     ],
+     [
+      "example 6",
+      0.9975273807000402
+     ]
+    ],
+    "valid": true,
+    "support": 0.9994413193681597,
+    "option_p": {
+     "A": 0.033086162769694526,
+     "B": 7.484619442381496e-05,
+     "C": 0.9241419672714992,
+     "D": 0.9997694935632419,
+     "E": 0.005220138639077057,
+     "F": 0.9706878142689456,
+     "G": 0.0015011851158470875,
+     "H": 0.0758584677329738
+    }
+   },
+   {
+    "theory": "a person holding a smartphone",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.00359362368023035
+     ],
+     [
+      "example 2",
+      0.0009110554121989471
+     ],
+     [
+      "example 3",
+      8.939699907235074e-06
+     ],
+     [
+      "example 4",
+      2.753569054756597e-05
+     ],
+     [
+      "example 5",
+      0.0373269488676959
+     ],
+     [
+      "example 6",
+      0.00013982261628278577
+     ]
+    ],
+    "valid": false,
+    "support": 0.00839979725339111,
+    "option_p": null
+   },
+   {
+    "theory": "a person sitting at a table with a plate of food",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.8807976403482599
+     ],
+     [
+      "example 2",
+      0.0011695147312920156
+     ],
+     [
+      "example 3",
+      5.144221408536394e-05
+     ],
+     [
+      "example 4",
+      0.0008040945457732692
+     ],
+     [
+      "example 5",
+      0.0758585495156822
+     ],
+     [
+      "example 6",
+      3.535625721056851e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.19173624827101857,
+    "option_p": null
+   },
+   {
+    "theory": "a person looking at a child",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0003799844507764626
+     ],
+     [
+      "example 2",
+      3.1201910246905026e-05
+     ],
+     [
+      "example 3",
+      0.0003353500804948945
+     ],
+     [
+      "example 4",
+      8.481098221893787e-05
+     ],
+     [
+      "example 5",
+      6.962258775323529e-06
+     ],
+     [
+      "example 6",
+      0.0005527824734933183
+     ]
+    ],
+    "valid": false,
+    "support": 0.0002768259794461036,
+    "option_p": null
+   },
+   {
+    "theory": "a person resting their arms on a table",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.43782508044575064
+     ],
+     [
+      "example 2",
+      0.09534983091374752
+     ],
+     [
+      "example 3",
+      0.9399134596553536
+     ],
+     [
+      "example 4",
+      0.9626733037298586
+     ],
+     [
+      "example 5",
+      0.015906445347878304
+     ],
+     [
+      "example 6",
+      5.144267756506351e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.4903336240185177,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "a person sitting at a table",
+     "a person in a dimly lit setting",
+     "a person at a dining table"
+    ],
+    "P": {
+     "A": 0.025179791053845303,
+     "B": 0.14902898621579586,
+     "C": 0.007029987554980548,
+     "D": 0.3298905850719726,
+     "E": 0.22171174531630886,
+     "F": 0.0025689763641685427,
+     "G": 0.263070586040375,
+     "H": 0.0015193423825533914
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "a person sitting at a table",
+     "a person in a dimly lit setting",
+     "a person at a dining table"
+    ],
+    "P": {
+     "A": 0.025179791053845303,
+     "B": 0.14902898621579586,
+     "C": 0.007029987554980548,
+     "D": 0.3298905850719726,
+     "E": 0.22171174531630886,
+     "F": 0.0025689763641685427,
+     "G": 0.263070586040375,
+     "H": 0.0015193423825533914
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.025179791053845303,
+   "B": 0.14902898621579586,
+   "C": 0.007029987554980548,
+   "D": 0.3298905850719726,
+   "E": 0.22171174531630886,
+   "F": 0.0025689763641685427,
+   "G": 0.263070586040375,
+   "H": 0.0015193423825533914
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 868,
+   "ct": 40,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 169,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 181,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 125,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 169,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 181,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 125,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 168,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 180,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 124,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 216,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 171,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 183,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 219,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1053,
+   "ct": 40,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 169,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 181,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 125,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 168,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 180,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 124,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 216,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 169,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 181,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 125,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 171,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 183,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 219,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 135,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 337,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 117,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 118,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 118,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 181,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 107,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 137,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 339,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 119,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 120,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 120,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 183,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 109,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 135,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 337,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 117,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 118,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 118,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 181,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 107,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1658,
+   "ct": 45,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 168,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 180,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 124,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 216,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 108,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 114,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 174,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 186,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 130,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 222,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 114,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 169,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 181,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 125,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 109,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 171,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 183,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 127,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 219,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 111,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1017,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1017,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

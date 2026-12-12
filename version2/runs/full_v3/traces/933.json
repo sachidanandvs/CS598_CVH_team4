@@ -1,0 +1,495 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B"
+ ],
+ "eliminated": {
+  "C": "For each colored region, expand it to fill its own bounding box, then fill the entire bounding box of all colored cells with the color of the largest region, preserving yellow cells.",
+  "D": "For each colored region, expand it to fill its own bounding box, then fill the entire bounding box of all colored cells with the color of the largest region, preserving yellow cells."
+ },
+ "duel_p": {
+  "A>B": 0.09534947004048375,
+  "B>A": 0.22270014398423355
+ },
+ "duel_score": {
+  "A": 0.4363246630281251,
+  "B": 0.5636753369718749
+ },
+ "ranking": [
+  "B",
+  "A"
+ ],
+ "top_margin": 0.5636753369718749,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Fill the entire bounding box of all colored cells with the color of the largest connected component.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9525741264892528
+     ],
+     [
+      "example 2",
+      0.22270013894491647
+     ],
+     [
+      "example 3",
+      0.5000000000698435
+     ]
+    ],
+    "valid": false,
+    "support": 0.5584247551680043,
+    "option_p": null
+   },
+   {
+    "theory": "Replace every colored cell with the color of the largest connected component, while preserving the original positions of the yellow cells.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.7772998612693306
+     ],
+     [
+      "example 2",
+      0.18242553101955397
+     ],
+     [
+      "example 3",
+      0.9626731105319069
+     ]
+    ],
+    "valid": false,
+    "support": 0.6407995009402638,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored region, expand it to fill the entire bounding rectangle of all colored cells, then recolor all cells within that rectangle with the color of the largest region.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.2689414098825389
+     ],
+     [
+      "example 2",
+      0.43782349952581345
+     ],
+     [
+      "example 3",
+      0.9046505396384734
+     ]
+    ],
+    "valid": false,
+    "support": 0.5371384830156086,
+    "option_p": null
+   },
+   {
+    "theory": "Merge all colored regions into a single rectangle using the color of the largest region, keeping yellow cells in their original positions.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.6224593313320772
+     ],
+     [
+      "example 2",
+      0.18242551517633998
+     ],
+     [
+      "example 3",
+      0.9820137881332759
+     ]
+    ],
+    "valid": false,
+    "support": 0.5956328782138977,
+    "option_p": null
+   },
+   {
+    "theory": "Fill the entire bounding box of all colored cells with the color of the largest connected component, while preserving the positions of the yellow cells.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9706877672940714
+     ],
+     [
+      "example 2",
+      0.06008665049726877
+     ],
+     [
+      "example 3",
+      0.962673110525524
+     ]
+    ],
+    "valid": false,
+    "support": 0.6644825094389547,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored region, expand it to fill its own bounding box, then fill the entire bounding box of all colored cells with the color of the largest region, preserving yellow cells.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.5621765010374714
+     ],
+     [
+      "example 2",
+      0.4378234995443824
+     ],
+     [
+      "example 3",
+      0.9706877672945484
+     ]
+    ],
+    "valid": true,
+    "support": 0.6568959226254675,
+    "option_p": {
+     "A": 0.8519528022422461,
+     "B": 0.7310585789905164,
+     "C": 0.00015843623621873272,
+     "D": 0.00020342704685985977
+    }
+   },
+   {
+    "theory": "Merge all colored regions into one rectangle using the color of the largest region, keeping yellow cells in place.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.5621765010224609
+     ],
+     [
+      "example 2",
+      0.18242551521400913
+     ],
+     [
+      "example 3",
+      0.9626731105231737
+     ]
+    ],
+    "valid": false,
+    "support": 0.5690917089198813,
+    "option_p": null
+   },
+   {
+    "theory": "Replace every colored cell with the color of the largest connected component, preserving the positions of the yellow cells.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.817574485156274
+     ],
+     [
+      "example 2",
+      0.18242552452558985
+     ],
+     [
+      "example 3",
+      0.9525741265292934
+     ]
+    ],
+    "valid": false,
+    "support": 0.650858045403719,
+    "option_p": null
+   },
+   {
+    "theory": "Fill the entire bounding box of all colored cells with the color of the largest connected component, preserving the positions of the yellow cells.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.970687767292332
+     ],
+     [
+      "example 2",
+      0.04742587361373858
+     ],
+     [
+      "example 3",
+      0.9241418267984232
+     ]
+    ],
+    "valid": false,
+    "support": 0.6474184892348313,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "For each colored region, expand it to fill its own bounding box, then fill the entire bounding box of all colored cells with the color of the largest region, preserving yellow cells."
+    ],
+    "P": {
+     "A": 0.6791496885270941,
+     "B": 0.3208075970561658,
+     "C": 1.8701372979075663e-05,
+     "D": 2.4013043761027397e-05
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 1,
+    "valid_new": 0,
+    "survivors": [
+     "For each colored region, expand it to fill its own bounding box, then fill the entire bounding box of all colored cells with the color of the largest region, preserving yellow cells."
+    ],
+    "P": {
+     "A": 0.6791496885270941,
+     "B": 0.3208075970561658,
+     "C": 1.8701372979075663e-05,
+     "D": 2.4013043761027397e-05
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.6791496885270941,
+   "B": 0.3208075970561658,
+   "C": 1.8701372979075663e-05,
+   "D": 2.4013043761027397e-05
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1917,
+   "ct": 110,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 602,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 607,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 697,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 618,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 708,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 608,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 698,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2120,
+   "ct": 116,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 611,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 701,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 620,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 605,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 605,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2184,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2184,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2184,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2184,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2271,
+   "ct": 117,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 610,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2434,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

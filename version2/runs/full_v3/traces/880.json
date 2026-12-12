@@ -1,0 +1,278 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A"
+ ],
+ "eliminated": {
+  "B": "Flip the grid vertically and then invert the colors of all non-gray cells.",
+  "C": "Flip the grid vertically and then invert the colors of all non-gray cells.",
+  "D": "Flip the grid vertically and then invert the colors of all non-gray cells."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "A": 0.0
+ },
+ "ranking": [
+  "A"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Invert the colors of all cells that are white or orange, leaving gray unchanged.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.029312232713045783
+     ],
+     [
+      "example 2",
+      0.00669285126543393
+     ],
+     [
+      "example 3",
+      0.11920291733260094
+     ]
+    ],
+    "valid": false,
+    "support": 0.051736000437026884,
+    "option_p": null
+   },
+   {
+    "theory": "Replace every white cell with orange and every orange cell with white, leaving gray unchanged.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.4378234991260805
+     ],
+     [
+      "example 2",
+      0.0011695103005311851
+     ],
+     [
+      "example 3",
+      0.7310585786417845
+     ]
+    ],
+    "valid": false,
+    "support": 0.3900171960227987,
+    "option_p": null
+   },
+   {
+    "theory": "Flip the grid vertically and then invert the colors of all non-gray cells.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8175744851033899
+     ],
+     [
+      "example 2",
+      0.5621765009445445
+     ],
+     [
+      "example 3",
+      0.90465053768731
+     ]
+    ],
+    "valid": true,
+    "support": 0.7614671745784148,
+    "option_p": {
+     "A": 0.37754066893723087,
+     "B": 0.00015843623598942334,
+     "C": 0.000911051360787472,
+     "D": 0.04742587356442799
+    }
+   },
+   {
+    "theory": "Apply a color inversion to all non-gray cells while keeping gray cells unchanged.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169307463
+     ],
+     [
+      "example 2",
+      0.9525741264881133
+     ],
+     [
+      "example 3",
+      0.9947798743645265
+     ]
+    ],
+    "valid": true,
+    "support": 0.981393772594462,
+    "option_p": {
+     "A": 0.8175744851358387,
+     "B": 0.00033535003189001395,
+     "C": 0.0011695103011364406,
+     "D": 0.3775406689070587
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Apply a color inversion to all non-gray cells while keeping gray cells unchanged.",
+     "Flip the grid vertically and then invert the colors of all non-gray cells."
+    ],
+    "P": {
+     "A": 0.8910535375816596,
+     "B": 0.00010966051330996695,
+     "C": 0.0005190966384747193,
+     "D": 0.10831770526655564
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.8910535375816596,
+   "B": 0.00010966051330996695,
+   "C": 0.0005190966384747193,
+   "D": 0.10831770526655564
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1899,
+   "ct": 75,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 601,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 601,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 599,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 599,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2127,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2127,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

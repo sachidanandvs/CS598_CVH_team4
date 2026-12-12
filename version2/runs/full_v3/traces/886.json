@@ -1,0 +1,520 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.2689414096510108,
+  "A>C": 0.22270014398423357,
+  "A>D": 0.2689414272294874,
+  "B>A": 0.43782349911420193,
+  "B>C": 0.3208212943308302,
+  "B>D": 0.22270013366638422,
+  "C>A": 0.5621765008857981,
+  "C>B": 0.3208212943308302,
+  "C>D": 0.4378234991142018,
+  "D>A": 0.6224593312018546,
+  "D>B": 0.5,
+  "D>C": 0.43782349911420193
+ },
+ "duel_score": {
+  "A": 1.0690618248314385,
+  "B": 1.4457911115647877,
+  "C": 1.6697381784507823,
+  "D": 1.8154088851529915
+ },
+ "ranking": [
+  "D",
+  "C",
+  "B",
+  "A"
+ ],
+ "top_margin": 0.5,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "swap the color of blue cells with the color of the cell directly above them if it exists",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.939913349617279
+     ],
+     [
+      "example 2",
+      0.22270013905308803
+     ],
+     [
+      "example 3",
+      0.022977372424471936
+     ]
+    ],
+    "valid": false,
+    "support": 0.3951969536982796,
+    "option_p": null
+   },
+   {
+    "theory": "replace every blue cell with the color of the cell to its left if it exists, otherwise with the color of the cell above if it exists",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169307403
+     ],
+     [
+      "example 2",
+      0.9770226275818741
+     ],
+     [
+      "example 3",
+      0.18242551492392364
+     ]
+    ],
+    "valid": false,
+    "support": 0.718758486478846,
+    "option_p": null
+   },
+   {
+    "theory": "for each blue cell, if there is a non-blue cell directly above it, change the blue cell's color to that non-blue cell's color",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9890130584219685
+     ],
+     [
+      "example 2",
+      0.22270013891102544
+     ],
+     [
+      "example 3",
+      0.09534946233329958
+     ]
+    ],
+    "valid": false,
+    "support": 0.43568755322209785,
+    "option_p": null
+   },
+   {
+    "theory": "in each column, swap the color of the topmost blue cell with the color of the cell directly above it if it exists",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.14804719997037868
+     ],
+     [
+      "example 2",
+      0.02931223274566014
+     ],
+     [
+      "example 3",
+      0.0066928520599473474
+     ]
+    ],
+    "valid": false,
+    "support": 0.061350761591995394,
+    "option_p": null
+   },
+   {
+    "theory": "swap the color of every blue cell with the color of the cell directly above it if it exists, otherwise leave it unchanged",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9399133496170208
+     ],
+     [
+      "example 2",
+      0.3775406688698537
+     ],
+     [
+      "example 3",
+      0.02931223271790389
+     ]
+    ],
+    "valid": false,
+    "support": 0.44892208373492615,
+    "option_p": null
+   },
+   {
+    "theory": "for each blue cell, replace its color with the color of the cell that is directly above it, if such a cell exists; otherwise, keep the cell's color unchanged",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9241418267695145
+     ],
+     [
+      "example 2",
+      0.18242551493512435
+     ],
+     [
+      "example 3",
+      0.017986211872590443
+     ]
+    ],
+    "valid": false,
+    "support": 0.3748511845257431,
+    "option_p": null
+   },
+   {
+    "theory": "in each column, if the topmost cell is blue, change its color to the color of the cell above it (if it exists), otherwise leave it unchanged",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.06008665041116413
+     ],
+     [
+      "example 2",
+      0.02931223273076726
+     ],
+     [
+      "example 3",
+      0.0031726830723794014
+     ]
+    ],
+    "valid": false,
+    "support": 0.030857188738103596,
+    "option_p": null
+   },
+   {
+    "theory": "for every cell that is blue, if there is a non-blue cell directly above it, change the color of the blue cell to match the color of the cell above it",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9984988180062553
+     ],
+     [
+      "example 2",
+      0.8807970826965215
+     ],
+     [
+      "example 3",
+      0.2689414213809969
+     ]
+    ],
+    "valid": false,
+    "support": 0.7160791073612579,
+    "option_p": null
+   },
+   {
+    "theory": "replace every blue cell with the color of the cell directly above it if it exists, otherwise leave it unchanged",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.989013058421947
+     ],
+     [
+      "example 2",
+      0.3775406688617357
+     ],
+     [
+      "example 3",
+      0.1480471999141757
+     ]
+    ],
+    "valid": false,
+    "support": 0.5048669757326195,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 1,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 115,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2187,
+   "ct": 139,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2387,
+   "ct": 114,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

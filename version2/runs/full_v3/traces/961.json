@@ -1,0 +1,164 @@
+{
+ "family": "generic",
+ "mode": "theories_confident",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "D": 0.0
+ },
+ "ranking": [
+  "D"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the square is rotated 90 degrees from its initial orientation",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.26894142475611926
+     ]
+    ],
+    "valid": false,
+    "support": 0.26894142475611926,
+    "option_p": null
+   },
+   {
+    "theory": "a black dot appears on one of the square's corners",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9947798743921147
+     ]
+    ],
+    "valid": true,
+    "support": 0.9947798743921147,
+    "option_p": {
+     "A": 3.535625493285577e-05,
+     "B": 0.00012339461958230024,
+     "C": 2.144495864087039e-05,
+     "D": 0.9990889486754823
+    }
+   },
+   {
+    "theory": "the square remains in its original orientation",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.029312232782317524
+     ]
+    ],
+    "valid": false,
+    "support": 0.029312232782317524,
+    "option_p": null
+   },
+   {
+    "theory": "the square is rotated 180 degrees from its initial orientation",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.022977372529039936
+     ]
+    ],
+    "valid": false,
+    "support": 0.022977372529039936,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "a black dot appears on one of the square's corners"
+    ],
+    "P": {
+     "A": 9.119730242702448e-08,
+     "B": 1.1253519738057718e-07,
+     "C": 9.119730242702448e-08,
+     "D": 0.9999997050701978
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 9.119730242702448e-08,
+   "B": 1.1253519738057718e-07,
+   "C": 9.119730242702448e-08,
+   "D": 0.9999997050701978
+  },
+  "loop_answer": "D",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 3604,
+   "ct": 58,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2168,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2167,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2163,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2169,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

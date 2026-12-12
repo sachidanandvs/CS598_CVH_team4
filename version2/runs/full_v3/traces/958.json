@@ -1,0 +1,357 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.8519528000888387,
+  "B>A": 0.9706877679766944
+ },
+ "duel_score": {
+  "A": 0.44063251605607207,
+  "B": 0.559367483943928
+ },
+ "ranking": [
+  "B",
+  "A"
+ ],
+ "top_margin": 0.559367483943928,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "The golden ring is accompanied by a small black sphere that has moved away from its original position.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.03732689000236534
+     ]
+    ],
+    "valid": false,
+    "support": 0.03732689000236534,
+    "option_p": null
+   },
+   {
+    "theory": "The golden ring remains in its original position while the black sphere appears in a new location.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.11920291796033987
+     ]
+    ],
+    "valid": false,
+    "support": 0.11920291796033987,
+    "option_p": null
+   },
+   {
+    "theory": "The golden ring is still present and the black sphere is now visible in a different spot, indicating a change in the scene.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.022977372727842477
+     ]
+    ],
+    "valid": false,
+    "support": 0.022977372727842477,
+    "option_p": null
+   },
+   {
+    "theory": "The scene contains both the golden ring and the black sphere, with the black sphere having been displaced from its initial position.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.6791786968780138
+     ]
+    ],
+    "valid": true,
+    "support": 0.6791786968780138,
+    "option_p": {
+     "A": 0.9999921107355553,
+     "B": 0.999941708728135,
+     "C": 0.0031726831182244085,
+     "D": 0.00026119031158129257
+    }
+   },
+   {
+    "theory": "The black sphere is no longer present in the scene.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.07585818102376983
+     ]
+    ],
+    "valid": false,
+    "support": 0.07585818102376983,
+    "option_p": null
+   },
+   {
+    "theory": "The golden ring has moved to a new position while the black sphere remains in its original location.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.00033535003468905777
+     ]
+    ],
+    "valid": false,
+    "support": 0.00033535003468905777,
+    "option_p": null
+   },
+   {
+    "theory": "The scene contains only the golden ring, with no other objects visible.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.07585817658935953
+     ]
+    ],
+    "valid": false,
+    "support": 0.07585817658935953,
+    "option_p": null
+   },
+   {
+    "theory": "The golden ring remains stationary and the black sphere is now located to its right.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.06008665110044874
+     ]
+    ],
+    "valid": false,
+    "support": 0.06008665110044874,
+    "option_p": null
+   },
+   {
+    "theory": "The black sphere is visible and positioned slightly to the right of the golden ring's original spot.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.04742587542639378
+     ]
+    ],
+    "valid": false,
+    "support": 0.04742587542639378,
+    "option_p": null
+   },
+   {
+    "theory": "The golden ring is unchanged in position and the black sphere has moved forward relative to its initial position.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.029312233781672282
+     ]
+    ],
+    "valid": false,
+    "support": 0.029312233781672282,
+    "option_p": null
+   },
+   {
+    "theory": "The golden ring is in place and the black sphere is now in a position that is offset horizontally from the ring.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.11920292038924483
+     ]
+    ],
+    "valid": false,
+    "support": 0.11920292038924483,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "The scene contains both the golden ring and the black sphere, with the black sphere having been displaced from its initial position."
+    ],
+    "P": {
+     "A": 0.4999999138904133,
+     "B": 0.4999999138904133,
+     "C": 1.5915494178771067e-07,
+     "D": 1.3064231662643941e-08
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 3,
+    "valid_new": 0,
+    "survivors": [
+     "The scene contains both the golden ring and the black sphere, with the black sphere having been displaced from its initial position."
+    ],
+    "P": {
+     "A": 0.4999999138904133,
+     "B": 0.4999999138904133,
+     "C": 1.5915494178771067e-07,
+     "D": 1.3064231662643941e-08
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "The scene contains both the golden ring and the black sphere, with the black sphere having been displaced from its initial position."
+    ],
+    "P": {
+     "A": 0.4999999138904133,
+     "B": 0.4999999138904133,
+     "C": 1.5915494178771067e-07,
+     "D": 1.3064231662643941e-08
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.4999999138904133,
+   "B": 0.4999999138904133,
+   "C": 1.5915494178771067e-07,
+   "D": 1.3064231662643941e-08
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 12762,
+   "ct": 97,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5556,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5555,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5562,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5561,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 7343,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 7343,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 7343,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 7343,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 12931,
+   "ct": 74,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5548,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5556,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5551,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 13017,
+   "ct": 89,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5553,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5556,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5557,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 5560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 9127,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 9127,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

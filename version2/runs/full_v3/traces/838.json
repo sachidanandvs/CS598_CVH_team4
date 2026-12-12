@@ -1,0 +1,325 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C",
+  "D"
+ ],
+ "eliminated": {
+  "A": "Fill all enclosed regions with the color of the smallest enclosed region.",
+  "B": "Fill all enclosed regions with the color of the smallest enclosed region."
+ },
+ "duel_p": {
+  "C>D": 0.9820137923408631,
+  "D>C": 0.14804719615221756
+ },
+ "duel_score": {
+  "C": 0.9169832980943227,
+  "D": 0.08301670190567728
+ },
+ "ranking": [
+  "C",
+  "D"
+ ],
+ "top_margin": 0.9169832980943227,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Fill all enclosed regions with the color of the smallest enclosed region.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9770226275863022
+     ],
+     [
+      "example 2",
+      0.9820137881321106
+     ],
+     [
+      "example 3",
+      0.9933071487359496
+     ]
+    ],
+    "valid": true,
+    "support": 0.9841145214847874,
+    "option_p": {
+     "A": 0.0009110513601481089,
+     "B": 0.03732688958173223,
+     "C": 0.8519528002284291,
+     "D": 0.924141826815871
+    }
+   },
+   {
+    "theory": "Connect all cells of the same color that are adjacent vertically or horizontally to form a single connected region.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.970687767290816
+     ],
+     [
+      "example 2",
+      0.2689414214369364
+     ],
+     [
+      "example 3",
+      0.9959298622163324
+     ]
+    ],
+    "valid": false,
+    "support": 0.7451863503146949,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored region, expand it to fill all cells that are orthogonally adjacent to it, regardless of color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9959298622163297
+     ],
+     [
+      "example 2",
+      0.993307148735441
+     ],
+     [
+      "example 3",
+      0.9984988180063042
+     ]
+    ],
+    "valid": true,
+    "support": 0.9959119429860249,
+    "option_p": {
+     "A": 0.0019267342976957012,
+     "B": 0.1192029176852317,
+     "C": 0.9525741265496955,
+     "D": 0.9859363735849441
+    }
+   },
+   {
+    "theory": "Invert the colors of all cells that are part of a connected region with at least one colored cell.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9241418267770063
+     ],
+     [
+      "example 2",
+      0.5000000000496926
+     ],
+     [
+      "example 3",
+      0.7772998611969966
+     ]
+    ],
+    "valid": true,
+    "support": 0.7338138960078985,
+    "option_p": {
+     "A": 0.0015011819970756068,
+     "B": 0.04742587373683756,
+     "C": 0.7772998617369814,
+     "D": 0.9399133496800396
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "For each colored region, expand it to fill all cells that are orthogonally adjacent to it, regardless of color.",
+     "Fill all enclosed regions with the color of the smallest enclosed region.",
+     "Invert the colors of all cells that are part of a connected region with at least one colored cell."
+    ],
+    "P": {
+     "A": 4.082724047272274e-05,
+     "B": 0.001912627952826163,
+     "C": 0.25908649971266445,
+     "D": 0.7389600450940368
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 4.082724047272274e-05,
+   "B": 0.001912627952826163,
+   "C": 0.25908649971266445,
+   "D": 0.7389600450940368
+  },
+  "loop_answer": "D",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1863,
+   "ct": 90,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 633,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 597,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 640,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 604,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 645,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 609,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 641,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 605,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2155,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2155,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2155,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2155,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2143,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2143,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2143,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2143,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2151,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2151,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2151,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2151,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2452,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

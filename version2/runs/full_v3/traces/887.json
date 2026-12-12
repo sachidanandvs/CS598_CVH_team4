@@ -1,0 +1,248 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B"
+ ],
+ "eliminated": {
+  "A": "Move the topmost blue cell one row down and one column left.",
+  "C": "Move the topmost blue cell one row down and one column left.",
+  "D": "Move the topmost blue cell one row down and one column left."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "B": 0.0
+ },
+ "ranking": [
+  "B"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Shift the entire blue region one cell to the left.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.037326889491104645
+     ],
+     [
+      "example 2",
+      0.7772998611889016
+     ],
+     [
+      "example 3",
+      0.8175744850907047
+     ]
+    ],
+    "valid": false,
+    "support": 0.544067078590237,
+    "option_p": null
+   },
+   {
+    "theory": "Move the topmost blue cell one row down and one column left.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.437823499169018
+     ],
+     [
+      "example 2",
+      0.7310585786580455
+     ],
+     [
+      "example 3",
+      0.6791786927024176
+     ]
+    ],
+    "valid": true,
+    "support": 0.6160202568431604,
+    "option_p": {
+     "A": 0.04742587358836296,
+     "B": 0.9914225147529367,
+     "C": 0.0031726830707944653,
+     "D": 0.0015011819949293775
+    }
+   },
+   {
+    "theory": "Translate the blue shape by (-1, -1) relative to its top-left corner.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0031726830695081613
+     ],
+     [
+      "example 2",
+      0.029312232714388358
+     ],
+     [
+      "example 3",
+      0.014063626424706873
+     ]
+    ],
+    "valid": false,
+    "support": 0.01551618073620113,
+    "option_p": null
+   },
+   {
+    "theory": "Slide the blue pattern one cell diagonally down-left.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.003172683069705081
+     ],
+     [
+      "example 2",
+      0.5000000000224729
+     ],
+     [
+      "example 3",
+      0.02297737242199813
+     ]
+    ],
+    "valid": false,
+    "support": 0.17538335183805873,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Move the topmost blue cell one row down and one column left."
+    ],
+    "P": {
+     "A": 0.0004305396286305162,
+     "B": 0.9995289357241545,
+     "C": 2.752347935972463e-05,
+     "D": 1.3001167855211926e-05
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.0004305396286305162,
+   "B": 0.9995289357241545,
+   "C": 2.752347935972463e-05,
+   "D": 1.3001167855211926e-05
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1539,
+   "ct": 65,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 523,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 523,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 523,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 526,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 526,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 526,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 530,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 530,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 530,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 523,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 523,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 523,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1748,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1748,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1748,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1748,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

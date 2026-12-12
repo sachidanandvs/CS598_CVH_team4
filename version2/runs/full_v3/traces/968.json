@@ -1,0 +1,382 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "C>D": 2.753570325857772e-05,
+  "D>C": 0.5621765008857981
+ },
+ "duel_score": {
+  "C": 0.21892551740873029,
+  "D": 0.7810744825912698
+ },
+ "ranking": [
+  "D",
+  "C"
+ ],
+ "top_margin": 0.7810744825912698,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the hexagon is shifted significantly to the left and significantly downward",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9947798743878442
+     ]
+    ],
+    "valid": true,
+    "support": 0.9947798743878442,
+    "option_p": {
+     "A": 1.1861120010549403e-08,
+     "B": 2.5109990926693505e-08,
+     "C": 3.0590233631779534e-07,
+     "D": 2.260325106231699e-06
+    }
+   },
+   {
+    "theory": "the hexagon is smaller in size compared to the original",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      1.444980209555864e-07
+     ]
+    ],
+    "valid": false,
+    "support": 1.444980209555864e-07,
+    "option_p": null
+   },
+   {
+    "theory": "the hexagon is rotated relative to its original orientation",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      2.2603251061898874e-06
+     ]
+    ],
+    "valid": false,
+    "support": 2.2603251061898874e-06,
+    "option_p": null
+   },
+   {
+    "theory": "the black dot (origin) is no longer at the center of the hexagon",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9770226275956265
+     ]
+    ],
+    "valid": true,
+    "support": 0.9770226275956265,
+    "option_p": {
+     "A": 1.3007123813632894e-05,
+     "B": 2.7535687821559877e-05,
+     "C": 0.00857748526679553,
+     "D": 0.9999785550413687
+    }
+   },
+   {
+    "theory": "the hexagon is shifted significantly to the left",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.006692851408809578
+     ]
+    ],
+    "valid": false,
+    "support": 0.006692851408809578,
+    "option_p": null
+   },
+   {
+    "theory": "the hexagon is shifted significantly downward",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.00026119031009657517
+     ]
+    ],
+    "valid": false,
+    "support": 0.00026119031009657517,
+    "option_p": null
+   },
+   {
+    "theory": "the hexagon's orientation remains unchanged",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9990889486422586
+     ]
+    ],
+    "valid": true,
+    "support": 0.9990889486422586,
+    "option_p": {
+     "A": 0.9990889486418034,
+     "B": 0.962673114973423,
+     "C": 0.9999038976079218,
+     "D": 0.9998415637641247
+    }
+   },
+   {
+    "theory": "the black dot is no longer at the center of the hexagon",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.09534946236709822
+     ]
+    ],
+    "valid": false,
+    "support": 0.09534946236709822,
+    "option_p": null
+   },
+   {
+    "theory": "the hexagon is rotated 90 degrees clockwise",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      1.0677029972804678e-06
+     ]
+    ],
+    "valid": false,
+    "support": 1.0677029972804678e-06,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "the hexagon is shifted significantly to the left and significantly downward",
+     "the black dot (origin) is no longer at the center of the hexagon"
+    ],
+    "P": {
+     "A": 0.1305455019528642,
+     "B": 0.1305455019528642,
+     "C": 0.13054591060828252,
+     "D": 0.608363085485989
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 3,
+    "valid_new": 1,
+    "survivors": [
+     "the hexagon's orientation remains unchanged",
+     "the hexagon is shifted significantly to the left and significantly downward",
+     "the black dot (origin) is no longer at the center of the hexagon"
+    ],
+    "P": {
+     "A": 0.10701332201532143,
+     "B": 0.08564082165687245,
+     "C": 0.2846922120950266,
+     "D": 0.5226536442327795
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 2,
+    "valid_new": 0,
+    "survivors": [
+     "the hexagon's orientation remains unchanged",
+     "the hexagon is shifted significantly to the left and significantly downward",
+     "the black dot (origin) is no longer at the center of the hexagon"
+    ],
+    "P": {
+     "A": 0.10701332201532143,
+     "B": 0.08564082165687245,
+     "C": 0.2846922120950266,
+     "D": 0.5226536442327795
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.10701332201532143,
+   "B": 0.08564082165687245,
+   "C": 0.2846922120950266,
+   "D": 0.5226536442327795
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1789,
+   "ct": 64,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 353,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 352,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 351,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 357,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1924,
+   "ct": 54,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 350,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1999,
+   "ct": 61,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 354,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 351,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1042,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1042,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

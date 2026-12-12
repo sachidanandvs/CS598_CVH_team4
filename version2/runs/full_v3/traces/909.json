@@ -1,0 +1,757 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.8175744739711883,
+  "A>C": 0.4378234991142019,
+  "A>D": 0.2689414155105029,
+  "B>A": 0.037326883863690125,
+  "B>C": 0.03732688975366456,
+  "B>D": 0.037326883462100995,
+  "C>A": 0.1480471923932738,
+  "C>B": 0.1480471923932738,
+  "C>D": 0.1192029110704336,
+  "D>A": 0.07585817218654306,
+  "D>B": 0.4378234991142019,
+  "D>C": 0.4378234991142019
+ },
+ "duel_score": {
+  "A": 2.1315535700761927,
+  "B": 0.8542677458003959,
+  "C": 1.2511617039374565,
+  "D": 1.7630169801859545
+ },
+ "ranking": [
+  "A",
+  "D",
+  "C",
+  "B"
+ ],
+ "top_margin": 0.5965416216619799,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Replace each shaded cell with a color based on its column: leftmost 3 columns become pink, middle 3 columns become green, rightmost 3 columns become blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999921107355348
+     ],
+     [
+      "example 2",
+      1.670142980912686e-05
+     ],
+     [
+      "example 3",
+      5.8291272497112875e-05
+     ],
+     [
+      "example 4",
+      2.9023119850062264e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.25001750143745655,
+    "option_p": null
+   },
+   {
+    "theory": "Divide the grid into three vertical strips; color the left strip red, the middle strip blue, and the right strip yellow.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      3.927863407303973e-07
+     ],
+     [
+      "example 2",
+      0.9968273169336804
+     ],
+     [
+      "example 3",
+      2.3823696678944966e-07
+     ],
+     [
+      "example 4",
+      6.144177531531682e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.24920852303362986,
+    "option_p": null
+   },
+   {
+    "theory": "Color each cell based on its column index: columns 0-2 become pink, columns 3-5 become green, columns 6-8 become blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9996646499684486
+     ],
+     [
+      "example 2",
+      2.3823696679071007e-07
+     ],
+     [
+      "example 3",
+      3.059023363208159e-07
+     ],
+     [
+      "example 4",
+      4.139937547353923e-08
+     ]
+    ],
+    "valid": false,
+    "support": 0.2499163088767818,
+    "option_p": null
+   },
+   {
+    "theory": "Assign colors to columns in order: first 3 columns are pink, next 3 are green, last 3 are blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169340749
+     ],
+     [
+      "example 2",
+      4.785094494685548e-06
+     ],
+     [
+      "example 3",
+      2.902311985096159e-06
+     ],
+     [
+      "example 4",
+      1.3709578605253911e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.2492090938246038,
+    "option_p": null
+   },
+   {
+    "theory": "Color each cell based on the number of shaded cells in its row: if the row has 0 shaded cells, color it yellow; if 1, color it pink; if 2 or more, color it green.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9046505248495299
+     ],
+     [
+      "example 2",
+      1.7603430034512618e-06
+     ],
+     [
+      "example 3",
+      0.9997388096588226
+     ],
+     [
+      "example 4",
+      9.610239214146329e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.47612179931087434,
+    "option_p": null
+   },
+   {
+    "theory": "Divide the grid into three vertical strips of equal width; color the left strip pink, the middle strip green, and the right strip blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9998415637641077
+     ],
+     [
+      "example 2",
+      2.382369667905329e-07
+     ],
+     [
+      "example 3",
+      1.0677029972909725e-06
+     ],
+     [
+      "example 4",
+      4.7850944946502315e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.2499619136996416,
+    "option_p": null
+   },
+   {
+    "theory": "Color each cell based on its row: row 0 becomes pink, row 1 becomes green, row 2 becomes blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9990889486418129
+     ],
+     [
+      "example 2",
+      2.5109990926746137e-08
+     ],
+     [
+      "example 3",
+      1.855391460706182e-07
+     ],
+     [
+      "example 4",
+      1.4449802095432438e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.2497723259472427,
+    "option_p": null
+   },
+   {
+    "theory": "Color each cell based on its column: even-indexed columns become pink, odd-indexed columns become green, and the rightmost column becomes blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.4378234996227301
+     ],
+     [
+      "example 2",
+      2.510999092675242e-08
+     ],
+     [
+      "example 3",
+      1.0677029973067997e-06
+     ],
+     [
+      "example 4",
+      3.059023363187245e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.10945622458451366,
+    "option_p": null
+   },
+   {
+    "theory": "Color each cell based on the number of shaded cells in its row: 0 shaded \u2192 yellow, 1 shaded \u2192 pink, 2+ shaded \u2192 green.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9046505306393476
+     ],
+     [
+      "example 2",
+      1.1253517546917918e-07
+     ],
+     [
+      "example 3",
+      0.9999038975964185
+     ],
+     [
+      "example 4",
+      3.535625493330246e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.47614747425646875,
+    "option_p": null
+   },
+   {
+    "theory": "Color each cell based on the number of shaded cells in its column: 0 shaded \u2192 yellow, 1 shaded \u2192 pink, 2+ shaded \u2192 green.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9399133527985416
+     ],
+     [
+      "example 2",
+      2.3823696679022134e-07
+     ],
+     [
+      "example 3",
+      0.9998766054544032
+     ],
+     [
+      "example 4",
+      5.8291272508347554e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.48496212194060495,
+    "option_p": null
+   },
+   {
+    "theory": "Color each cell based on the total number of shaded cells in the grid: if less than 5, color it pink; if 5 or more, color it green.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.04742587574278376
+     ],
+     [
+      "example 2",
+      7.194132978522085e-09
+     ],
+     [
+      "example 3",
+      0.006692851164209342
+     ],
+     [
+      "example 4",
+      4.1399375473705164e-08
+     ]
+    ],
+    "valid": false,
+    "support": 0.013529693875125388,
+    "option_p": null
+   },
+   {
+    "theory": "Color each cell based on its row and column parity: if row and column indices are both even, color it pink; if both odd, color it green; otherwise, color it blue.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9820137863804679
+     ],
+     [
+      "example 2",
+      5.043476486789912e-07
+     ],
+     [
+      "example 3",
+      6.475945665795093e-07
+     ],
+     [
+      "example 4",
+      3.059023363129948e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.24550381105625485,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1299,
+   "ct": 131,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 367,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 367,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 367,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 367,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 357,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 357,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 357,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 357,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1551,
+   "ct": 141,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 377,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 377,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 377,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 377,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 360,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 360,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 360,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 360,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 358,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 362,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 362,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 362,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 362,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1773,
+   "ct": 150,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 365,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 367,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 367,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 367,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 367,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 370,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 370,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 370,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 370,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1564,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

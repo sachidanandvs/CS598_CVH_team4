@@ -1,0 +1,517 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.2689414213699951,
+  "A>C": 0.11920292671569667,
+  "A>D": 0.04742587082142043,
+  "B>A": 0.22270014398423357,
+  "B>C": 0.14804719615221756,
+  "B>D": 0.18242551491653522,
+  "C>A": 0.6224593312018546,
+  "C>B": 0.43782349911420193,
+  "C>D": 0.3208213008246071,
+  "D>A": 0.679178686187839,
+  "D>B": 0.320821300824607,
+  "D>C": 0.14804720179063335
+ },
+ "duel_score": {
+  "A": 0.9556160287665925,
+  "B": 1.262793316872091,
+  "C": 1.9829034032410577,
+  "D": 1.7986872511202585
+ },
+ "ranking": [
+  "C",
+  "D",
+  "B",
+  "A"
+ ],
+ "top_margin": 0.5863870495169868,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Fill all cells that are connected to the border with green, and fill the remaining enclosed region with red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.22270013899841679
+     ],
+     [
+      "example 2",
+      1.0129987357477439e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.11135513449288713,
+    "option_p": null
+   },
+   {
+    "theory": "Replace every cell that is adjacent to a border cell with green; fill the rest with red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.2689414215868923
+     ],
+     [
+      "example 2",
+      1.0677029973138703e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.1344712446449448,
+    "option_p": null
+   },
+   {
+    "theory": "Color all cells that can reach the edge of the grid with green; color the rest red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.07585817337790435
+     ],
+     [
+      "example 2",
+      3.059023363233204e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.037929239640120335,
+    "option_p": null
+   },
+   {
+    "theory": "Make the outermost layer of cells green, and color the inner region red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.26894142150449823
+     ],
+     [
+      "example 2",
+      2.3823696679193785e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.1344708298707325,
+    "option_p": null
+   },
+   {
+    "theory": "Fill all cells that are connected to the border with red, and fill the remaining enclosed region with green.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.000709670305589315
+     ],
+     [
+      "example 2",
+      1.0129987357589686e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.0003599001464734523,
+    "option_p": null
+   },
+   {
+    "theory": "Color the largest connected region red, and color everything else green.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.07585817324799221
+     ],
+     [
+      "example 2",
+      0.0031726830696703254
+     ]
+    ],
+    "valid": false,
+    "support": 0.039515428158831266,
+    "option_p": null
+   },
+   {
+    "theory": "Make the entire grid red, then fill the largest enclosed region with green.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      4.5397852419147284e-05
+     ],
+     [
+      "example 2",
+      2.3823696679255097e-07
+     ]
+    ],
+    "valid": false,
+    "support": 2.2818044692969917e-05,
+    "option_p": null
+   },
+   {
+    "theory": "Replace every cell that is adjacent to a border cell with red; fill the rest with green.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.07585817333411106
+     ],
+     [
+      "example 2",
+      3.7266388398871315e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.037930949986475476,
+    "option_p": null
+   },
+   {
+    "theory": "Fill all cells that are connected to the border with red, and fill the remaining enclosed region with blue.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.7310585787261151
+     ],
+     [
+      "example 2",
+      0.00857748526398781
+     ]
+    ],
+    "valid": false,
+    "support": 0.3698180319950515,
+    "option_p": null
+   },
+   {
+    "theory": "Make the entire grid red, then fill the largest enclosed region with blue.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.037326889506199536
+     ],
+     [
+      "example 2",
+      1.012998735758362e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.01866850974677856,
+    "option_p": null
+   },
+   {
+    "theory": "Color the largest connected region red, and color everything else blue.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.00043055709288404435
+     ],
+     [
+      "example 2",
+      0.9046505376766691
+     ]
+    ],
+    "valid": false,
+    "support": 0.4525405473847766,
+    "option_p": null
+   },
+   {
+    "theory": "Replace every cell that is adjacent to a border cell with red; fill the rest with blue.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0031726830745836734
+     ],
+     [
+      "example 2",
+      0.02931223274518143
+     ]
+    ],
+    "valid": false,
+    "support": 0.016242457909882553,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1347,
+   "ct": 86,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1538,
+   "ct": 73,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1682,
+   "ct": 79,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

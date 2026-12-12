@@ -1,0 +1,558 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A"
+ ],
+ "eliminated": {
+  "B": "Replace every red cell with a red horizontal bar spanning the entire row and a red vertical bar spanning the entire column of that cell.",
+  "C": "Replace every red cell with a red horizontal bar spanning the entire row and a red vertical bar spanning the entire column of that cell.",
+  "D": "Replace every red cell with a red horizontal bar spanning the entire row and a red vertical bar spanning the entire column of that cell."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "A": 0.0
+ },
+ "ranking": [
+  "A"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Extend the red cell horizontally to form a full row in its respective column, and vertically to form a full column in its respective row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.26894142141356797
+     ],
+     [
+      "example 2",
+      0.7772998612057762
+     ],
+     [
+      "example 3",
+      0.5621765009409049
+     ],
+     [
+      "example 4",
+      0.222700138891085
+     ]
+    ],
+    "valid": false,
+    "support": 0.4577794806128335,
+    "option_p": null
+   },
+   {
+    "theory": "For each red cell, fill the entire row and column containing it with red, but only if the row or column is otherwise empty.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.03732688950464488
+     ],
+     [
+      "example 2",
+      0.1192029173604581
+     ],
+     [
+      "example 3",
+      0.06008665041332772
+     ],
+     [
+      "example 4",
+      0.18242551502916415
+     ]
+    ],
+    "valid": false,
+    "support": 0.09976049307689872,
+    "option_p": null
+   },
+   {
+    "theory": "Add a red horizontal bar spanning the entire width of the grid at the level of the red cell's row, and a red vertical bar spanning the entire height of the grid at the level of the red cell's column.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.095349462380307
+     ],
+     [
+      "example 2",
+      0.5621765009614522
+     ],
+     [
+      "example 3",
+      0.32082130739112685
+     ],
+     [
+      "example 4",
+      0.6224593313126375
+     ]
+    ],
+    "valid": false,
+    "support": 0.4002016505113809,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the red cell with a red rectangle that covers the entire row and column it occupies, but only if no other red cells are present in that row or column.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.014063626457542548
+     ],
+     [
+      "example 2",
+      0.060086650506432505
+     ],
+     [
+      "example 3",
+      0.0040701377950511
+     ],
+     [
+      "example 4",
+      0.022977372474491616
+     ]
+    ],
+    "valid": false,
+    "support": 0.025299446808379443,
+    "option_p": null
+   },
+   {
+    "theory": "For each red cell, extend its color to fill the entire row and the entire column it occupies, regardless of other cells.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.37754066884297455
+     ],
+     [
+      "example 2",
+      0.962673110517995
+     ],
+     [
+      "example 3",
+      0.7772998612004328
+     ],
+     [
+      "example 4",
+      0.777299861203242
+     ]
+    ],
+    "valid": true,
+    "support": 0.723703375441161,
+    "option_p": null
+   },
+   {
+    "theory": "Replace every red cell with a red horizontal bar spanning the entire row and a red vertical bar spanning the entire column of that cell.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.6224593312685058
+     ],
+     [
+      "example 2",
+      0.991422514745235
+     ],
+     [
+      "example 3",
+      0.9046505376911155
+     ],
+     [
+      "example 4",
+      0.9706877672930859
+     ]
+    ],
+    "valid": true,
+    "support": 0.8723050377494855,
+    "option_p": {
+     "A": 0.3775406691422159,
+     "B": 7.484626298454421e-05,
+     "C": 0.006692851282906843,
+     "D": 0.00012339461939094067
+    }
+   },
+   {
+    "theory": "For each red cell, color all cells in its row and all cells in its column red, even if they were previously green.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8807970826826471
+     ],
+     [
+      "example 2",
+      0.9975273770570795
+     ],
+     [
+      "example 3",
+      0.9770226275832575
+     ],
+     [
+      "example 4",
+      0.9770226275835548
+     ]
+    ],
+    "valid": true,
+    "support": 0.9580924287266348,
+    "option_p": {
+     "A": 0.5000000004668066,
+     "B": 0.0003353500316636165,
+     "C": 0.029312232790176466,
+     "D": 0.0005527785529080563
+    }
+   },
+   {
+    "theory": "Fill the entire row and entire column of each red cell with red, overwriting any existing colors.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.731058578641142
+     ],
+     [
+      "example 2",
+      0.880797082675534
+     ],
+     [
+      "example 3",
+      0.9241418267737762
+     ],
+     [
+      "example 4",
+      0.9241418267743619
+     ]
+    ],
+    "valid": true,
+    "support": 0.8650348287162035,
+    "option_p": {
+     "A": 0.4378234993709707,
+     "B": 0.0004305570927045394,
+     "C": 0.02931223278181926,
+     "D": 0.002472622945054285
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "For each red cell, color all cells in its row and all cells in its column red, even if they were previously green.",
+     "Replace every red cell with a red horizontal bar spanning the entire row and a red vertical bar spanning the entire column of that cell.",
+     "Fill the entire row and entire column of each red cell with red, overwriting any existing colors."
+    ],
+    "P": {
+     "A": 0.972295059221689,
+     "B": 0.0003354995080149249,
+     "C": 0.026235447648676115,
+     "D": 0.0011339936216199803
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.972295059221689,
+   "B": 0.0003354995080149249,
+   "C": 0.026235447648676115,
+   "D": 0.0011339936216199803
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 2595,
+   "ct": 142,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 700,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 689,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2858,
+   "ct": 108,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2888,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2888,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2888,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2888,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2888,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2888,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2888,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2888,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2882,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2882,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2882,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2882,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

@@ -1,0 +1,571 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "G"
+ ],
+ "eliminated": {
+  "C": "a person flying a kite",
+  "D": "a person flying a kite",
+  "E": "a person flying a kite",
+  "F": "a person flying a kite",
+  "H": "a person flying a kite"
+ },
+ "duel_p": {
+  "A>B": 0.9997965730283436,
+  "A>G": 0.99999998813888,
+  "B>A": 0.9990889488630317,
+  "B>G": 0.9999999530884011,
+  "G>A": 0.0009110513073049657,
+  "G>B": 0.0005527787596391718
+ },
+ "duel_score": {
+  "A": 1.4998982804984435,
+  "B": 1.499369775081725,
+  "G": 0.0007319444198314873
+ },
+ "ranking": [
+  "A",
+  "B",
+  "G"
+ ],
+ "top_margin": 0.500353812082656,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a person flying a kite",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9992903302697608
+     ],
+     [
+      "example 2",
+      0.9399134751510667
+     ],
+     [
+      "example 3",
+      0.9995694431134275
+     ],
+     [
+      "example 4",
+      0.9999785550614406
+     ],
+     [
+      "example 5",
+      0.9999646437443951
+     ],
+     [
+      "example 6",
+      0.999978555063056
+     ]
+    ],
+    "valid": true,
+    "support": 0.999756305450416,
+    "option_p": {
+     "A": 0.999891103173725,
+     "B": 0.9990889495126712,
+     "C": 0.06008679565251116,
+     "D": 9.610238975734244e-05,
+     "E": 3.7266387106313513e-06,
+     "F": 0.00013982203301163225,
+     "G": 0.9820138016281194,
+     "H": 0.00012339451539524973
+    }
+   },
+   {
+    "theory": "a person holding a kite string",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9988304907899641
+     ],
+     [
+      "example 2",
+      0.9933071659263745
+     ],
+     [
+      "example 3",
+      0.8807971346973451
+     ],
+     [
+      "example 4",
+      0.995929866894046
+     ],
+     [
+      "example 5",
+      0.9998766054880923
+     ],
+     [
+      "example 6",
+      0.9999546021502184
+     ]
+    ],
+    "valid": true,
+    "support": 0.997579746249739,
+    "option_p": {
+     "A": 0.9975273783580287,
+     "B": 0.9706877928831334,
+     "C": 0.32082190209822725,
+     "D": 0.0003353503753468954,
+     "E": 0.005220135529555045,
+     "F": 0.005220137023640277,
+     "G": 0.9706878040732055,
+     "H": 0.0028009415105645116
+    }
+   },
+   {
+    "theory": "a person launching a kite",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.999088949695299
+     ],
+     [
+      "example 2",
+      0.9820138179966312
+     ],
+     [
+      "example 3",
+      0.9984988182470167
+     ],
+     [
+      "example 4",
+      0.9914225198391823
+     ],
+     [
+      "example 5",
+      0.9399133968435237
+     ],
+     [
+      "example 6",
+      0.9997388097114824
+     ]
+    ],
+    "valid": true,
+    "support": 0.9941525830979223,
+    "option_p": null
+   },
+   {
+    "theory": "a person controlling a kite",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9990889497147648
+     ],
+     [
+      "example 2",
+      0.9964064036418907
+     ],
+     [
+      "example 3",
+      0.9990889490393825
+     ],
+     [
+      "example 4",
+      0.9999038976020436
+     ],
+     [
+      "example 5",
+      0.9999546021467182
+     ],
+     [
+      "example 6",
+      0.9999810748544201
+     ]
+    ],
+    "valid": true,
+    "support": 0.9996034946714658,
+    "option_p": {
+     "A": 0.9998415638973508,
+     "B": 0.999933947906018,
+     "C": 0.2689417997471913,
+     "D": 0.0019267366843345182,
+     "E": 0.00048785700588386204,
+     "F": 0.017986240235563663,
+     "G": 0.9890130692935107,
+     "H": 0.005911091400602725
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "a person flying a kite",
+     "a person controlling a kite",
+     "a person holding a kite string"
+    ],
+    "P": {
+     "A": 0.7100395704422462,
+     "B": 0.26268997034724334,
+     "C": 0.0003421388313651193,
+     "D": 2.787782958412157e-07,
+     "E": 3.707685678829073e-06,
+     "F": 4.072450574742197e-06,
+     "G": 0.02691815870691326,
+     "H": 2.102757682590187e-06
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.7100395704422462,
+   "B": 0.26268997034724334,
+   "C": 0.0003421388313651193,
+   "D": 2.787782958412157e-07,
+   "E": 3.707685678829073e-06,
+   "F": 4.072450574742197e-06,
+   "G": 0.02691815870691326,
+   "H": 2.102757682590187e-06
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1364,
+   "ct": 36,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 156,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 132,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 576,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 218,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 212,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 157,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 107,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 133,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 577,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 219,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 213,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 156,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 132,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 576,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 218,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 212,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 156,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 132,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 576,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 218,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 212,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 188,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 132,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 261,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 274,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 201,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1028,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 188,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 132,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 261,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 274,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 108,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 201,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1028,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 189,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 133,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 262,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 275,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 109,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 202,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1029,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1669,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2762,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2762,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2775,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2775,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1669,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

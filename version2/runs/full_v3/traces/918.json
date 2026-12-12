@@ -1,0 +1,757 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.029312227359491745,
+  "A>C": 0.022977367735630878,
+  "A>D": 0.008577483940613433,
+  "B>A": 0.9046505402422644,
+  "B>C": 0.11920292671569664,
+  "B>D": 0.07585817427579646,
+  "C>A": 0.8807970779778825,
+  "C>B": 0.09534946618445304,
+  "C>D": 0.11920293453832884,
+  "D>A": 0.9046505440982948,
+  "D>B": 0.06008665101556925,
+  "D>C": 0.22270012850745968
+ },
+ "duel_score": {
+  "A": 0.1853844583586471,
+  "B": 1.9574816483371218,
+  "C": 1.8652345278709386,
+  "D": 1.9918993654332926
+ },
+ "ranking": [
+  "D",
+  "B",
+  "C",
+  "A"
+ ],
+ "top_margin": 0.49211423836988644,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Take the most frequent color in the input grid and use it as the background color for the output grid, then place the second most frequent color in a 3x3 grid centered at the position of the most frequent color's centroid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0019267343017900672
+     ],
+     [
+      "example 2",
+      0.0003353500316047336
+     ],
+     [
+      "example 3",
+      0.0024726235370521226
+     ],
+     [
+      "example 4",
+      0.0031726834561018155
+     ]
+    ],
+    "valid": false,
+    "support": 0.001976847831637185,
+    "option_p": null
+   },
+   {
+    "theory": "For each distinct color in the input, count its occurrences; the color with the highest count becomes the background, and the color with the second highest count forms a 3x3 grid in the output, centered on the position of the most frequent color's center of mass.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0031726830825119096
+     ],
+     [
+      "example 2",
+      0.002472622949899777
+     ],
+     [
+      "example 3",
+      0.006692852064027652
+     ],
+     [
+      "example 4",
+      0.004070137791714413
+     ]
+    ],
+    "valid": false,
+    "support": 0.004102073972038438,
+    "option_p": null
+   },
+   {
+    "theory": "Identify the color that appears most frequently in the input; in the output, this color forms a 3x3 grid centered at the centroid of the most frequent color's region, with the background being the second most frequent color.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.02297736978051798
+     ],
+     [
+      "example 2",
+      0.017986211930947175
+     ],
+     [
+      "example 3",
+      0.010986942875037022
+     ],
+     [
+      "example 4",
+      0.047425878619263916
+     ]
+    ],
+    "valid": false,
+    "support": 0.024844100801441525,
+    "option_p": null
+   },
+   {
+    "theory": "The output is a 3x3 grid where the center cell is the most frequent color from the input, and the surrounding 8 cells are the second most frequent color, with the background being the third most frequent color if it exists.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0019267342993156548
+     ],
+     [
+      "example 2",
+      0.003172683075179122
+     ],
+     [
+      "example 3",
+      0.0024726229478221496
+     ],
+     [
+      "example 4",
+      0.0009110513599853739
+     ]
+    ],
+    "valid": false,
+    "support": 0.002120772920575575,
+    "option_p": null
+   },
+   {
+    "theory": "Take the color that appears most frequently in the entire input grid and use it as the background color in the output grid. Then, place the second most frequent color in a 3x3 grid centered at the position that corresponds to the centroid of the largest contiguous region of the most frequent color.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.014063627799285668
+     ],
+     [
+      "example 2",
+      0.0011695104405115278
+     ],
+     [
+      "example 3",
+      0.008577485069558466
+     ],
+     [
+      "example 4",
+      0.029312231175506707
+     ]
+    ],
+    "valid": false,
+    "support": 0.013280713621215592,
+    "option_p": null
+   },
+   {
+    "theory": "In the output, use the most frequent color as the background, and form a 3x3 grid with the second most frequent color, positioned such that the center of this 3x3 grid aligns with the center of the largest connected component of the most frequent color in the input.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.037326885110639495
+     ],
+     [
+      "example 2",
+      0.022977372451155675
+     ],
+     [
+      "example 3",
+      0.037326884203360625
+     ],
+     [
+      "example 4",
+      0.037326885122197
+     ]
+    ],
+    "valid": false,
+    "support": 0.033739506721838196,
+    "option_p": null
+   },
+   {
+    "theory": "The output grid is a 3x3 grid where the center cell is the color that appears most frequently in the input, and the surrounding 8 cells are the second most frequent color, with the background being the third most frequent color if it exists.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.008577486299435454
+     ],
+     [
+      "example 2",
+      0.01406362645812916
+     ],
+     [
+      "example 3",
+      0.010986940258583778
+     ],
+     [
+      "example 4",
+      0.004070137790863364
+     ]
+    ],
+    "valid": false,
+    "support": 0.009424547701752939,
+    "option_p": null
+   },
+   {
+    "theory": "Use the most frequent color as the background, and place the second most frequent color in a 3x3 block centered on the centroid of the most frequent color's largest region.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.022977372451083528
+     ],
+     [
+      "example 2",
+      0.03732688952480705
+     ],
+     [
+      "example 3",
+      0.04742587307667722
+     ],
+     [
+      "example 4",
+      0.0373268895534283
+     ]
+    ],
+    "valid": false,
+    "support": 0.03626425615149902,
+    "option_p": null
+   },
+   {
+    "theory": "The output is a 3x3 grid where the center cell is the color that appears most frequently in the input, and the surrounding 8 cells are the second most frequent color.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.006692851273102974
+     ],
+     [
+      "example 2",
+      0.006692851275052638
+     ],
+     [
+      "example 3",
+      0.0066928520562505416
+     ],
+     [
+      "example 4",
+      0.005220125638642877
+     ]
+    ],
+    "valid": false,
+    "support": 0.006324670060762257,
+    "option_p": null
+   },
+   {
+    "theory": "Take the most frequent color in the input and use it as the background of the output; place the second most frequent color in a 3x3 grid centered on the centroid of the most frequent color's region.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.014063626460478436
+     ],
+     [
+      "example 2",
+      0.0019267345273524955
+     ],
+     [
+      "example 3",
+      0.008577486276815828
+     ],
+     [
+      "example 4",
+      0.01798621191261029
+     ]
+    ],
+    "valid": false,
+    "support": 0.010638514794314262,
+    "option_p": null
+   },
+   {
+    "theory": "Identify the color with the highest frequency in the input; in the output, this color forms the background, and the second most frequent color forms a 3x3 grid centered at the centroid of the most frequent color's largest region.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.029312229345041456
+     ],
+     [
+      "example 2",
+      0.008577486288653376
+     ],
+     [
+      "example 3",
+      0.029312232601241165
+     ],
+     [
+      "example 4",
+      0.06008664967927139
+     ]
+    ],
+    "valid": false,
+    "support": 0.031822149478551845,
+    "option_p": null
+   },
+   {
+    "theory": "For the output, use the most frequent color as the background and place the second most frequent color in a 3x3 grid centered at the position of the most frequent color's center of mass.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.004070137796607074
+     ],
+     [
+      "example 2",
+      0.008577485266685189
+     ],
+     [
+      "example 3",
+      0.010986941596236956
+     ],
+     [
+      "example 4",
+      0.010986941593879881
+     ]
+    ],
+    "valid": false,
+    "support": 0.008655376563352276,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 2271,
+   "ct": 208,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 703,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 595,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 577,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 613,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 711,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 603,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 585,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 621,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 702,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 594,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 576,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 612,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 596,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 578,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 614,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2616,
+   "ct": 210,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 715,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 607,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 589,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 625,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 715,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 607,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 589,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 625,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 707,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 599,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 581,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 617,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 584,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 566,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 602,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2929,
+   "ct": 179,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 693,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 585,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 567,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 603,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 699,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 591,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 573,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 609,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 703,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 595,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 577,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 613,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 696,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 588,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 570,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 606,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2716,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

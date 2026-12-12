@@ -1,0 +1,298 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.8175744806385542,
+  "A>C": 0.9525741258126562,
+  "A>D": 0.9947798734069004,
+  "B>A": 0.004070136889131172,
+  "B>C": 0.8175744806385543,
+  "B>D": 0.11920291889306492,
+  "C>A": 0.000335350275626697,
+  "C>B": 0.010986944927825482,
+  "C>D": 0.008577486973929543,
+  "D>A": 0.0003353501156753207,
+  "D>B": 0.11920292202211756,
+  "D>C": 0.32082131381216084
+ },
+ "duel_score": {
+  "A": 2.8800938212888387,
+  "B": 1.4965415944161267,
+  "C": 0.46446493095700514,
+  "D": 1.1588996533380294
+ },
+ "ranking": [
+  "A",
+  "B",
+  "D",
+  "C"
+ ],
+ "top_margin": 0.9067521718747116,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Recolor the 3x3 square centered at the top-leftmost gray cell red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.6791786927272527
+     ],
+     [
+      "example 2",
+      0.8519528001114111
+     ]
+    ],
+    "valid": true,
+    "support": 0.765565746419332,
+    "option_p": {
+     "A": 0.029312232718492193,
+     "B": 0.0024726229440097855,
+     "C": 9.610239214278048e-05,
+     "D": 0.0066928512779674
+    }
+   },
+   {
+    "theory": "Recolor the 3x3 square centered at the top-rightmost gray cell red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.3775406688645194
+     ],
+     [
+      "example 2",
+      0.5621765009728324
+     ]
+    ],
+    "valid": false,
+    "support": 0.46985858491867594,
+    "option_p": null
+   },
+   {
+    "theory": "Recolor the 3x3 square centered at the bottom-leftmost gray cell red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.09534946236900656
+     ],
+     [
+      "example 2",
+      0.18242551498067905
+     ]
+    ],
+    "valid": false,
+    "support": 0.1388874886748428,
+    "option_p": null
+   },
+   {
+    "theory": "Recolor the 3x3 square centered at the bottom-rightmost gray cell red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.09534946237458661
+     ],
+     [
+      "example 2",
+      0.03732688951877704
+     ]
+    ],
+    "valid": false,
+    "support": 0.06633817594668182,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Recolor the 3x3 square centered at the top-leftmost gray cell red."
+    ],
+    "P": {
+     "A": 0.7642180755691217,
+     "B": 0.06273082993677376,
+     "C": 0.002530995621343396,
+     "D": 0.17052009887276126
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.7642180755691217,
+   "B": 0.06273082993677376,
+   "C": 0.002530995621343396,
+   "D": 0.17052009887276126
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1347,
+   "ct": 83,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1632,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1632,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1632,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1632,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

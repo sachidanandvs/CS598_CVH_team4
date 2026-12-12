@@ -1,0 +1,408 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "F",
+ "answer_before_round2": "F",
+ "shortlist": [
+  "F"
+ ],
+ "eliminated": {
+  "A": "a person drinking from a bottle",
+  "B": "a person drinking from a bottle",
+  "C": "a person drinking from a bottle",
+  "D": "a person drinking from a bottle",
+  "E": "a person drinking from a bottle",
+  "G": "a person drinking from a bottle",
+  "H": "a person drinking from a bottle"
+ },
+ "duel_p": {},
+ "duel_score": {
+  "F": 0.0
+ },
+ "ranking": [
+  "F"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a baby drinking from a bottle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997694933394
+     ],
+     [
+      "example 2",
+      0.9999832985881362
+     ],
+     [
+      "example 3",
+      0.9999339479078714
+     ],
+     [
+      "example 4",
+      1.1478768772201268e-05
+     ],
+     [
+      "example 5",
+      6.475945555131542e-07
+     ],
+     [
+      "example 6",
+      3.466327625439125e-07
+     ]
+    ],
+    "valid": false,
+    "support": 0.5999397732397471,
+    "option_p": null
+   },
+   {
+    "theory": "a person drinking from a bottle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.999860177968976
+     ],
+     [
+      "example 2",
+      0.9996200156959135
+     ],
+     [
+      "example 3",
+      0.9998415639029823
+     ],
+     [
+      "example 4",
+      0.9988304908584107
+     ],
+     [
+      "example 5",
+      0.939913384556227
+     ],
+     [
+      "example 6",
+      0.9999251538753152
+     ]
+    ],
+    "valid": true,
+    "support": 0.9996154804603196,
+    "option_p": {
+     "A": 3.53562539772717e-05,
+     "B": 2.7535690287570685e-05,
+     "C": 3.1201905194068446e-05,
+     "D": 2.3823696315356997e-07,
+     "E": 0.0002959569513055329,
+     "F": 0.9996646500002297,
+     "G": 2.382369618084634e-07,
+     "H": 1.0677029746542001e-06
+    }
+   },
+   {
+    "theory": "a person drinking from a straw",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9988304905293665
+     ],
+     [
+      "example 2",
+      1.4738976045940152e-05
+     ],
+     [
+      "example 3",
+      2.7535689850498787e-05
+     ],
+     [
+      "example 4",
+      0.9046506675566914
+     ],
+     [
+      "example 5",
+      0.9998415639014153
+     ],
+     [
+      "example 6",
+      4.006369537574537e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.5806780642745399,
+    "option_p": null
+   },
+   {
+    "theory": "a person drinking from a can",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      1.3007123380372189e-05
+     ],
+     [
+      "example 2",
+      1.6701414936311867e-05
+     ],
+     [
+      "example 3",
+      5.42221686200632e-06
+     ],
+     [
+      "example 4",
+      0.9995121432997611
+     ],
+     [
+      "example 5",
+      0.022977386651952855
+     ],
+     [
+      "example 6",
+      0.9968273212493782
+     ]
+    ],
+    "valid": false,
+    "support": 0.4038693119478817,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "a person drinking from a bottle"
+    ],
+    "P": {
+     "A": 3.354959458699942e-08,
+     "B": 3.354959458699942e-08,
+     "C": 3.354959458699942e-08,
+     "D": 3.354959458699942e-08,
+     "E": 9.931182010282431e-08,
+     "F": 0.9999996993906124,
+     "G": 3.354959458699942e-08,
+     "H": 3.354959458699942e-08
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 3.354959458699942e-08,
+   "B": 3.354959458699942e-08,
+   "C": 3.354959458699942e-08,
+   "D": 3.354959458699942e-08,
+   "E": 9.931182010282431e-08,
+   "F": 0.9999996993906124,
+   "G": 3.354959458699942e-08,
+   "H": 3.354959458699942e-08
+  },
+  "loop_answer": "F",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1546,
+   "ct": 39,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 379,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 261,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 149,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 341,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 157,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 379,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 261,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 149,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 341,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 157,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 379,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 261,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 149,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 341,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 157,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 379,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 261,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 149,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 341,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 157,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 205,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 109,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 587,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 377,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 190,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 277,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 169,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 487,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

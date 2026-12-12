@@ -1,0 +1,636 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.11920292984474949,
+  "A>C": 0.022977372377127582,
+  "A>D": 0.04742587267267827,
+  "B>A": 0.32082129433083023,
+  "B>C": 0.11920293297380237,
+  "B>D": 0.18242552825126704,
+  "C>A": 0.2689414330889797,
+  "C>B": 0.4378234991142019,
+  "C>D": 0.18242552825126704,
+  "D>A": 0.3775406687981454,
+  "D>B": 0.37754066879814546,
+  "D>C": 0.22270014914315836
+ },
+ "duel_score": {
+  "A": 1.1111513893383,
+  "B": 1.3439413288994015,
+  "C": 1.76215500298018,
+  "D": 1.7827522787821186
+ },
+ "ranking": [
+  "D",
+  "C",
+  "B",
+  "A"
+ ],
+ "top_margin": 0.5201373104459457,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Fill the largest enclosed region with the color of the most frequent color in the input.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.5000000000697187
+     ],
+     [
+      "example 2",
+      0.6224593313027375
+     ]
+    ],
+    "valid": true,
+    "support": 0.5612296656862281,
+    "option_p": {
+     "A": 0.005220125643544315,
+     "B": 0.0031726830736176458,
+     "C": 0.00026119031085649534,
+     "D": 0.010986941620474758
+    }
+   },
+   {
+    "theory": "Add a red outline around every contiguous group of non-background cells.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8807970827026091
+     ],
+     [
+      "example 2",
+      0.9525741264950116
+     ]
+    ],
+    "valid": true,
+    "support": 0.9166856045988103,
+    "option_p": {
+     "A": 0.005220125641386476,
+     "B": 0.0019267342953602393,
+     "C": 0.00020342704657299964,
+     "D": 0.01798621191221719
+    }
+   },
+   {
+    "theory": "Invert the colors of all cells that are adjacent to the border and have a different color than the background.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.060086656835397205
+     ],
+     [
+      "example 2",
+      0.09534946240693871
+     ]
+    ],
+    "valid": false,
+    "support": 0.07771805962116796,
+    "option_p": null
+   },
+   {
+    "theory": "For each cell, if it is not the background color and has at least one neighbor of the same color, change its color to red.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.6791786927283902
+     ],
+     [
+      "example 2",
+      0.6791786927018245
+     ]
+    ],
+    "valid": true,
+    "support": 0.6791786927151073,
+    "option_p": {
+     "A": 0.0009110513610944782,
+     "B": 0.0009110513601722905,
+     "C": 9.610239213951335e-05,
+     "D": 0.002472622952612513
+    }
+   },
+   {
+    "theory": "Add a red horizontal bar below the green row, aligned with the green cells.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743659375
+     ],
+     [
+      "example 2",
+      4.539785241917096e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.49741263610917835,
+    "option_p": null
+   },
+   {
+    "theory": "Fill the area under the green row with red, extending to the left and right edges of the grid.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.18242551506681465
+     ],
+     [
+      "example 2",
+      1.6701429809215442e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.09122110824831194,
+    "option_p": null
+   },
+   {
+    "theory": "Draw a red path connecting the green cells in the middle row, forming a continuous shape.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8807970827467473
+     ],
+     [
+      "example 2",
+      1.67014298092945e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.44040689208827827,
+    "option_p": null
+   },
+   {
+    "theory": "Extend the red cells downward to form a connected region beneath the green row, mirroring the green pattern.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9914225147459563
+     ],
+     [
+      "example 2",
+      0.01406362644683634
+     ]
+    ],
+    "valid": false,
+    "support": 0.5027430705963963,
+    "option_p": null
+   },
+   {
+    "theory": "Add a red horizontal bar below the green row, aligned with the green cells, and extend it to the left and right edges of the grid.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9399133496325103
+     ],
+     [
+      "example 2",
+      1.6701429809150634e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.4699650255311597,
+    "option_p": null
+   },
+   {
+    "theory": "Extend the red cells downward to form a connected region beneath the green row, mirroring the green pattern, and fill any gaps with red to connect them.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.997527377057616
+     ],
+     [
+      "example 2",
+      0.18242551512658867
+     ]
+    ],
+    "valid": false,
+    "support": 0.5899764460921023,
+    "option_p": null
+   },
+   {
+    "theory": "For each green cell in the middle row, add a red cell directly below it, and connect those red cells horizontally to form a continuous red shape.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9914225147462734
+     ],
+     [
+      "example 2",
+      3.535625493367168e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.49572893550060354,
+    "option_p": null
+   },
+   {
+    "theory": "Fill the area under the green row with red, extending to the left and right edges of the grid, and connect the red cells vertically and horizontally to form a solid block.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.5621765010234079
+     ],
+     [
+      "example 2",
+      2.1444958641340616e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.2810989729910246,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Add a red outline around every contiguous group of non-background cells.",
+     "For each cell, if it is not the background color and has at least one neighbor of the same color, change its color to red.",
+     "Fill the largest enclosed region with the color of the most frequent color in the input."
+    ],
+    "P": {
+     "A": 0.21178698566035917,
+     "B": 0.11225556303681232,
+     "C": 0.011584947107560622,
+     "D": 0.6643725041952678
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Add a red outline around every contiguous group of non-background cells.",
+     "For each cell, if it is not the background color and has at least one neighbor of the same color, change its color to red.",
+     "Fill the largest enclosed region with the color of the most frequent color in the input."
+    ],
+    "P": {
+     "A": 0.21178698566035917,
+     "B": 0.11225556303681232,
+     "C": 0.011584947107560622,
+     "D": 0.6643725041952678
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Add a red outline around every contiguous group of non-background cells.",
+     "For each cell, if it is not the background color and has at least one neighbor of the same color, change its color to red.",
+     "Fill the largest enclosed region with the color of the most frequent color in the input."
+    ],
+    "P": {
+     "A": 0.21178698566035917,
+     "B": 0.11225556303681232,
+     "C": 0.011584947107560622,
+     "D": 0.6643725041952678
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.21178698566035917,
+   "B": 0.11225556303681232,
+   "C": 0.011584947107560622,
+   "D": 0.6643725041952678
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1347,
+   "ct": 91,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1627,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1627,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1627,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1627,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1631,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1631,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1631,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1631,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1527,
+   "ct": 81,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1667,
+   "ct": 136,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1936,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

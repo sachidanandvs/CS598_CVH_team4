@@ -1,0 +1,726 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.022977368488305956,
+  "A>C": 0.9525741305249489,
+  "A>D": 0.880797085800514,
+  "B>A": 0.9859363699608057,
+  "B>C": 0.99929032955896,
+  "B>D": 0.9914225155841935,
+  "C>A": 0.022977370495439617,
+  "C>B": 0.0031726833284789558,
+  "C>D": 0.5,
+  "D>A": 0.07585817218654307,
+  "D>B": 0.0031726827835768597,
+  "D>C": 0.9820137941174278
+ },
+ "duel_score": {
+  "A": 1.8857883360854903,
+  "B": 2.9736632402517986,
+  "C": 0.2961358998112909,
+  "D": 0.8444125238514202
+ },
+ "ranking": [
+  "B",
+  "A",
+  "D",
+  "C"
+ ],
+ "top_margin": 0.9814795007362499,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Extend the pattern diagonally downward to the right by one step.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9706877672923625
+     ],
+     [
+      "example 2",
+      0.9999921107355334
+     ],
+     [
+      "example 3",
+      0.904650537685378
+     ]
+    ],
+    "valid": true,
+    "support": 0.9584434719044247,
+    "option_p": {
+     "A": 0.9820137881368705,
+     "B": 0.9046505377327233,
+     "C": 0.9998415637640385,
+     "D": 0.9999251537370408
+    }
+   },
+   {
+    "theory": "Add a new cell to the bottom-right of each existing filled cell, maintaining the same shape.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9399133496785208
+     ],
+     [
+      "example 2",
+      0.999964643745067
+     ],
+     [
+      "example 3",
+      0.7772998612637327
+     ]
+    ],
+    "valid": true,
+    "support": 0.9057259515624402,
+    "option_p": {
+     "A": 0.9525741265344756,
+     "B": 0.8175744852936132,
+     "C": 0.9995694429074603,
+     "D": 0.9998415637641037
+    }
+   },
+   {
+    "theory": "Shift the entire filled region one step diagonally down and to the right.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9706877672925553
+     ],
+     [
+      "example 2",
+      0.9998415637640063
+     ],
+     [
+      "example 3",
+      0.9890130584224026
+     ]
+    ],
+    "valid": true,
+    "support": 0.9865141298263215,
+    "option_p": {
+     "A": 0.9626731105564867,
+     "B": 0.817574485409928,
+     "C": 0.9997388096899246,
+     "D": 0.9999251537370493
+    }
+   },
+   {
+    "theory": "Duplicate the shape and place the copy one cell diagonally down and to the right.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.3775406690365061
+     ],
+     [
+      "example 2",
+      0.9626731105170508
+     ],
+     [
+      "example 3",
+      0.4378234992227521
+     ]
+    ],
+    "valid": true,
+    "support": 0.5926790929254363,
+    "option_p": null
+   },
+   {
+    "theory": "Duplicate the filled region and place the copy one step diagonally down and to the right.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8807970827290977
+     ],
+     [
+      "example 2",
+      0.99849881800632
+     ],
+     [
+      "example 3",
+      0.880797082690673
+     ]
+    ],
+    "valid": true,
+    "support": 0.9200309944753636,
+    "option_p": {
+     "A": 0.9241418268615234,
+     "B": 0.7310585790716928,
+     "C": 0.9992903296957067,
+     "D": 0.9996646499686778
+    }
+   },
+   {
+    "theory": "Extend the filled shape diagonally downward to the right by one step, maintaining its relative structure.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9914225147464943
+     ],
+     [
+      "example 2",
+      0.9999898700126427
+     ],
+     [
+      "example 3",
+      0.9525741264986157
+     ]
+    ],
+    "valid": true,
+    "support": 0.9813288370859176,
+    "option_p": {
+     "A": 0.9770226275963809,
+     "B": 0.8175744852419893,
+     "C": 0.9998415637640397,
+     "D": 0.9999417087275071
+    }
+   },
+   {
+    "theory": "Add a new cell to the bottom-right of each existing filled cell, extending the pattern diagonally.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9399133496653476
+     ],
+     [
+      "example 2",
+      0.999983298570191
+     ],
+     [
+      "example 3",
+      0.7310585787817085
+     ]
+    ],
+    "valid": true,
+    "support": 0.890318409005749,
+    "option_p": null
+   },
+   {
+    "theory": "Shift the entire filled region one step diagonally down and to the right, preserving its form.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9820137881334846
+     ],
+     [
+      "example 2",
+      0.9999646437450667
+     ],
+     [
+      "example 3",
+      0.9914225147453067
+     ]
+    ],
+    "valid": true,
+    "support": 0.9911336488746194,
+    "option_p": {
+     "A": 0.9626731105507891,
+     "B": 0.8175744854397453,
+     "C": 0.9998766053808675,
+     "D": 0.9999417087275121
+    }
+   },
+   {
+    "theory": "Duplicate the filled region and place the copy one step diagonally down and to the right, forming a diagonal extension.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9046505377576834
+     ],
+     [
+      "example 2",
+      0.9998766053808332
+     ],
+     [
+      "example 3",
+      0.9046505377083716
+     ]
+    ],
+    "valid": true,
+    "support": 0.9363925602822961,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Shift the entire filled region one step diagonally down and to the right.",
+     "Extend the pattern diagonally downward to the right by one step.",
+     "Add a new cell to the bottom-right of each existing filled cell, maintaining the same shape."
+    ],
+    "P": {
+     "A": 0.002486735575649682,
+     "B": 0.0004622712151562663,
+     "C": 0.31151396481778804,
+     "D": 0.6855370283914061
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 1,
+    "valid_new": 1,
+    "survivors": [
+     "Shift the entire filled region one step diagonally down and to the right.",
+     "Extend the pattern diagonally downward to the right by one step.",
+     "Duplicate the filled region and place the copy one step diagonally down and to the right."
+    ],
+    "P": {
+     "A": 0.0026072444402199173,
+     "B": 0.0004909327865919151,
+     "C": 0.32498184049319384,
+     "D": 0.6719199822799943
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Shift the entire filled region one step diagonally down and to the right, preserving its form.",
+     "Shift the entire filled region one step diagonally down and to the right.",
+     "Extend the filled shape diagonally downward to the right by one step, maintaining its relative structure."
+    ],
+    "P": {
+     "A": 0.0019513970412147479,
+     "B": 0.00028132620670804384,
+     "C": 0.37010647214567305,
+     "D": 0.6276608046064042
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.0019513970412147479,
+   "B": 0.00028132620670804384,
+   "C": 0.37010647214567305,
+   "D": 0.6276608046064042
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 75,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2253,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2253,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2253,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2253,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2111,
+   "ct": 70,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2153,
+   "ct": 92,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

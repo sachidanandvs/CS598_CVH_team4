@@ -1,0 +1,224 @@
+{
+ "family": "generic",
+ "mode": "theories_confident",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "B": 0.0
+ },
+ "ranking": [
+  "B"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the shape is rotated 45 degrees from its original orientation",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9968273169481775
+     ]
+    ],
+    "valid": true,
+    "support": 0.9968273169481775,
+    "option_p": {
+     "A": 4.785094494394284e-06,
+     "B": 0.9998415637659281,
+     "C": 0.9947798745707876,
+     "D": 0.8175744893991104
+    }
+   },
+   {
+    "theory": "the black dot remains in the same position relative to the corners of the shape",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.22270013913384676
+     ]
+    ],
+    "valid": false,
+    "support": 0.22270013913384676,
+    "option_p": null
+   },
+   {
+    "theory": "the shape retains its original color",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9859363736242794
+     ]
+    ],
+    "valid": true,
+    "support": 0.9859363736242794,
+    "option_p": {
+     "A": 0.952574126620254,
+     "B": 0.9999898700126941,
+     "C": 0.9999646437454024,
+     "D": 0.010986941596859473
+    }
+   },
+   {
+    "theory": "the shape remains a rectangle (not a square) at step 2",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.7310585818066168
+     ]
+    ],
+    "valid": true,
+    "support": 0.7310585818066168,
+    "option_p": {
+     "A": 0.2689414279674412,
+     "B": 0.9859363737987037,
+     "C": 0.6791786974367269,
+     "D": 0.3208213141920369
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "the shape is rotated 45 degrees from its original orientation",
+     "the shape retains its original color",
+     "the shape remains a rectangle (not a square) at step 2"
+    ],
+    "P": {
+     "A": 0.0010323895280663997,
+     "B": 0.7673036466473014,
+     "C": 0.2305782831693275,
+     "D": 0.0010856806553046178
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.0010323895280663997,
+   "B": 0.7673036466473014,
+   "C": 0.2305782831693275,
+   "D": 0.0010856806553046178
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 3604,
+   "ct": 62,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2168,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2171,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2162,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2170,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2506,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2506,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2506,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2506,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2500,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2500,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2500,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2500,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2508,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2508,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2508,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2508,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

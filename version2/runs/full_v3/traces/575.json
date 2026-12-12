@@ -1,0 +1,1465 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "G",
+ "answer_before_round2": "G",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "E",
+  "F",
+  "G"
+ ],
+ "eliminated": {
+  "D": "a triangle with one side replaced by a zigzag line",
+  "H": "a triangle connected to a zigzag line by a straight segment"
+ },
+ "duel_p": {
+  "A>B": 0.14804719427274565,
+  "A>C": 0.9980732656630739,
+  "A>E": 0.37754067580180184,
+  "A>F": 0.22270014398423355,
+  "A>G": 0.0040701377876246015,
+  "B>A": 0.9525741226150287,
+  "B>C": 0.9999977396762412,
+  "B>E": 0.5621765008857981,
+  "B>F": 0.5,
+  "B>G": 0.02931223207630352,
+  "C>A": 0.0031726833019702027,
+  "C>B": 0.000552778582994359,
+  "C>E": 0.0009110512570251893,
+  "C>F": 7.484620893427084e-05,
+  "C>G": 2.7535681168957485e-05,
+  "E>A": 0.9046505351008904,
+  "E>B": 0.8807970811069351,
+  "E>C": 0.9999646437619467,
+  "E>F": 0.5,
+  "E>G": 0.014063626772060482,
+  "F>A": 0.8807970904940926,
+  "F>B": 0.9626731139945011,
+  "F>C": 0.9999994956527722,
+  "F>E": 0.8807970764133561,
+  "F>G": 0.01798621361392022,
+  "G>A": 0.9999986290426299,
+  "G>B": 0.9999970976869772,
+  "G>C": 0.9999999956365341,
+  "G>E": 0.9999921107383564,
+  "G>F": 0.9999832985781667
+ },
+ "duel_score": {
+  "A": 1.5046191784774339,
+  "B": 2.525996664804609,
+  "C": 0.0033518773207624752,
+  "E": 2.7390292358227475,
+  "F": 3.259747350698654,
+  "G": 4.967255692875793
+ },
+ "ranking": [
+  "G",
+  "F",
+  "E",
+  "B",
+  "A",
+  "C"
+ ],
+ "top_margin": 0.9909985424821233,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "two connected zigzag lines forming a triangle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.37754091654910704
+     ],
+     [
+      "example 2",
+      0.22270033199228462
+     ],
+     [
+      "example 3",
+      0.017986235484188245
+     ],
+     [
+      "example 4",
+      0.18242569317938606
+     ],
+     [
+      "example 5",
+      0.005220132813595923
+     ],
+     [
+      "example 6",
+      0.029312272756805126
+     ]
+    ],
+    "valid": false,
+    "support": 0.16599308999235424,
+    "option_p": null
+   },
+   {
+    "theory": "a triangle connected to a zigzag line by a straight segment",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8175746346108178
+     ],
+     [
+      "example 2",
+      0.9525741796378739
+     ],
+     [
+      "example 3",
+      0.6224595162439294
+     ],
+     [
+      "example 4",
+      0.9706877918088979
+     ],
+     [
+      "example 5",
+      0.14804735513103406
+     ],
+     [
+      "example 6",
+      0.6791789635291124
+     ]
+    ],
+    "valid": true,
+    "support": 0.8084950171661263,
+    "option_p": {
+     "A": 0.22270034676568165,
+     "B": 0.9241419032844309,
+     "C": 0.1480474213050728,
+     "D": 0.622459553739651,
+     "E": 0.8807971467782688,
+     "F": 0.5000003166021917,
+     "G": 0.6224595426236993,
+     "H": 0.09534960232484939
+    }
+   },
+   {
+    "theory": "a triangle with one side replaced by a zigzag line",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.817574612175671
+     ],
+     [
+      "example 2",
+      0.8519529699543978
+     ],
+     [
+      "example 3",
+      0.5000002773671882
+     ],
+     [
+      "example 4",
+      0.9399133863914882
+     ],
+     [
+      "example 5",
+      0.7310587280321791
+     ],
+     [
+      "example 6",
+      0.7310588011889657
+     ]
+    ],
+    "valid": true,
+    "support": 0.8143116995485403,
+    "option_p": {
+     "A": 0.26894158426851805,
+     "B": 0.8519529101553495,
+     "C": 0.32082163081322235,
+     "D": 0.09534955625707961,
+     "E": 0.777299987328217,
+     "F": 0.7773000553015639,
+     "G": 0.3775408932710567,
+     "H": 0.03732695018209288
+    }
+   },
+   {
+    "theory": "a triangle and a zigzag line sharing a common endpoint",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.6224597186955078
+     ],
+     [
+      "example 2",
+      0.9399134178202627
+     ],
+     [
+      "example 3",
+      0.43782378940114913
+     ],
+     [
+      "example 4",
+      0.9046506208044934
+     ],
+     [
+      "example 5",
+      0.2689416792273439
+     ],
+     [
+      "example 6",
+      0.6791789907675102
+     ]
+    ],
+    "valid": true,
+    "support": 0.7168053074977847,
+    "option_p": {
+     "A": 0.14804737638460214,
+     "B": 0.9046506108376462,
+     "C": 0.18242577113181574,
+     "D": 0.6224595752451032,
+     "E": 0.7773000173799484,
+     "F": 0.9626731495676917,
+     "G": 0.7772999738386677,
+     "H": 0.07585838987832173
+    }
+   },
+   {
+    "theory": "triangle with zigzag side connected to straight line ending in square pattern",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8807972028460211
+     ],
+     [
+      "example 2",
+      0.6224597784604938
+     ],
+     [
+      "example 3",
+      0.622459520367596
+     ],
+     [
+      "example 4",
+      0.982013803085677
+     ],
+     [
+      "example 5",
+      0.8519529203874682
+     ],
+     [
+      "example 6",
+      0.26894168859486384
+     ]
+    ],
+    "valid": true,
+    "support": 0.7919366450294512,
+    "option_p": null
+   },
+   {
+    "theory": "zigzag line attached to triangle via straight segment with arrowhead",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.939913389403227
+     ],
+     [
+      "example 2",
+      0.9046506138884006
+     ],
+     [
+      "example 3",
+      0.6224594701939192
+     ],
+     [
+      "example 4",
+      0.9046506005416693
+     ],
+     [
+      "example 5",
+      0.14804729824544366
+     ],
+     [
+      "example 6",
+      0.3775409490654806
+     ]
+    ],
+    "valid": true,
+    "support": 0.7498430046185394,
+    "option_p": null
+   },
+   {
+    "theory": "triangle with one side as zigzag connected to straight line with alternating square and triangle markers",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9399134079727854
+     ],
+     [
+      "example 2",
+      0.9890130649885946
+     ],
+     [
+      "example 3",
+      0.9399133952882212
+     ],
+     [
+      "example 4",
+      0.9820138098683635
+     ],
+     [
+      "example 5",
+      0.6791789857641243
+     ],
+     [
+      "example 6",
+      0.8807972244216442
+     ]
+    ],
+    "valid": true,
+    "support": 0.9463301805079218,
+    "option_p": {
+     "A": 0.7773000055281074,
+     "B": 0.9770226445261841,
+     "C": 0.3775409718675954,
+     "D": 0.6224595234556005,
+     "E": 0.9399133847538229,
+     "F": 0.9525741786575498,
+     "G": 0.851952944490785,
+     "H": 0.37754106606791954
+    }
+   },
+   {
+    "theory": "zigzag line connected to triangle at vertex with square-tailed arrow",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9525741483809431
+     ],
+     [
+      "example 2",
+      0.9525741736657224
+     ],
+     [
+      "example 3",
+      0.5000002643944024
+     ],
+     [
+      "example 4",
+      0.8519529105681443
+     ],
+     [
+      "example 5",
+      0.43782369502507695
+     ],
+     [
+      "example 6",
+      0.5621767571993305
+     ]
+    ],
+    "valid": true,
+    "support": 0.7638556508417086,
+    "option_p": null
+   },
+   {
+    "theory": "zigzag line connected to triangle via shared vertex with alternating arrowhead and square markers",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9525741558907972
+     ],
+     [
+      "example 2",
+      0.9820138029649539
+     ],
+     [
+      "example 3",
+      0.6224595726870171
+     ],
+     [
+      "example 4",
+      0.8807972207697103
+     ],
+     [
+      "example 5",
+      0.4378237899305454
+     ],
+     [
+      "example 6",
+      0.37754094929495097
+     ]
+    ],
+    "valid": true,
+    "support": 0.7751337084486047,
+    "option_p": null
+   },
+   {
+    "theory": "triangle with zigzag side attached to straight segment ending in alternating square and triangle markers",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9399134085431899
+     ],
+     [
+      "example 2",
+      0.9626731557778292
+     ],
+     [
+      "example 3",
+      0.9046505921141096
+     ],
+     [
+      "example 4",
+      0.9770226446112338
+     ],
+     [
+      "example 5",
+      0.6791789108520795
+     ],
+     [
+      "example 6",
+      0.851952913096097
+     ]
+    ],
+    "valid": true,
+    "support": 0.9272425428284918,
+    "option_p": {
+     "A": 0.7310587631864693,
+     "B": 0.9626731322299701,
+     "C": 0.37754097705219475,
+     "D": 0.7772999529914971,
+     "E": 0.9241418649477215,
+     "F": 0.9399134194868761,
+     "G": 0.7310587556949736,
+     "H": 0.26894165968201766
+    }
+   },
+   {
+    "theory": "zigzag and triangle connected by a straight line with alternating square and triangle markers at the junction",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.3775411146101714
+     ],
+     [
+      "example 2",
+      0.4378240295725575
+     ],
+     [
+      "example 3",
+      0.268941766686187
+     ],
+     [
+      "example 4",
+      0.562177020061206
+     ],
+     [
+      "example 5",
+      0.07585830059165007
+     ],
+     [
+      "example 6",
+      0.09534964892549345
+     ]
+    ],
+    "valid": false,
+    "support": 0.34836671597112306,
+    "option_p": null
+   },
+   {
+    "theory": "zigzag line and triangle sharing a vertex, connected by a straight segment with alternating square and triangle markers",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.731058846020166
+     ],
+     [
+      "example 2",
+      0.8519529389762531
+     ],
+     [
+      "example 3",
+      0.679178959087918
+     ],
+     [
+      "example 4",
+      0.9525741712025451
+     ],
+     [
+      "example 5",
+      0.4378238171215748
+     ],
+     [
+      "example 6",
+      0.1480474204916478
+     ]
+    ],
+    "valid": true,
+    "support": 0.7305177464816914,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "a triangle with one side replaced by a zigzag line",
+     "a triangle connected to a zigzag line by a straight segment",
+     "a triangle and a zigzag line sharing a common endpoint"
+    ],
+    "P": {
+     "A": 0.015266949926260877,
+     "B": 0.393443932764191,
+     "C": 0.016618740445159604,
+     "D": 0.03701819895892299,
+     "E": 0.22651852466045963,
+     "F": 0.2476239501147136,
+     "G": 0.060403065918417334,
+     "H": 0.003106637211874982
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "triangle with one side as zigzag connected to straight line with alternating square and triangle markers",
+     "a triangle with one side replaced by a zigzag line",
+     "a triangle connected to a zigzag line by a straight segment"
+    ],
+    "P": {
+     "A": 0.028623858970372118,
+     "B": 0.4599109845256206,
+     "C": 0.013534247237462722,
+     "D": 0.027700062536717994,
+     "E": 0.22331876850269056,
+     "F": 0.18265763929621778,
+     "G": 0.05916389145820215,
+     "H": 0.0050905474727159635
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "triangle with one side as zigzag connected to straight line with alternating square and triangle markers",
+     "triangle with zigzag side attached to straight segment ending in alternating square and triangle markers",
+     "a triangle with one side replaced by a zigzag line"
+    ],
+    "P": {
+     "A": 0.037431446991611425,
+     "B": 0.4317236674939816,
+     "C": 0.013370033611076597,
+     "D": 0.02968063126357131,
+     "E": 0.19514294974752813,
+     "F": 0.23582625499838233,
+     "G": 0.051310881471269096,
+     "H": 0.00551413442257957
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.037431446991611425,
+   "B": 0.4317236674939816,
+   "C": 0.013370033611076597,
+   "D": 0.02968063126357131,
+   "E": 0.19514294974752813,
+   "F": 0.23582625499838233,
+   "G": 0.051310881471269096,
+   "H": 0.00551413442257957
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 57,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 299,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2709,
+   "ct": 70,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 304,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1943,
+   "ct": 85,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 305,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 305,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 305,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 305,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 305,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 305,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 307,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 307,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 307,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 307,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 307,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 307,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 303,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

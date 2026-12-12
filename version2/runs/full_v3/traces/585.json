@@ -1,0 +1,1475 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "H",
+ "answer_before_round2": "H",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.9975273772947484,
+  "A>C": 0.9975273772275578,
+  "A>D": 0.999447221300175,
+  "A>E": 0.8807970858005139,
+  "A>F": 0.9525741291785795,
+  "A>G": 0.9706877721635274,
+  "A>H": 0.18242551936144574,
+  "B>A": 0.010986941092358598,
+  "B>C": 0.22270013882530884,
+  "B>D": 0.5621765008857981,
+  "B>E": 0.07585818158818375,
+  "B>F": 0.32082128783705344,
+  "B>G": 0.43782349911420193,
+  "B>H": 0.008577484803880833,
+  "C>A": 0.14804719427274565,
+  "C>B": 0.2689414096510108,
+  "C>D": 0.2689414213699951,
+  "C>E": 0.022977370829961912,
+  "C>F": 0.9399133477220882,
+  "C>G": 0.43782349911420193,
+  "C>H": 0.4378234991142019,
+  "D>A": 0.029312228154459972,
+  "D>B": 0.037326884934594504,
+  "D>C": 0.01406362604890053,
+  "D>E": 0.0066928500017536165,
+  "D>F": 0.14804719803168948,
+  "D>G": 0.14804720179063335,
+  "D>H": 0.07585817375348311,
+  "E>A": 0.22270012850745968,
+  "E>B": 0.2689414330889797,
+  "E>C": 0.989013056134771,
+  "E>D": 0.9399133475116979,
+  "E>F": 0.6224593241981982,
+  "E>G": 0.6224593312018546,
+  "E>H": 0.22270013882530887,
+  "F>A": 0.017986213317825978,
+  "F>B": 0.9859363722852488,
+  "F>C": 0.7310585786300049,
+  "F>D": 0.32082129433083023,
+  "F>E": 0.022977370913592483,
+  "F>G": 0.6224593312018546,
+  "F>H": 0.004070137664931159,
+  "G>A": 0.003172683161326546,
+  "G>B": 0.0052201251639898555,
+  "G>C": 0.01798621108066963,
+  "G>D": 0.010986943531270103,
+  "G>E": 0.008577485682988092,
+  "G>F": 0.01406362376319878,
+  "G>H": 0.0052201267647862485,
+  "H>A": 0.32082130731838393,
+  "H>B": 0.9994472213515316,
+  "H>C": 0.9999646437333293,
+  "H>D": 0.9947798750101149,
+  "H>E": 0.880797071719777,
+  "H>F": 0.9994472214728,
+  "H>G": 0.9959298621274338
+ },
+ "duel_score": {
+  "A": 6.113979893250994,
+  "B": 2.537801605188341,
+  "C": 2.776077055196832,
+  "D": 1.6811407793878166,
+  "E": 4.494754671465749,
+  "F": 2.85399158307034,
+  "G": 1.4149983512172608,
+  "H": 6.127256061222666
+ },
+ "ranking": [
+  "H",
+  "A",
+  "E",
+  "F",
+  "C",
+  "B",
+  "D",
+  "G"
+ ],
+ "top_margin": 0.5691978939784691,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "open curve with two endpoints",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.2689415963822014
+     ],
+     [
+      "example 2",
+      0.8175745843390051
+     ],
+     [
+      "example 3",
+      0.06008675352676992
+     ],
+     [
+      "example 4",
+      0.8175745739771692
+     ],
+     [
+      "example 5",
+      0.01798622492981067
+     ],
+     [
+      "example 6",
+      0.9241418300058241
+     ]
+    ],
+    "valid": false,
+    "support": 0.5776638676461939,
+    "option_p": null
+   },
+   {
+    "theory": "simple closed loop",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.01798624621540684
+     ],
+     [
+      "example 2",
+      0.017986245957178747
+     ],
+     [
+      "example 3",
+      0.37754101030479964
+     ],
+     [
+      "example 4",
+      0.04742596028645998
+     ],
+     [
+      "example 5",
+      0.0001233947650273811
+     ],
+     [
+      "example 6",
+      0.0009110519262861306
+     ]
+    ],
+    "valid": false,
+    "support": 0.09237010293802626,
+    "option_p": null
+   },
+   {
+    "theory": "zigzag pattern forming a triangle",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.005220140636474524
+     ],
+     [
+      "example 2",
+      9.610267734370974e-05
+     ],
+     [
+      "example 3",
+      0.9626731325330771
+     ],
+     [
+      "example 4",
+      0.060086800499037675
+     ],
+     [
+      "example 5",
+      0.01098695313695768
+     ],
+     [
+      "example 6",
+      0.5000001199216046
+     ]
+    ],
+    "valid": false,
+    "support": 0.3077934293454303,
+    "option_p": null
+   },
+   {
+    "theory": "single curved stroke with a notch",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9859363800233525
+     ],
+     [
+      "example 2",
+      0.9890130634258969
+     ],
+     [
+      "example 3",
+      0.008577495187600748
+     ],
+     [
+      "example 4",
+      0.9046505799628194
+     ],
+     [
+      "example 5",
+      0.6224594193788452
+     ],
+     [
+      "example 6",
+      0.8175745127070082
+     ]
+    ],
+    "valid": true,
+    "support": 0.8639267910995845,
+    "option_p": {
+     "A": 0.8519528597701636,
+     "B": 0.26894157921949946,
+     "C": 0.9914225176196422,
+     "D": 0.9933071540036891,
+     "E": 0.9975273777088318,
+     "F": 0.32082139996756665,
+     "G": 0.7772999674945633,
+     "H": 0.9890130675324772
+    }
+   },
+   {
+    "theory": "open curve with one cusp",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8807971611906277
+     ],
+     [
+      "example 2",
+      0.8519528907293776
+     ],
+     [
+      "example 3",
+      0.14804733788959012
+     ],
+     [
+      "example 4",
+      0.731058724788281
+     ],
+     [
+      "example 5",
+      0.11920298327010194
+     ],
+     [
+      "example 6",
+      0.5000000741277093
+     ]
+    ],
+    "valid": false,
+    "support": 0.6223712377451172,
+    "option_p": null
+   },
+   {
+    "theory": "stroke with a single inward bend",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9046505849277497
+     ],
+     [
+      "example 2",
+      0.9046506023906807
+     ],
+     [
+      "example 3",
+      0.09534957657337431
+     ],
+     [
+      "example 4",
+      0.5000002611133395
+     ],
+     [
+      "example 5",
+      0.6791787858536346
+     ],
+     [
+      "example 6",
+      0.3208213706828205
+     ]
+    ],
+    "valid": true,
+    "support": 0.661860320993645,
+    "option_p": {
+     "A": 0.9399133625807888,
+     "B": 0.562176696784051,
+     "C": 0.9988304902521071,
+     "D": 0.9706877852957563,
+     "E": 0.5000003745297645,
+     "F": 0.7772999744065833,
+     "G": 0.37754089192414636,
+     "H": 0.5621767934515707
+    }
+   },
+   {
+    "theory": "shape formed by two connected arcs",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8175746622209471
+     ],
+     [
+      "example 2",
+      0.8807971709484274
+     ],
+     [
+      "example 3",
+      0.037326945708042465
+     ],
+     [
+      "example 4",
+      0.77730002062315
+     ],
+     [
+      "example 5",
+      0.001169511504930622
+     ],
+     [
+      "example 6",
+      0.9890130632583805
+     ]
+    ],
+    "valid": false,
+    "support": 0.7004023725517895,
+    "option_p": null
+   },
+   {
+    "theory": "outline of a crescent moon",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8807971988044973
+     ],
+     [
+      "example 2",
+      0.9770226440093762
+     ],
+     [
+      "example 3",
+      0.0007096719250703044
+     ],
+     [
+      "example 4",
+      0.8519529221859857
+     ],
+     [
+      "example 5",
+      0.00857750307260163
+     ],
+     [
+      "example 6",
+      0.09534954388301267
+     ]
+    ],
+    "valid": false,
+    "support": 0.5627399623910947,
+    "option_p": null
+   },
+   {
+    "theory": "open curve with a single concave bend",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9859363789914489
+     ],
+     [
+      "example 2",
+      0.9947798759267662
+     ],
+     [
+      "example 3",
+      0.0758582569760571
+     ],
+     [
+      "example 4",
+      0.9626731267897035
+     ],
+     [
+      "example 5",
+      0.222700230885425
+     ],
+     [
+      "example 6",
+      0.9706877735340875
+     ]
+    ],
+    "valid": false,
+    "support": 0.8273554772254862,
+    "option_p": null
+   },
+   {
+    "theory": "stroke that starts and ends with a straight segment",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.07585831549509729
+     ],
+     [
+      "example 2",
+      0.11920311963811622
+     ],
+     [
+      "example 3",
+      0.11920308811169085
+     ],
+     [
+      "example 4",
+      0.09534961990467176
+     ],
+     [
+      "example 5",
+      0.22270026697863474
+     ],
+     [
+      "example 6",
+      0.11920296847616488
+     ]
+    ],
+    "valid": false,
+    "support": 0.1351318126218557,
+    "option_p": null
+   },
+   {
+    "theory": "shape with one continuous curved stroke and one straight segment",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.2689416454232364
+     ],
+     [
+      "example 2",
+      0.04742593977504798
+     ],
+     [
+      "example 3",
+      0.0003353506464867016
+     ],
+     [
+      "example 4",
+      0.18242567637140358
+     ],
+     [
+      "example 5",
+      4.539785135268966e-05
+     ],
+     [
+      "example 6",
+      0.00857749404774967
+     ]
+    ],
+    "valid": false,
+    "support": 0.10154122125278486,
+    "option_p": null
+   },
+   {
+    "theory": "outline of a crescent with a straight base",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9399133951867049
+     ],
+     [
+      "example 2",
+      0.9241418676846519
+     ],
+     [
+      "example 3",
+      0.0007096717488422166
+     ],
+     [
+      "example 4",
+      0.2227004495726704
+     ],
+     [
+      "example 5",
+      0.0040701459025633165
+     ],
+     [
+      "example 6",
+      0.2689415347043779
+     ]
+    ],
+    "valid": false,
+    "support": 0.47195347861019366,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "single curved stroke with a notch"
+    ],
+    "P": {
+     "A": 0.007497574352953374,
+     "B": 0.0004793040577777595,
+     "C": 0.1505927912042996,
+     "D": 0.19336504583759212,
+     "E": 0.5256204851685957,
+     "F": 0.0006154383784312966,
+     "G": 0.004547509427583877,
+     "H": 0.11728185157276629
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "single curved stroke with a notch",
+     "stroke with a single inward bend"
+    ],
+    "P": {
+     "A": 0.010082118901385429,
+     "B": 0.0007277928755109555,
+     "C": 0.36077131361051207,
+     "D": 0.1514611040411013,
+     "E": 0.3856177490837322,
+     "F": 0.0014743901609417256,
+     "G": 0.003511521064085335,
+     "H": 0.08635401026273112
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "single curved stroke with a notch",
+     "stroke with a single inward bend"
+    ],
+    "P": {
+     "A": 0.010082118901385429,
+     "B": 0.0007277928755109555,
+     "C": 0.36077131361051207,
+     "D": 0.1514611040411013,
+     "E": 0.3856177490837322,
+     "F": 0.0014743901609417256,
+     "G": 0.003511521064085335,
+     "H": 0.08635401026273112
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.010082118901385429,
+   "B": 0.0007277928755109555,
+   "C": 0.36077131361051207,
+   "D": 0.1514611040411013,
+   "E": 0.3856177490837322,
+   "F": 0.0014743901609417256,
+   "G": 0.003511521064085335,
+   "H": 0.08635401026273112
+  },
+  "loop_answer": "E",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 35,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1880,
+   "ct": 39,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2544,
+   "ct": 51,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

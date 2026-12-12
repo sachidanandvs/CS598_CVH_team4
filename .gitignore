@@ -1,0 +1,19 @@
+# never commit
+server/api_key
+server/endpoint_*
+server/*.log
+server/server_settings*.txt
+# large or regenerable
+version2/cache/
+version2/runs/logs/
+cs598_cvh/runs/*/cache/
+cs598_cvh/runs/*/calls.jsonl
+cs598_cvh/data/raw/
+cs598_cvh/data/processed/images/
+cs598_cvh/data/processed_cogsense/images/
+version2/benches/vcog/images
+Cognition-MLLM/
+__pycache__/
+*.pyc
+.venv/
+slurm-*.log

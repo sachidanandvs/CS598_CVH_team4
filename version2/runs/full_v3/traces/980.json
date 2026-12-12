@@ -1,0 +1,245 @@
+{
+ "family": "kiva",
+ "mode": "theories_confident",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "C": 0.0
+ },
+ "ranking": [
+  "C"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "colour changed from green to grayscale",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.4378235824600915
+     ]
+    ],
+    "valid": false,
+    "support": 0.4378235824600915,
+    "option_p": null
+   },
+   {
+    "theory": "scaled down to 75% of original size",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.002472623974176871
+     ]
+    ],
+    "valid": false,
+    "support": 0.002472623974176871,
+    "option_p": null
+   },
+   {
+    "theory": "rotated 180 degrees",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.002472623472905929
+     ]
+    ],
+    "valid": false,
+    "support": 0.002472623472905929,
+    "option_p": null
+   },
+   {
+    "theory": "added a gear-like texture to the shell",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.06008667493610162
+     ]
+    ],
+    "valid": false,
+    "support": 0.06008667493610162,
+    "option_p": null
+   },
+   {
+    "theory": "colour desaturated to grayscale",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.5621765690297592
+     ]
+    ],
+    "valid": true,
+    "support": 0.5621765690297592,
+    "option_p": {
+     "A": 5.8291272199754186e-05,
+     "B": 5.043476471342503e-07,
+     "C": 0.9947798737416099
+    }
+   },
+   {
+    "theory": "scaled to 85% of original size",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.0019267349166253555
+     ]
+    ],
+    "valid": false,
+    "support": 0.0019267349166253555,
+    "option_p": null
+   },
+   {
+    "theory": "rotated 45 degrees clockwise",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      1.670142976496897e-05
+     ]
+    ],
+    "valid": false,
+    "support": 1.670142976496897e-05,
+    "option_p": null
+   },
+   {
+    "theory": "added a smiling mouth",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.005220127226077273
+     ]
+    ],
+    "valid": false,
+    "support": 0.005220127226077273,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "colour desaturated to grayscale"
+    ],
+    "P": {
+     "A": 5.248038265947072e-07,
+     "B": 5.248038265947072e-07,
+     "C": 0.9999989503923468
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 5.248038265947072e-07,
+   "B": 5.248038265947072e-07,
+   "C": 0.9999989503923468
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 287,
+   "ct": 46,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 229,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 227,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 414,
+   "ct": 40,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 224,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 228,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 223,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 253,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 253,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 253,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

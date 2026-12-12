@@ -1,0 +1,483 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B",
+  "G"
+ ],
+ "eliminated": {
+  "A": "a simple arrow-like symbol with two acute angles",
+  "C": "a V-shaped figure with a single intersecting line",
+  "D": "a V-shaped figure with a single intersecting line",
+  "E": "a V-shaped figure with a single intersecting line",
+  "F": "a simple arrow-like symbol with two acute angles",
+  "H": "a V-shaped figure with a single intersecting line"
+ },
+ "duel_p": {
+  "B>G": 0.9999952149066516,
+  "G>B": 0.0031726834705953283
+ },
+ "duel_score": {
+  "B": 0.9984112657180281,
+  "G": 0.0015887342819719263
+ },
+ "ranking": [
+  "B",
+  "G"
+ ],
+ "top_margin": 0.9984112657180281,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a V-shaped figure with a single intersecting line",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9525741564264286
+     ],
+     [
+      "example 2",
+      0.2689416156068829
+     ],
+     [
+      "example 3",
+      0.43782369449846226
+     ],
+     [
+      "example 4",
+      0.6791789577904739
+     ],
+     [
+      "example 5",
+      0.7772999611204019
+     ],
+     [
+      "example 6",
+      0.6791788337811837
+     ]
+    ],
+    "valid": true,
+    "support": 0.7052111207233901,
+    "option_p": {
+     "A": 0.2227003140449581,
+     "B": 0.904650560578524,
+     "C": 0.017986218836868243,
+     "D": 0.02931232181119518,
+     "E": 0.0024726285961346223,
+     "F": 0.11920294635054722,
+     "G": 0.679178796666037,
+     "H": 0.010986953088556291
+    }
+   },
+   {
+    "theory": "a simple arrow-like symbol with two acute angles",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8519529606236622
+     ],
+     [
+      "example 2",
+      0.02297740793746675
+     ],
+     [
+      "example 3",
+      0.6791790526802682
+     ],
+     [
+      "example 4",
+      0.9933071557743406
+     ],
+     [
+      "example 5",
+      0.9859363871095973
+     ],
+     [
+      "example 6",
+      0.6224596323407953
+     ]
+    ],
+    "valid": true,
+    "support": 0.8265670377057328,
+    "option_p": {
+     "A": 0.02297743531998608,
+     "B": 0.9959298655524012,
+     "C": 0.9626731289702743,
+     "D": 0.11920348952636206,
+     "E": 0.01406369380508992,
+     "F": 0.02931224740589668,
+     "G": 0.8175746252475654,
+     "H": 0.010986959149404762
+    }
+   },
+   {
+    "theory": "a geometric shape formed by two intersecting lines creating four angles",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8175746194887815
+     ],
+     [
+      "example 2",
+      0.07585831878329727
+     ],
+     [
+      "example 3",
+      0.014063647263721599
+     ],
+     [
+      "example 4",
+      0.18242567296030207
+     ],
+     [
+      "example 5",
+      0.09534958781490684
+     ],
+     [
+      "example 6",
+      0.029312250347412198
+     ]
+    ],
+    "valid": false,
+    "support": 0.24010408987894,
+    "option_p": null
+   },
+   {
+    "theory": "a minimalist symbol composed of three connected straight segments",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.18242570337271682
+     ],
+     [
+      "example 2",
+      0.0019267367021116538
+     ],
+     [
+      "example 3",
+      0.001501183881410996
+     ],
+     [
+      "example 4",
+      0.9959298634494674
+     ],
+     [
+      "example 5",
+      0.9890130637137219
+     ],
+     [
+      "example 6",
+      0.07585825451731944
+     ]
+    ],
+    "valid": false,
+    "support": 0.44903072435106745,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "a simple arrow-like symbol with two acute angles",
+     "a V-shaped figure with a single intersecting line"
+    ],
+    "P": {
+     "A": 0.008416632211047803,
+     "B": 0.8523919090659398,
+     "C": 0.06119209406356237,
+     "D": 0.0011995818295656652,
+     "E": 0.00010588857625454723,
+     "F": 0.004020627324620696,
+     "G": 0.07232293557904014,
+     "H": 0.0003503313499688348
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.008416632211047803,
+   "B": 0.8523919090659398,
+   "C": 0.06119209406356237,
+   "D": 0.0011995818295656652,
+   "E": 0.00010588857625454723,
+   "F": 0.004020627324620696,
+   "G": 0.07232293557904014,
+   "H": 0.0003503313499688348
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 55,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 299,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 296,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

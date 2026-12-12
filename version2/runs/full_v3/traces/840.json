@@ -1,0 +1,268 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C"
+ ],
+ "eliminated": {
+  "A": "Extend each colored cell vertically downward to form a column.",
+  "B": "For each non-gray cell, fill the entire column from its row downward.",
+  "D": "Extend each colored cell vertically downward to form a column."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "C": 0.0
+ },
+ "ranking": [
+  "C"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Extend each colored cell vertically downward to form a column.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9988304896996084
+     ],
+     [
+      "example 2",
+      0.9988304896996084
+     ]
+    ],
+    "valid": true,
+    "support": 0.9988304896996084,
+    "option_p": {
+     "A": 0.0002611903103721011,
+     "B": 0.14804719997047236,
+     "C": 0.9399133496477096,
+     "D": 0.04742587365116978
+    }
+   },
+   {
+    "theory": "For each non-gray cell, fill the entire column from its row downward.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9980732657060747
+     ],
+     [
+      "example 2",
+      0.9968273169307587
+     ]
+    ],
+    "valid": true,
+    "support": 0.9974502913184167,
+    "option_p": {
+     "A": 2.7535687821304883e-05,
+     "B": 0.01798621188097567,
+     "C": 0.6224593313584824,
+     "D": 0.005220125655829122
+    }
+   },
+   {
+    "theory": "Add vertical stripes of the same color as the cell below each colored cell, starting from its row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.7310585786859503
+     ],
+     [
+      "example 2",
+      0.8175744851284837
+     ]
+    ],
+    "valid": true,
+    "support": 0.7743165319072169,
+    "option_p": null
+   },
+   {
+    "theory": "Convert each colored cell into a vertical stack of the same color extending downward until the bottom of the grid or a gray row.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9994472214475674
+     ],
+     [
+      "example 2",
+      0.999664649968326
+     ]
+    ],
+    "valid": true,
+    "support": 0.9995559357079467,
+    "option_p": {
+     "A": 3.535625493379181e-05,
+     "B": 0.022977372426269245,
+     "C": 0.6791786928284591,
+     "D": 0.008577485284778539
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Convert each colored cell into a vertical stack of the same color extending downward until the bottom of the grid or a gray row.",
+     "Extend each colored cell vertically downward to form a column.",
+     "For each non-gray cell, fill the entire column from its row downward."
+    ],
+    "P": {
+     "A": 4.089650005263135e-05,
+     "B": 0.010948753275336042,
+     "C": 0.9855752732079683,
+     "D": 0.0034350770166428676
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 4.089650005263135e-05,
+   "B": 0.010948753275336042,
+   "C": 0.9855752732079683,
+   "D": 0.0034350770166428676
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1347,
+   "ct": 82,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1625,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1625,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1625,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1625,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1629,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1629,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1629,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1629,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

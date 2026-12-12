@@ -1,0 +1,843 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.06008665227791172,
+  "A>C": 0.904650538956921,
+  "A>D": 0.09534946104307897,
+  "B>A": 0.9959298624200105,
+  "B>C": 0.999088948961578,
+  "B>D": 0.8175744739711883,
+  "C>A": 0.11920291419948607,
+  "C>B": 0.06008665143635007,
+  "C>D": 0.0373268904229799,
+  "D>A": 0.5,
+  "D>B": 0.22270013366638422,
+  "D>C": 0.9241418147556224
+ },
+ "duel_score": {
+  "A": 1.2224769378292075,
+  "B": 2.734859923986065,
+  "C": 0.1943675766923474,
+  "D": 1.8482955614923797
+ },
+ "ranking": [
+  "B",
+  "D",
+  "A",
+  "C"
+ ],
+ "top_margin": 0.797437170152402,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Expand the innermost colored rectangle to fill the bounding box of the entire colored region.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9988304896996487
+     ],
+     [
+      "example 2",
+      0.9525741264959148
+     ],
+     [
+      "example 3",
+      0.9984988180063462
+     ]
+    ],
+    "valid": true,
+    "support": 0.98330114473397,
+    "option_p": {
+     "A": 0.9988304896998109,
+     "B": 0.8519528001639616,
+     "C": 0.9996646499684617,
+     "D": 0.9998415637640394
+    }
+   },
+   {
+    "theory": "Extend the central colored square horizontally to match the width of the outer bounding rectangle.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743650381
+     ],
+     [
+      "example 2",
+      0.006692851269792283
+     ],
+     [
+      "example 3",
+      0.9820137881349281
+     ]
+    ],
+    "valid": false,
+    "support": 0.6611621712565862,
+    "option_p": null
+   },
+   {
+    "theory": "Grow the innermost colored square to completely fill the area enclosed by the outermost colored square.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9992903296951549
+     ],
+     [
+      "example 2",
+      0.9770226275868993
+     ],
+     [
+      "example 3",
+      0.9988304896998104
+     ]
+    ],
+    "valid": true,
+    "support": 0.9917144823272882,
+    "option_p": {
+     "A": 0.9984988180068379,
+     "B": 0.7772998613310332,
+     "C": 0.9996646499685825,
+     "D": 0.9997965729535535
+    }
+   },
+   {
+    "theory": "Increase the width of the central colored rectangle to match the width of the outermost colored rectangle while preserving height.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9980732657065162
+     ],
+     [
+      "example 2",
+      0.8175744852071107
+     ],
+     [
+      "example 3",
+      0.9914225147470267
+     ]
+    ],
+    "valid": true,
+    "support": 0.9356900885535513,
+    "option_p": {
+     "A": 0.9914225147487707,
+     "B": 0.5000000004260629,
+     "C": 0.998073265709408,
+     "D": 0.9988304897007344
+    }
+   },
+   {
+    "theory": "Extend the central colored rectangle to match the full height of the outer bounding rectangle while preserving its width.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9859363735808815
+     ],
+     [
+      "example 2",
+      0.952574126510078
+     ],
+     [
+      "example 3",
+      0.8519528002093588
+     ]
+    ],
+    "valid": true,
+    "support": 0.9301544334334394,
+    "option_p": null
+   },
+   {
+    "theory": "Make the central colored rectangle as tall as the outer bounding rectangle and as wide as the innermost colored rectangle.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8807970827075741
+     ],
+     [
+      "example 2",
+      0.9399133496385076
+     ],
+     [
+      "example 3",
+      0.9241418267964175
+     ]
+    ],
+    "valid": true,
+    "support": 0.9149507530474997,
+    "option_p": null
+   },
+   {
+    "theory": "Grow the innermost colored rectangle vertically to match the height of the outer bounding rectangle, keeping its horizontal extent unchanged.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9994472214476453
+     ],
+     [
+      "example 2",
+      0.9968273169315524
+     ],
+     [
+      "example 3",
+      0.9706877673159865
+     ]
+    ],
+    "valid": true,
+    "support": 0.9889874352317282,
+    "option_p": {
+     "A": 0.9890130584294349,
+     "B": 0.4378234996417308,
+     "C": 0.9975273770618894,
+     "D": 0.9984988180078923
+    }
+   },
+   {
+    "theory": "Expand the central colored rectangle to fill the vertical space between the top and bottom of the outer bounding rectangle, without changing its horizontal boundaries.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9988304896997791
+     ],
+     [
+      "example 2",
+      0.9859363735805706
+     ],
+     [
+      "example 3",
+      0.982013788134258
+     ]
+    ],
+    "valid": true,
+    "support": 0.9889268838048692,
+    "option_p": {
+     "A": 0.9933071487397591,
+     "B": 0.6224593316449951,
+     "C": 0.9990889486423158,
+     "D": 0.9994472214480905
+    }
+   },
+   {
+    "theory": "Expand the central colored rectangle to match the full height of the outer bounding rectangle while keeping its left and right boundaries unchanged.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9988304896997737
+     ],
+     [
+      "example 2",
+      0.9914225147460876
+     ],
+     [
+      "example 3",
+      0.9770226275902377
+     ]
+    ],
+    "valid": true,
+    "support": 0.9890918773453663,
+    "option_p": {
+     "A": 0.9975273770577653,
+     "B": 0.7310585788061335,
+     "C": 0.9994472214479337,
+     "D": 0.9995694429075568
+    }
+   },
+   {
+    "theory": "Extend the central colored rectangle vertically to fill the entire vertical span of the outermost colored rectangle, preserving its horizontal width.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169312979
+     ],
+     [
+      "example 2",
+      0.9933071487362883
+     ],
+     [
+      "example 3",
+      0.970687767300444
+     ]
+    ],
+    "valid": true,
+    "support": 0.9869407443226766,
+    "option_p": null
+   },
+   {
+    "theory": "Grow the innermost colored rectangle to span the full height of the outer bounding rectangle, without altering its horizontal extent.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9914225147467638
+     ],
+     [
+      "example 2",
+      0.9890130584254474
+     ],
+     [
+      "example 3",
+      0.8175744852902507
+     ]
+    ],
+    "valid": true,
+    "support": 0.9326700194874874,
+    "option_p": null
+   },
+   {
+    "theory": "Increase the vertical dimension of the innermost colored rectangle to match the height of the outermost colored rectangle, leaving its horizontal position unchanged.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9975273770581271
+     ],
+     [
+      "example 2",
+      0.9947798743668399
+     ],
+     [
+      "example 3",
+      0.9626731105456464
+     ]
+    ],
+    "valid": true,
+    "support": 0.9849934539902044,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Grow the innermost colored square to completely fill the area enclosed by the outermost colored square.",
+     "Expand the innermost colored rectangle to fill the bounding box of the entire colored region.",
+     "Increase the width of the central colored rectangle to match the width of the outermost colored rectangle while preserving height."
+    ],
+    "P": {
+     "A": 0.07994270793876365,
+     "B": 0.0005373734355231378,
+     "C": 0.3288188977208661,
+     "D": 0.5907010209048471
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Grow the innermost colored square to completely fill the area enclosed by the outermost colored square.",
+     "Grow the innermost colored rectangle vertically to match the height of the outer bounding rectangle, keeping its horizontal extent unchanged.",
+     "Expand the central colored rectangle to fill the vertical space between the top and bottom of the outer bounding rectangle, without changing its horizontal boundaries."
+    ],
+    "P": {
+     "A": 0.06801010550650133,
+     "B": 0.0005390699340326372,
+     "C": 0.3516605822718957,
+     "D": 0.5797902422875703
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Grow the innermost colored square to completely fill the area enclosed by the outermost colored square.",
+     "Expand the central colored rectangle to match the full height of the outer bounding rectangle while keeping its left and right boundaries unchanged.",
+     "Grow the innermost colored rectangle vertically to match the height of the outer bounding rectangle, keeping its horizontal extent unchanged."
+    ],
+    "P": {
+     "A": 0.08140131640614234,
+     "B": 0.0005588445191879632,
+     "C": 0.36481541183831856,
+     "D": 0.5532244272363511
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.08140131640614234,
+   "B": 0.0005588445191879632,
+   "C": 0.36481541183831856,
+   "D": 0.5532244272363511
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1935,
+   "ct": 85,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 637,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 636,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2221,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2221,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2221,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2221,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2219,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2219,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2219,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2219,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2224,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2224,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2224,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2224,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2766,
+   "ct": 97,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 676,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 640,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 678,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 643,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 647,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2229,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2229,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2229,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2229,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2862,
+   "ct": 109,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 643,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 647,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2524,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

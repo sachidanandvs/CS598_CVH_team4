@@ -1,0 +1,437 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "B",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "B>D": 0.014063625855196977,
+  "D>B": 0.9984988180217622
+ },
+ "duel_score": {
+  "B": 0.007782403916717362,
+  "D": 0.9922175960832826
+ },
+ "ranking": [
+  "D",
+  "B"
+ ],
+ "top_margin": 0.9922175960832826,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "The cone is rotated 30 degrees counter-clockwise, so its base appears tilted to the right.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.04742587367648906
+     ]
+    ],
+    "valid": false,
+    "support": 0.04742587367648906,
+    "option_p": null
+   },
+   {
+    "theory": "The cone has been moved along the y-axis, so its shadow is shifted to the right.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9859363736585615
+     ]
+    ],
+    "valid": true,
+    "support": 0.9859363736585615,
+    "option_p": {
+     "A": 0.26894142609821226,
+     "B": 0.993307148817191,
+     "C": 0.9046505398363811,
+     "D": 0.9947798743986354
+    }
+   },
+   {
+    "theory": "The cone has been moved along the z-axis, so it appears elevated from the surface.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      2.1444958637742982e-05
+     ]
+    ],
+    "valid": false,
+    "support": 2.1444958637742982e-05,
+    "option_p": null
+   },
+   {
+    "theory": "The cone's orientation and position are unchanged from the original image.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      9.237449576421165e-09
+     ]
+    ],
+    "valid": false,
+    "support": 9.237449576421165e-09,
+    "option_p": null
+   },
+   {
+    "theory": "The cone's base is tilted such that its right edge is lower than its left edge.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.006692851286784785
+     ]
+    ],
+    "valid": false,
+    "support": 0.006692851286784785,
+    "option_p": null
+   },
+   {
+    "theory": "The cone's shadow is elongated to the right, indicating movement along the positive y-axis.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.14804719961256574
+     ]
+    ],
+    "valid": false,
+    "support": 0.14804719961256574,
+    "option_p": null
+   },
+   {
+    "theory": "The cone appears to be rotated so that its apex points toward the upper right direction.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.07585817343179664
+     ]
+    ],
+    "valid": false,
+    "support": 0.07585817343179664,
+    "option_p": null
+   },
+   {
+    "theory": "The cone's shadow is shifted to the right and slightly forward, consistent with movement along the y-axis and z-axis.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.8175744707297357
+     ]
+    ],
+    "valid": true,
+    "support": 0.8175744707297357,
+    "option_p": {
+     "A": 0.22270014206175864,
+     "B": 0.5621765100805239,
+     "C": 0.26894142895217926,
+     "D": 0.977022627668721
+    }
+   },
+   {
+    "theory": "The cone is rotated 30 degrees counter-clockwise, so its base appears tilted with the right side lower than the left side.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.6224593324434066
+     ]
+    ],
+    "valid": true,
+    "support": 0.6224593324434066,
+    "option_p": null
+   },
+   {
+    "theory": "The cone has been moved along the positive y-axis, so its shadow is shifted to the right relative to the origin.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.9770226277535602
+     ]
+    ],
+    "valid": true,
+    "support": 0.9770226277535602,
+    "option_p": {
+     "A": 0.22270014473903782,
+     "B": 0.9859363737199455,
+     "C": 0.8175744876824136,
+     "D": 0.8807970842677446
+    }
+   },
+   {
+    "theory": "The cone's apex is now positioned above the origin, indicating upward movement along the z-axis.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.0005527785516034451
+     ]
+    ],
+    "valid": false,
+    "support": 0.0005527785516034451,
+    "option_p": null
+   },
+   {
+    "theory": "The cone's shadow is elongated and shifted to the right, indicating combined movement along the positive y-axis and z-axis.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.268941417487994
+     ]
+    ],
+    "valid": false,
+    "support": 0.268941417487994,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "The cone has been moved along the y-axis, so its shadow is shifted to the right."
+    ],
+    "P": {
+     "A": 0.0010545943119260122,
+     "B": 0.4254536841084048,
+     "C": 0.02719834661839844,
+     "D": 0.5462933749612707
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "The cone has been moved along the y-axis, so its shadow is shifted to the right.",
+     "The cone's shadow is shifted to the right and slightly forward, consistent with movement along the y-axis and z-axis."
+    ],
+    "P": {
+     "A": 0.0026776876912372872,
+     "B": 0.3060242460311678,
+     "C": 0.021499354124310713,
+     "D": 0.6697987121532842
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "The cone has been moved along the y-axis, so its shadow is shifted to the right.",
+     "The cone has been moved along the positive y-axis, so its shadow is shifted to the right relative to the origin.",
+     "The cone's shadow is shifted to the right and slightly forward, consistent with movement along the y-axis and z-axis."
+    ],
+    "P": {
+     "A": 0.003000231576688033,
+     "B": 0.5248374515849223,
+     "C": 0.034712068222771064,
+     "D": 0.43745024861561865
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.003000231576688033,
+   "B": 0.5248374515849223,
+   "C": 0.034712068222771064,
+   "D": 0.43745024861561865
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 7618,
+   "ct": 82,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 414,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 412,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 411,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 406,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2194,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 7774,
+   "ct": 83,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 411,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 412,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 410,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 417,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2199,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2199,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2199,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2199,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 7914,
+   "ct": 106,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 420,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 417,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 412,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 418,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2199,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2199,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2199,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2199,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3983,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 3983,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

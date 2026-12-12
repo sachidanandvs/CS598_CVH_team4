@@ -1,0 +1,155 @@
+{
+ "family": "generic",
+ "mode": "theories_confident",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "B": 0.0
+ },
+ "ranking": [
+  "B"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the front face of the box is visible",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.43782351986073637
+     ]
+    ],
+    "valid": false,
+    "support": 0.43782351986073637,
+    "option_p": null
+   },
+   {
+    "theory": "the box is rotated 90 degrees to the right from the first image",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.014063626695608811
+     ]
+    ],
+    "valid": false,
+    "support": 0.014063626695608811,
+    "option_p": null
+   },
+   {
+    "theory": "the background shows shelves with other cereal boxes",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.6791787155354401
+     ]
+    ],
+    "valid": true,
+    "support": 0.6791787155354401,
+    "option_p": {
+     "A": 0.00026119031034472703,
+     "B": 0.99908894864488,
+     "C": 4.539785241858139e-05
+    }
+   },
+   {
+    "theory": "the box is viewed from a higher angle than the first image",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.029312233135308785
+     ]
+    ],
+    "valid": false,
+    "support": 0.029312233135308785,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "the background shows shelves with other cereal boxes"
+    ],
+    "P": {
+     "A": 2.382369223486473e-07,
+     "B": 0.9999996705657753,
+     "C": 9.119730234643244e-08
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 2.382369223486473e-07,
+   "B": 0.9999996705657753,
+   "C": 9.119730234643244e-08
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 532,
+   "ct": 58,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 273,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 280,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 273,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 277,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

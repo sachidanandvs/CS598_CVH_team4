@@ -1,0 +1,388 @@
+{
+ "family": "kiva",
+ "mode": "theories_tied_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B",
+  "C"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.7772998663336158,
+  "A>C": 0.9914225131765484,
+  "B>A": 0.679178699175393,
+  "B>C": 0.9399133443558415,
+  "C>A": 0.5621765008857981,
+  "C>B": 0.37754067580180184
+ },
+ "duel_score": {
+  "A": 1.2636835897244865,
+  "B": 1.2321257506979084,
+  "C": 0.5041906595776051
+ },
+ "ranking": [
+  "A",
+  "B",
+  "C"
+ ],
+ "top_margin": 0.5490605835791114,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "rotated 180 degrees",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.9959298624462004
+     ]
+    ],
+    "valid": true,
+    "support": 0.9959298624462004,
+    "option_p": {
+     "A": 0.9626731165418836,
+     "B": 0.9770226283194641,
+     "C": 0.9859363738565504
+    }
+   },
+   {
+    "theory": "flipped vertically",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.437823516150117
+     ]
+    ],
+    "valid": false,
+    "support": 0.437823516150117,
+    "option_p": null
+   },
+   {
+    "theory": "reflected across horizontal axis",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.029312237574737044
+     ]
+    ],
+    "valid": false,
+    "support": 0.029312237574737044,
+    "option_p": null
+   },
+   {
+    "theory": "rotated by 180 degrees around its center point",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.991422514257461
+     ]
+    ],
+    "valid": true,
+    "support": 0.991422514257461,
+    "option_p": {
+     "A": 0.9706877681487199,
+     "B": 0.985936373889658,
+     "C": 0.9859363739484424
+    }
+   },
+   {
+    "theory": "rotated 90 degrees clockwise",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.777299867145137
+     ]
+    ],
+    "valid": true,
+    "support": 0.777299867145137,
+    "option_p": null
+   },
+   {
+    "theory": "rotated 270 degrees clockwise",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.9626731116957019
+     ]
+    ],
+    "valid": true,
+    "support": 0.9626731116957019,
+    "option_p": {
+     "A": 0.9770226278769051,
+     "B": 0.9859363737260538,
+     "C": 0.9626731109706352
+    }
+   },
+   {
+    "theory": "reflected across vertical axis",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.03732689521724013
+     ]
+    ],
+    "valid": false,
+    "support": 0.03732689521724013,
+    "option_p": null
+   },
+   {
+    "theory": "translated down and right",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.02931224470766433
+     ]
+    ],
+    "valid": false,
+    "support": 0.02931224470766433,
+    "option_p": null
+   },
+   {
+    "theory": "flipped horizontally",
+    "round": 3,
+    "checks": [
+     [
+      "the example",
+      0.43782351486494897
+     ]
+    ],
+    "valid": false,
+    "support": 0.43782351486494897,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "rotated 180 degrees",
+     "rotated by 180 degrees around its center point"
+    ],
+    "P": {
+     "A": 0.18866441690119096,
+     "B": 0.35528527265879906,
+     "C": 0.4560503104400099
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "rotated 180 degrees",
+     "rotated by 180 degrees around its center point",
+     "rotated 270 degrees clockwise"
+    ],
+    "P": {
+     "A": 0.2242007496160328,
+     "B": 0.400614352789287,
+     "C": 0.3751848975946802
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 1,
+    "valid_new": 0,
+    "survivors": [
+     "rotated 180 degrees",
+     "rotated by 180 degrees around its center point",
+     "rotated 270 degrees clockwise"
+    ],
+    "P": {
+     "A": 0.2242007496160328,
+     "B": 0.400614352789287,
+     "C": 0.3751848975946802
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.2242007496160328,
+   "B": 0.400614352789287,
+   "C": 0.3751848975946802
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 287,
+   "ct": 42,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 221,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 223,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 230,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 259,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 259,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 259,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 606,
+   "ct": 39,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 225,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 223,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 223,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 255,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 255,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 255,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 760,
+   "ct": 40,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 221,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 674,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 674,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 674,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 674,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 674,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 674,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

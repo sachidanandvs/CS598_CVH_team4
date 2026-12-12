@@ -1,0 +1,393 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "B": 0.0
+ },
+ "ranking": [
+  "B"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "The purple square remains in the same position as in step 1.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9046505386665498
+     ]
+    ],
+    "valid": true,
+    "support": 0.9046505386665498,
+    "option_p": {
+     "A": 0.9995694429179618,
+     "B": 0.9988304897162036,
+     "C": 0.9992903297155051,
+     "D": 0.993307148836801
+    }
+   },
+   {
+    "theory": "A black dot appears to the right of the purple square.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9770226277496573
+     ]
+    ],
+    "valid": true,
+    "support": 0.9770226277496573,
+    "option_p": {
+     "A": 8.315279285193743e-07,
+     "B": 0.999972464312437,
+     "C": 3.927863407325835e-07,
+     "D": 1.7603430034471476e-06
+    }
+   },
+   {
+    "theory": "The purple square is larger than in step 1.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      7.484626298260686e-05
+     ]
+    ],
+    "valid": false,
+    "support": 7.484626298260686e-05,
+    "option_p": null
+   },
+   {
+    "theory": "The purple square is rotated 45 degrees from its original orientation.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.0001233946191652927
+     ]
+    ],
+    "valid": false,
+    "support": 0.0001233946191652927,
+    "option_p": null
+   },
+   {
+    "theory": "The purple square is the same size as in step 1.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.7772998680788467
+     ]
+    ],
+    "valid": true,
+    "support": 0.7772998680788467,
+    "option_p": null
+   },
+   {
+    "theory": "The purple square is not rotated.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.985936373656836
+     ]
+    ],
+    "valid": true,
+    "support": 0.985936373656836,
+    "option_p": {
+     "A": 0.9997388096953155,
+     "B": 0.9999251537372874,
+     "C": 0.9997388096942584,
+     "D": 0.9241418269167262
+    }
+   },
+   {
+    "theory": "The purple square remains unchanged in size from step 1.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.9626731108999776
+     ]
+    ],
+    "valid": true,
+    "support": 0.9626731108999776,
+    "option_p": {
+     "A": 0.9995694429144896,
+     "B": 0.9998415637651156,
+     "C": 0.9995694429108591,
+     "D": 0.9994472214522294
+    }
+   },
+   {
+    "theory": "The purple square remains in its original position from step 1.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.851952801488469
+     ]
+    ],
+    "valid": true,
+    "support": 0.851952801488469,
+    "option_p": null
+   },
+   {
+    "theory": "The black dot is positioned outside the purple square.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.7772998659585002
+     ]
+    ],
+    "valid": true,
+    "support": 0.7772998659585002,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "A black dot appears to the right of the purple square.",
+     "The purple square remains in the same position as in step 1."
+    ],
+    "P": {
+     "A": 0.20139411643594896,
+     "B": 0.663579454795783,
+     "C": 0.12215172856707732,
+     "D": 0.012874700201190714
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 2,
+    "valid_new": 2,
+    "survivors": [
+     "The purple square is not rotated.",
+     "A black dot appears to the right of the purple square.",
+     "The purple square remains in the same position as in step 1."
+    ],
+    "P": {
+     "A": 0.2072157336174828,
+     "B": 0.6263655987351116,
+     "C": 0.15819045820309716,
+     "D": 0.008228209444308384
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 3,
+    "valid_new": 3,
+    "survivors": [
+     "The purple square is not rotated.",
+     "A black dot appears to the right of the purple square.",
+     "The purple square remains unchanged in size from step 1."
+    ],
+    "P": {
+     "A": 0.13300068721995767,
+     "B": 0.689451481790056,
+     "C": 0.13300068643196222,
+     "D": 0.04454714455802417
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.13300068721995767,
+   "B": 0.689451481790056,
+   "C": 0.13300068643196222,
+   "D": 0.04454714455802417
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 3604,
+   "ct": 62,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2169,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2167,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2166,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2169,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2507,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2507,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2507,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2507,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3745,
+   "ct": 51,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2168,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2162,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2500,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2500,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2500,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2500,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3776,
+   "ct": 58,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2167,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2168,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 2165,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2505,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

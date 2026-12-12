@@ -1,0 +1,365 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "B": 0.0
+ },
+ "ranking": [
+  "B"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the bottle is upright and facing forward",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.014063627500084051
+     ]
+    ],
+    "valid": false,
+    "support": 0.014063627500084051,
+    "option_p": null
+   },
+   {
+    "theory": "the label is fully visible and not partially cut off",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.11920292293060555
+     ]
+    ],
+    "valid": false,
+    "support": 0.11920292293060555,
+    "option_p": null
+   },
+   {
+    "theory": "the bottle is rotated 180 degrees from the first image",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.0953494658690889
+     ]
+    ],
+    "valid": false,
+    "support": 0.0953494658690889,
+    "option_p": null
+   },
+   {
+    "theory": "the bottle is lying on its side with the base touching the surface",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.2689414352084718
+     ]
+    ],
+    "valid": false,
+    "support": 0.2689414352084718,
+    "option_p": null
+   },
+   {
+    "theory": "the bottle is upright",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.0019267344916791091
+     ]
+    ],
+    "valid": false,
+    "support": 0.0019267344916791091,
+    "option_p": null
+   },
+   {
+    "theory": "the label is oriented the same as in the first image",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.5000000137129468
+     ]
+    ],
+    "valid": true,
+    "support": 0.5000000137129468,
+    "option_p": {
+     "A": 0.9992903296972164,
+     "B": 0.9241418272827555,
+     "C": 0.8807970845497174
+    }
+   },
+   {
+    "theory": "the bottle is rotated 90 degrees clockwise from the first image",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.029312233352668204
+     ]
+    ],
+    "valid": false,
+    "support": 0.029312233352668204,
+    "option_p": null
+   },
+   {
+    "theory": "the bottle is lying on its side with the neck pointing right",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.6791787012610205
+     ]
+    ],
+    "valid": true,
+    "support": 0.6791787012610205,
+    "option_p": {
+     "A": 0.06008665084594338,
+     "B": 0.9706877676610582,
+     "C": 0.8175744883276838
+    }
+   },
+   {
+    "theory": "the bottle is lying on its side with the neck pointing left",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.2227001457134271
+     ]
+    ],
+    "valid": false,
+    "support": 0.2227001457134271,
+    "option_p": null
+   },
+   {
+    "theory": "the bottle is rotated 90 degrees counterclockwise from the first image",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.029312233519105533
+     ]
+    ],
+    "valid": false,
+    "support": 0.029312233519105533,
+    "option_p": null
+   },
+   {
+    "theory": "the label text is oriented upside down relative to the first image",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.3208213239489887
+     ]
+    ],
+    "valid": false,
+    "support": 0.3208213239489887,
+    "option_p": null
+   },
+   {
+    "theory": "the bottle is tilted at a 45-degree angle from the first image",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.11920292212818351
+     ]
+    ],
+    "valid": false,
+    "support": 0.11920292212818351,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "the bottle is lying on its side with the neck pointing right",
+     "the label is oriented the same as in the first image"
+    ],
+    "P": {
+     "A": 0.2871264191999539,
+     "B": 0.6268703025242632,
+     "C": 0.08600327827578272
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "the bottle is lying on its side with the neck pointing right",
+     "the label is oriented the same as in the first image"
+    ],
+    "P": {
+     "A": 0.2871264191999539,
+     "B": 0.6268703025242632,
+     "C": 0.08600327827578272
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.2871264191999539,
+   "B": 0.6268703025242632,
+   "C": 0.08600327827578272
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 532,
+   "ct": 58,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 275,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 671,
+   "ct": 55,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 269,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 276,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 277,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 337,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 337,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 337,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 336,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 336,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 336,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 762,
+   "ct": 70,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 277,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 281,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 277,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 280,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

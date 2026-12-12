@@ -1,0 +1,1025 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.9999785550503808,
+  "A>C": 0.9999646437620339,
+  "A>D": 0.985936373060063,
+  "B>A": 0.7772998611746911,
+  "B>C": 0.9046505261034854,
+  "B>D": 0.3775406828054583,
+  "C>A": 0.9626731086399787,
+  "C>B": 0.9999251537739879,
+  "C>D": 0.9820137887219342,
+  "D>A": 0.9820137935910384,
+  "D>B": 0.9999869928696711,
+  "D>C": 0.9999989322972851
+ },
+ "duel_score": {
+  "A": 1.6319464042333847,
+  "B": 1.0298001841947975,
+  "C": 1.5199989744865483,
+  "D": 1.8182544370852696
+ },
+ "ranking": [
+  "D",
+  "A",
+  "C",
+  "B"
+ ],
+ "top_margin": 0.49803871026548774,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Shift the entire shape one cell diagonally down and to the left.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.99752737705704
+     ],
+     [
+      "example 2",
+      0.9914225147448166
+     ],
+     [
+      "example 3",
+      0.9241418267698935
+     ],
+     [
+      "example 4",
+      0.9706877672887
+     ],
+     [
+      "example 5",
+      0.989013058422044
+     ]
+    ],
+    "valid": true,
+    "support": 0.9871626793781502,
+    "option_p": {
+     "A": 0.9998766053808438,
+     "B": 0.9999251537370237,
+     "C": 0.9998415637640307,
+     "D": 0.9998766053808477
+    }
+   },
+   {
+    "theory": "Translate the shape by subtracting 1 from the row index and adding 1 to the column index for every cell.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9959298622161998
+     ],
+     [
+      "example 2",
+      0.98201378812997
+     ],
+     [
+      "example 3",
+      0.9890130584219847
+     ],
+     [
+      "example 4",
+      0.9399133496166888
+     ],
+     [
+      "example 5",
+      0.9770226275813765
+     ]
+    ],
+    "valid": true,
+    "support": 0.9859948340873828,
+    "option_p": {
+     "A": 0.9997965729534602,
+     "B": 0.9997388096899025,
+     "C": 0.9996646499684267,
+     "D": 0.9997965729534598
+    }
+   },
+   {
+    "theory": "Move each colored cell one position down and one position to the left.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9968273169307963
+     ],
+     [
+      "example 2",
+      0.9959298622162115
+     ],
+     [
+      "example 3",
+      0.9859363735768762
+     ],
+     [
+      "example 4",
+      0.9626731105152477
+     ],
+     [
+      "example 5",
+      0.9947798743645547
+     ]
+    ],
+    "valid": true,
+    "support": 0.9933683567721097,
+    "option_p": {
+     "A": 0.9998766053808478,
+     "B": 0.9999038976078732,
+     "C": 0.9998415637640307,
+     "D": 0.9998766053808471
+    }
+   },
+   {
+    "theory": "Apply a shear transformation that shifts each cell down by one row and left by one column.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.11920291740162942
+     ],
+     [
+      "example 2",
+      0.00669285126766565
+     ],
+     [
+      "example 3",
+      0.029312232730325974
+     ],
+     [
+      "example 4",
+      0.01098694158861632
+     ],
+     [
+      "example 5",
+      0.010986941581756756
+     ]
+    ],
+    "valid": false,
+    "support": 0.04262225832558211,
+    "option_p": null
+   },
+   {
+    "theory": "Move each colored cell one row up and one column left.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9975273770570283
+     ],
+     [
+      "example 2",
+      0.9959298622162025
+     ],
+     [
+      "example 3",
+      0.9968273169307691
+     ],
+     [
+      "example 4",
+      0.9890130584223279
+     ],
+     [
+      "example 5",
+      0.9914225147447798
+     ]
+    ],
+    "valid": true,
+    "support": 0.995426767737195,
+    "option_p": {
+     "A": 0.999876605380853,
+     "B": 0.9998766053808543,
+     "C": 0.9997388096898708,
+     "D": 0.9998766053808472
+    }
+   },
+   {
+    "theory": "Rotate the entire shape 90 degrees clockwise and then translate it one cell down.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.43782349929858244
+     ],
+     [
+      "example 2",
+      0.060086650407019715
+     ],
+     [
+      "example 3",
+      0.377540668935732
+     ],
+     [
+      "example 4",
+      0.18242551515697256
+     ],
+     [
+      "example 5",
+      0.3208213073974932
+     ]
+    ],
+    "valid": false,
+    "support": 0.32965274769719505,
+    "option_p": null
+   },
+   {
+    "theory": "Apply a diagonal shear: each cell moves one row up and one column left, but only if it is on the rightmost column of its original row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8519528040031403
+     ],
+     [
+      "example 2",
+      0.6224593313929333
+     ],
+     [
+      "example 3",
+      0.8519527983608295
+     ],
+     [
+      "example 4",
+      0.924141819563825
+     ],
+     [
+      "example 5",
+      0.6224593243767511
+     ]
+    ],
+    "valid": true,
+    "support": 0.812626688330182,
+    "option_p": null
+   },
+   {
+    "theory": "Only apply the transformation to cells that are on the top row of the input shape, shifting them down and left; leave all other cells unchanged.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.37754066893439536
+     ],
+     [
+      "example 2",
+      0.1824255149580649
+     ],
+     [
+      "example 3",
+      0.3208213074026424
+     ],
+     [
+      "example 4",
+      0.5000000002082708
+     ],
+     [
+      "example 5",
+      0.3775406688541945
+     ]
+    ],
+    "valid": false,
+    "support": 0.39397566134987577,
+    "option_p": null
+   },
+   {
+    "theory": "Move each colored cell one row up and one column left, but only if it is not on the top row of the input shape.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.8519528002070733
+     ],
+     [
+      "example 2",
+      0.7310585787639404
+     ],
+     [
+      "example 3",
+      0.9046505377243024
+     ],
+     [
+      "example 4",
+      0.8519528002572844
+     ],
+     [
+      "example 5",
+      0.679178692882204
+     ]
+    ],
+    "valid": true,
+    "support": 0.8349036792381501,
+    "option_p": null
+   },
+   {
+    "theory": "Translate every colored cell by subtracting 1 from its row index and adding 1 to its column index, unless the cell is in the first row of the input shape.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.6791786993204587
+     ],
+     [
+      "example 2",
+      0.7310585845365803
+     ],
+     [
+      "example 3",
+      0.8175744695693511
+     ],
+     [
+      "example 4",
+      0.8519528001430683
+     ],
+     [
+      "example 5",
+      0.5621765009750573
+     ]
+    ],
+    "valid": true,
+    "support": 0.7699411383923647,
+    "option_p": null
+   },
+   {
+    "theory": "Apply a diagonal shift: for each colored cell, move it one cell up and one cell left, but preserve its position if it is in the topmost row of the input.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.7310585788121889
+     ],
+     [
+      "example 2",
+      0.37754066885342646
+     ],
+     [
+      "example 3",
+      0.7772998612614225
+     ],
+     [
+      "example 4",
+      0.731058578761501
+     ],
+     [
+      "example 5",
+      0.3208213074021199
+     ]
+    ],
+    "valid": true,
+    "support": 0.6542394219221347,
+    "option_p": null
+   },
+   {
+    "theory": "Shift the entire shape diagonally by moving each cell one position up and one position to the left, except for cells that are in the top row, which remain unchanged.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.32082130755226834
+     ],
+     [
+      "example 2",
+      0.09534946235940057
+     ],
+     [
+      "example 3",
+      0.2227001389998313
+     ],
+     [
+      "example 4",
+      0.4378234992913901
+     ],
+     [
+      "example 5",
+      0.07585817326359791
+     ]
+    ],
+    "valid": false,
+    "support": 0.26917360205072255,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Move each colored cell one position down and one position to the left.",
+     "Shift the entire shape one cell diagonally down and to the left.",
+     "Translate the shape by subtracting 1 from the row index and adding 1 to the column index for every cell."
+    ],
+    "P": {
+     "A": 0.26438041232204956,
+     "B": 0.28205988348832794,
+     "C": 0.18917929186564952,
+     "D": 0.26438041232397286
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Move each colored cell one row up and one column left.",
+     "Move each colored cell one position down and one position to the left.",
+     "Shift the entire shape one cell diagonally down and to the left."
+    ],
+    "P": {
+     "A": 0.26235434907123667,
+     "B": 0.30089180570420326,
+     "C": 0.17439949615579045,
+     "D": 0.26235434906876953
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Move each colored cell one row up and one column left.",
+     "Move each colored cell one position down and one position to the left.",
+     "Shift the entire shape one cell diagonally down and to the left."
+    ],
+    "P": {
+     "A": 0.26235434907123667,
+     "B": 0.30089180570420326,
+     "C": 0.17439949615579045,
+     "D": 0.26235434906876953
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.26235434907123667,
+   "B": 0.30089180570420326,
+   "C": 0.17439949615579045,
+   "D": 0.26235434906876953
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 3183,
+   "ct": 81,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 634,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 706,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 598,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 706,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 716,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 608,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 716,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 634,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 706,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 598,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 706,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 638,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 602,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3446,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3456,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3456,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3456,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3456,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 4284,
+   "ct": 94,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 632,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 596,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 668,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 704,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 637,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 601,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 651,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 723,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 615,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 723,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 649,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 613,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 721,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3444,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3444,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3444,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3444,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 4424,
+   "ct": 143,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 647,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 719,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 611,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 719,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 655,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 727,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 619,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 691,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 727,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 656,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 728,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 620,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 692,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 728,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 654,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 726,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 618,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 726,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 3736,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

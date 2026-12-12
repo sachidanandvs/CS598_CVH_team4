@@ -1,0 +1,649 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "A",
+  "B",
+  "C"
+ ],
+ "eliminated": {
+  "D": "Change the color of the top-rightmost white cell to orange and fill all white cells to the right of it with light blue."
+ },
+ "duel_p": {
+  "A>B": 0.02297736978457976,
+  "A>C": 0.0373268872102664,
+  "B>A": 0.5,
+  "B>C": 0.5,
+  "C>A": 0.6224593312018546,
+  "C>B": 0.5
+ },
+ "duel_score": {
+  "A": 0.4689224628964958,
+  "B": 1.23851131510771,
+  "C": 1.292566221995794
+ },
+ "ranking": [
+  "C",
+  "B",
+  "A"
+ ],
+ "top_margin": 0.5,
+ "resolved": false,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Change the color of the top-rightmost white cell to orange and fill all white cells to the right of it with light blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9990889486416433
+     ],
+     [
+      "example 2",
+      0.8175744740090717
+     ],
+     [
+      "example 3",
+      0.9947798743660738
+     ]
+    ],
+    "valid": true,
+    "support": 0.9371477656722629,
+    "option_p": {
+     "A": 0.5621765011224534,
+     "B": 0.9770226276063385,
+     "C": 0.9820137881576135,
+     "D": 0.0003353500319305084
+    }
+   },
+   {
+    "theory": "Color the top-rightmost white cell orange and flood-fill all connected white cells to the right with light blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9046505377599467
+     ],
+     [
+      "example 2",
+      0.01798621188184592
+     ],
+     [
+      "example 3",
+      0.6791786928235426
+     ]
+    ],
+    "valid": false,
+    "support": 0.5339384808217784,
+    "option_p": null
+   },
+   {
+    "theory": "Replace the top-rightmost white cell with orange and extend light blue to all white cells in the same row to the right.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9046505307874732
+     ],
+     [
+      "example 2",
+      0.000911051360528559
+     ],
+     [
+      "example 3",
+      0.5000000004394748
+     ]
+    ],
+    "valid": false,
+    "support": 0.46852052752915885,
+    "option_p": null
+   },
+   {
+    "theory": "Turn the top-rightmost white cell orange and color all white cells in its row to the right light blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9933071479544234
+     ],
+     [
+      "example 2",
+      0.2689414273153149
+     ],
+     [
+      "example 3",
+      0.8807970858709844
+     ]
+    ],
+    "valid": false,
+    "support": 0.7143485537135742,
+    "option_p": null
+   },
+   {
+    "theory": "Color the top-leftmost white cell orange and fill all white cells in the same column below it with light blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9046505306913557
+     ],
+     [
+      "example 2",
+      0.01798621188068343
+     ],
+     [
+      "example 3",
+      0.9706877672943132
+     ]
+    ],
+    "valid": false,
+    "support": 0.6311081699554507,
+    "option_p": null
+   },
+   {
+    "theory": "Color the top-leftmost white cell orange and fill all white cells in the same row to the right with light blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.6224593316652949
+     ],
+     [
+      "example 2",
+      0.0004305570933114071
+     ],
+     [
+      "example 3",
+      0.5000000003795821
+     ]
+    ],
+    "valid": false,
+    "support": 0.3742966297127295,
+    "option_p": null
+   },
+   {
+    "theory": "Color the top-leftmost white cell orange and fill all white cells in the same column to the right with light blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.01406362811843871
+     ],
+     [
+      "example 2",
+      0.00033535003213939503
+     ],
+     [
+      "example 3",
+      0.09534946248802677
+     ]
+    ],
+    "valid": false,
+    "support": 0.036582813546201624,
+    "option_p": null
+   },
+   {
+    "theory": "Color the top-leftmost white cell orange and fill all white cells in the same row and column to the right with light blue.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.03732688505148608
+     ],
+     [
+      "example 2",
+      0.00026119031085277555
+     ],
+     [
+      "example 3",
+      0.09534947161835153
+     ]
+    ],
+    "valid": false,
+    "support": 0.044312515660230124,
+    "option_p": null
+   },
+   {
+    "theory": "Color the top-leftmost white cell orange and fill all white cells in the same row to the right with light blue, but only if there is no white cell above it in that row.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.8175744765678292
+     ],
+     [
+      "example 2",
+      0.014063624453697205
+     ],
+     [
+      "example 3",
+      0.7772998665980143
+     ]
+    ],
+    "valid": false,
+    "support": 0.5363126558731802,
+    "option_p": null
+   },
+   {
+    "theory": "Color the top-leftmost white cell orange and fill all white cells in the same row to the right with light blue, but only if the row has at least two white cells.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.8519528039989758
+     ],
+     [
+      "example 2",
+      0.002472622945630873
+     ],
+     [
+      "example 3",
+      0.8807970717665267
+     ]
+    ],
+    "valid": false,
+    "support": 0.5784074995703777,
+    "option_p": null
+   },
+   {
+    "theory": "Color the top-leftmost white cell orange and fill all white cells in the same row to the right with light blue, but only if the top-left cell is not part of a vertical gray strip.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.09534945944179726
+     ],
+     [
+      "example 2",
+      0.0009110511436361358
+     ],
+     [
+      "example 3",
+      0.029312228909638173
+     ]
+    ],
+    "valid": false,
+    "support": 0.04185757983169053,
+    "option_p": null
+   },
+   {
+    "theory": "Color the top-leftmost white cell orange and fill all white cells in the same row to the right with light blue, but only if the top-left cell is not adjacent to any gray cell above it.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0024726232474028375
+     ],
+     [
+      "example 2",
+      0.00015843616112816883
+     ],
+     [
+      "example 3",
+      0.0015011825347271018
+     ]
+    ],
+    "valid": false,
+    "support": 0.001377413981086036,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Change the color of the top-rightmost white cell to orange and fill all white cells to the right of it with light blue."
+    ],
+    "P": {
+     "A": 0.013048563747810816,
+     "B": 0.4321090376997631,
+     "C": 0.5548389895044917,
+     "D": 3.4090479343168377e-06
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Change the color of the top-rightmost white cell to orange and fill all white cells to the right of it with light blue."
+    ],
+    "P": {
+     "A": 0.013048563747810816,
+     "B": 0.4321090376997631,
+     "C": 0.5548389895044917,
+     "D": 3.4090479343168377e-06
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "Change the color of the top-rightmost white cell to orange and fill all white cells to the right of it with light blue."
+    ],
+    "P": {
+     "A": 0.013048563747810816,
+     "B": 0.4321090376997631,
+     "C": 0.5548389895044917,
+     "D": 3.4090479343168377e-06
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.013048563747810816,
+   "B": 0.4321090376997631,
+   "C": 0.5548389895044917,
+   "D": 3.4090479343168377e-06
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1503,
+   "ct": 106,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 646,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 646,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 282,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 645,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 285,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 645,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 282,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 642,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 1652,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2047,
+   "ct": 108,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 643,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 283,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 643,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 284,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 284,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 644,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 646,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 286,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 646,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2220,
+   "ct": 166,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 658,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 658,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 656,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 656,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 660,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 300,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 660,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 301,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 661,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1804,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1804,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1804,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1804,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1804,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1804,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

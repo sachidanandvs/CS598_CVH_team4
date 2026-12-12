@@ -1,0 +1,343 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "A": 0.0
+ },
+ "ranking": [
+  "A"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the chair is positioned in the corner of the room",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9706877677867658
+     ]
+    ],
+    "valid": true,
+    "support": 0.9706877677867658,
+    "option_p": {
+     "A": 0.9988304897214404,
+     "B": 0.998830489737571,
+     "C": 0.9990889486636628
+    }
+   },
+   {
+    "theory": "the table is partially visible in the foreground",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.7310585998459833
+     ]
+    ],
+    "valid": true,
+    "support": 0.7310585998459833,
+    "option_p": null
+   },
+   {
+    "theory": "there is a blue cable on the table",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9626731170821586
+     ]
+    ],
+    "valid": true,
+    "support": 0.9626731170821586,
+    "option_p": {
+     "A": 0.9998415637648574,
+     "B": 0.0019267343029513789,
+     "C": 0.8519528005086986
+    }
+   },
+   {
+    "theory": "the whiteboard is visible in the background",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9399133520161005
+     ]
+    ],
+    "valid": true,
+    "support": 0.9399133520161005,
+    "option_p": {
+     "A": 0.9998415637644122,
+     "B": 0.9995694429122942,
+     "C": 0.9999785550414562
+    }
+   },
+   {
+    "theory": "the table is visible in the foreground",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.2689414362375853
+     ]
+    ],
+    "valid": false,
+    "support": 0.2689414362375853,
+    "option_p": null
+   },
+   {
+    "theory": "the chair is facing towards the viewer",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.11920291996455717
+     ]
+    ],
+    "valid": false,
+    "support": 0.11920291996455717,
+    "option_p": null
+   },
+   {
+    "theory": "the blue cable is on the table",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9525741243229864
+     ]
+    ],
+    "valid": true,
+    "support": 0.9525741243229864,
+    "option_p": null
+   },
+   {
+    "theory": "the whiteboard is on the wall behind the chair",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9980732657258878
+     ]
+    ],
+    "valid": true,
+    "support": 0.9980732657258878,
+    "option_p": {
+     "A": 0.9999869928762148,
+     "B": 0.9998766053822086,
+     "C": 0.9999832985702666
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "the chair is positioned in the corner of the room",
+     "there is a blue cable on the table",
+     "the whiteboard is visible in the background"
+    ],
+    "P": {
+     "A": 0.551703452234179,
+     "B": 0.14596348885971158,
+     "C": 0.3023330589061093
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "the whiteboard is on the wall behind the chair",
+     "the chair is positioned in the corner of the room",
+     "there is a blue cable on the table"
+    ],
+    "P": {
+     "A": 0.5381834275267501,
+     "B": 0.2044027057453568,
+     "C": 0.25741386672789324
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 0,
+    "valid_new": 0,
+    "survivors": [
+     "the whiteboard is on the wall behind the chair",
+     "the chair is positioned in the corner of the room",
+     "there is a blue cable on the table"
+    ],
+    "P": {
+     "A": 0.5381834275267501,
+     "B": 0.2044027057453568,
+     "C": 0.25741386672789324
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.5381834275267501,
+   "B": 0.2044027057453568,
+   "C": 0.25741386672789324
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 532,
+   "ct": 49,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 275,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 273,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 273,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 273,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 333,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 643,
+   "ct": 46,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 275,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 717,
+   "ct": 48,
+   "cached": true
+  }
+ ]
+}

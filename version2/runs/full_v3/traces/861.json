@@ -1,0 +1,295 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "B"
+ ],
+ "eliminated": {
+  "C": "For each connected component of shaded cells, if its size is even, color it red; if odd, color it blue.",
+  "D": "For each connected component of shaded cells, if its size is even, color it red; if odd, color it blue."
+ },
+ "duel_p": {
+  "A>B": 0.26894141551050293,
+  "B>A": 0.022977371039038345
+ },
+ "duel_score": {
+  "A": 0.6229820222357323,
+  "B": 0.3770179777642677
+ },
+ "ranking": [
+  "A",
+  "B"
+ ],
+ "top_margin": 0.6229820222357323,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Color every cell that is part of a connected component of size 2 or 3 red, and every cell that is part of a connected component of size 4 or more blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.7772998612371622
+     ],
+     [
+      "example 2",
+      0.37754066888511373
+     ],
+     [
+      "example 3",
+      0.14804719621999332
+     ]
+    ],
+    "valid": false,
+    "support": 0.43429590878075647,
+    "option_p": null
+   },
+   {
+    "theory": "For each connected component of shaded cells, if its size is even, color it red; if odd, color it blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.731058578659332
+     ],
+     [
+      "example 2",
+      0.9947798737483542
+     ],
+     [
+      "example 3",
+      0.7772998663741854
+     ]
+    ],
+    "valid": true,
+    "support": 0.8343794395939571,
+    "option_p": {
+     "A": 0.11920291754709957,
+     "B": 0.7310585792213901,
+     "C": 0.03732688964462287,
+     "D": 0.0011695103019222811
+    }
+   },
+   {
+    "theory": "Replace every shaded cell with a colored cell: if the cell is in a row with an odd number of shaded cells, color it red; otherwise, color it blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9770226291749345
+     ],
+     [
+      "example 2",
+      0.6791787122789654
+     ],
+     [
+      "example 3",
+      0.3208213009142935
+     ]
+    ],
+    "valid": true,
+    "support": 0.6590075474560645,
+    "option_p": {
+     "A": 0.14804719826510407,
+     "B": 0.7310585790374381,
+     "C": 0.022977372506361362,
+     "D": 0.000709670305839103
+    }
+   },
+   {
+    "theory": "Color a cell red if it is the topmost or leftmost cell in its connected component; otherwise, color it blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8175744740238825
+     ],
+     [
+      "example 2",
+      0.8519528001231129
+     ],
+     [
+      "example 3",
+      0.18242551499308657
+     ]
+    ],
+    "valid": false,
+    "support": 0.6173175963800274,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "For each connected component of shaded cells, if its size is even, color it red; if odd, color it blue.",
+     "Replace every shaded cell with a colored cell: if the cell is in a row with an odd number of shaded cells, color it red; otherwise, color it blue."
+    ],
+    "P": {
+     "A": 0.05053696519892532,
+     "B": 0.9372734003127544,
+     "C": 0.01183232913559454,
+     "D": 0.0003573053527257423
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.05053696519892532,
+   "B": 0.9372734003127544,
+   "C": 0.01183232913559454,
+   "D": 0.0003573053527257423
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 132,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 693,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 693,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 693,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 690,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 681,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2263,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2272,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

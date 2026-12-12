@@ -1,0 +1,283 @@
+{
+ "family": "kiva",
+ "mode": "theories_tied_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "B": 0.0
+ },
+ "ranking": [
+  "B"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "rotated 90 degrees clockwise",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.0005527785572418267
+     ]
+    ],
+    "valid": false,
+    "support": 0.0005527785572418267,
+    "option_p": null
+   },
+   {
+    "theory": "scaled horizontally by 2.5",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.9890130586221405
+     ]
+    ],
+    "valid": true,
+    "support": 0.9890130586221405,
+    "option_p": {
+     "A": 7.484626274370918e-05,
+     "B": 0.5621765171846879,
+     "C": 0.1480472125993298
+    }
+   },
+   {
+    "theory": "translated right by 100 pixels",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.6791787116313505
+     ]
+    ],
+    "valid": true,
+    "support": 0.6791787116313505,
+    "option_p": {
+     "A": 0.9525741279858543,
+     "B": 0.008577487122790509,
+     "C": 0.008577486238494716
+    }
+   },
+   {
+    "theory": "applied perspective distortion",
+    "round": 1,
+    "checks": [
+     [
+      "the example",
+      0.7310585936658262
+     ]
+    ],
+    "valid": true,
+    "support": 0.7310585936658262,
+    "option_p": {
+     "A": 0.06008665982538177,
+     "B": 0.6224593669189669,
+     "C": 0.622459353599343
+    }
+   },
+   {
+    "theory": "flipped left-right",
+    "round": 2,
+    "checks": [
+     [
+      "the example",
+      0.060086652033335394
+     ]
+    ],
+    "valid": false,
+    "support": 0.060086652033335394,
+    "option_p": null
+   },
+   {
+    "theory": "colour changed from green to blue",
+    "round": 3,
+    "checks": [
+     [
+      "the example",
+      3.7266388381471297e-06
+     ]
+    ],
+    "valid": false,
+    "support": 3.7266388381471297e-06,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "scaled horizontally by 2.5",
+     "applied perspective distortion",
+     "translated right by 100 pixels"
+    ],
+    "P": {
+     "A": 0.14622411835345325,
+     "B": 0.6828241427268525,
+     "C": 0.17095173891969426
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 1,
+    "valid_new": 0,
+    "survivors": [
+     "scaled horizontally by 2.5",
+     "applied perspective distortion",
+     "translated right by 100 pixels"
+    ],
+    "P": {
+     "A": 0.14622411835345325,
+     "B": 0.6828241427268525,
+     "C": 0.17095173891969426
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 1,
+    "valid_new": 0,
+    "survivors": [
+     "scaled horizontally by 2.5",
+     "applied perspective distortion",
+     "translated right by 100 pixels"
+    ],
+    "P": {
+     "A": 0.14622411835345325,
+     "B": 0.6828241427268525,
+     "C": 0.17095173891969426
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.14622411835345325,
+   "B": 0.6828241427268525,
+   "C": 0.17095173891969426
+  },
+  "loop_answer": "B",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 244,
+   "ct": 41,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 182,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 183,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 184,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 179,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 255,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 255,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 255,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 359,
+   "ct": 38,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 179,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 377,
+   "ct": 40,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 182,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

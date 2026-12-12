@@ -1,0 +1,455 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "D",
+  "E"
+ ],
+ "eliminated": {
+  "B": "Mirror-image symmetry",
+  "C": "Mirror-image symmetry",
+  "F": "Mirror-image symmetry",
+  "G": "Mirror-image symmetry",
+  "H": "Mirror-image symmetry"
+ },
+ "duel_p": {
+  "A>D": 0.001169510021090043,
+  "A>E": 0.9947798754066867,
+  "D>A": 0.9999999006880194,
+  "D>E": 0.9999999397642293,
+  "E>A": 0.9626731149315424,
+  "E>D": 0.000335350174059418
+ },
+ "duel_score": {
+  "A": 0.5166381849041074,
+  "D": 1.9992474901285497,
+  "E": 0.48411432496734297
+ },
+ "ranking": [
+  "D",
+  "A",
+  "E"
+ ],
+ "top_margin": 0.9994151953334647,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Symmetrical pair facing each other",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.5621767292477926
+     ],
+     [
+      "example 2",
+      0.02931224277071754
+     ],
+     [
+      "example 3",
+      0.2689415686677241
+     ],
+     [
+      "example 4",
+      0.06008672906064954
+     ],
+     [
+      "example 5",
+      0.999903897603406
+     ],
+     [
+      "example 6",
+      0.9998415637701822
+     ]
+    ],
+    "valid": false,
+    "support": 0.5781900976699509,
+    "option_p": null
+   },
+   {
+    "theory": "Central radial symmetry",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.1480472373373249
+     ],
+     [
+      "example 2",
+      0.9046505418354646
+     ],
+     [
+      "example 3",
+      0.9999832985707976
+     ],
+     [
+      "example 4",
+      0.9999977396749756
+     ],
+     [
+      "example 5",
+      0.010986944427855434
+     ],
+     [
+      "example 6",
+      0.3775407383627915
+     ]
+    ],
+    "valid": false,
+    "support": 0.6860439111562708,
+    "option_p": null
+   },
+   {
+    "theory": "Mirror-image symmetry",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9626731193198378
+     ],
+     [
+      "example 2",
+      0.8807971004725987
+     ],
+     [
+      "example 3",
+      0.999569442890488
+     ],
+     [
+      "example 4",
+      0.9990889490166657
+     ],
+     [
+      "example 5",
+      0.977022630148959
+     ],
+     [
+      "example 6",
+      0.9914225145323224
+     ]
+    ],
+    "valid": true,
+    "support": 0.9859553311816546,
+    "option_p": {
+     "A": 0.9968273182747975,
+     "B": 0.0004305572196662176,
+     "C": 0.06008668694829921,
+     "D": 0.9770226308224117,
+     "E": 0.8807971116274704,
+     "F": 7.484626271101757e-05,
+     "G": 0.008577489540124073,
+     "H": 0.005220127260455607
+    }
+   },
+   {
+    "theory": "Two identical objects arranged symmetrically",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.01406362939841512
+     ],
+     [
+      "example 2",
+      0.010986945145015005
+     ],
+     [
+      "example 3",
+      0.9626731251735001
+     ],
+     [
+      "example 4",
+      0.04742590320285838
+     ],
+     [
+      "example 5",
+      0.999290329666866
+     ],
+     [
+      "example 6",
+      0.999841563770369
+     ]
+    ],
+    "valid": false,
+    "support": 0.6046589102424018,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Mirror-image symmetry"
+    ],
+    "P": {
+     "A": 0.862736559413568,
+     "B": 1.1827764876345294e-06,
+     "C": 0.00017553965291737511,
+     "D": 0.11675865918792948,
+     "E": 0.020289618479758603,
+     "F": 2.746175001182129e-07,
+     "G": 2.3756704705373284e-05,
+     "H": 1.4409167133508063e-05
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.862736559413568,
+   "B": 1.1827764876345294e-06,
+   "C": 0.00017553965291737511,
+   "D": 0.11675865918792948,
+   "E": 0.020289618479758603,
+   "F": 2.746175001182129e-07,
+   "G": 2.3756704705373284e-05,
+   "H": 1.4409167133508063e-05
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 33,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

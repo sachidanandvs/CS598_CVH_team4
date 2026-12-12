@@ -1,0 +1,459 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {
+  "A>B": 0.0002611903579603492,
+  "A>C": 0.022977372544388742,
+  "A>D": 0.029312233613242346,
+  "B>A": 0.9933071492986086,
+  "B>C": 0.9770226305499425,
+  "B>D": 0.8175744695262777,
+  "C>A": 0.14804720179063333,
+  "C>B": 0.0015011819136734358,
+  "C>D": 0.09534945975773547,
+  "D>A": 0.5621765008857981,
+  "D>B": 0.017986209764695435,
+  "D>C": 0.4378234991142019
+ },
+ "duel_score": {
+  "A": 0.6745099722702756,
+  "B": 2.8840778336692496,
+  "C": 0.9035371706267546,
+  "D": 1.53787502343372
+ },
+ "ranking": [
+  "B",
+  "D",
+  "C",
+  "A"
+ ],
+ "top_margin": 0.8997941298807911,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Replace every blue cell with the color of the nearest non-blue cell in the input.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.06008665041817036
+     ],
+     [
+      "example 2",
+      0.9770226275832681
+     ]
+    ],
+    "valid": false,
+    "support": 0.5185546390007192,
+    "option_p": null
+   },
+   {
+    "theory": "For each cell, if it is not blue, change its color to the color of the blue cell directly above it (or to the color of the cell above if there is no blue cell above).",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.00857748526121858
+     ],
+     [
+      "example 2",
+      0.09534946235548693
+     ]
+    ],
+    "valid": false,
+    "support": 0.051963473808352756,
+    "option_p": null
+   },
+   {
+    "theory": "Color every cell that is adjacent (horizontally or vertically) to a non-blue cell with the color of that non-blue cell.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.02297737243429646
+     ],
+     [
+      "example 2",
+      0.9399133496202827
+     ]
+    ],
+    "valid": false,
+    "support": 0.4814453610272896,
+    "option_p": null
+   },
+   {
+    "theory": "Invert the color of every cell that is adjacent to a non-blue cell, while leaving non-blue cells unchanged.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.01798621188088774
+     ],
+     [
+      "example 2",
+      0.8519528001043131
+     ]
+    ],
+    "valid": false,
+    "support": 0.4349695059926004,
+    "option_p": null
+   },
+   {
+    "theory": "For each non-blue cell, change the color of all adjacent (horizontally or vertically) blue cells to match its color.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.008577485273222444
+     ],
+     [
+      "example 2",
+      0.5621765009707079
+     ]
+    ],
+    "valid": false,
+    "support": 0.2853769931219652,
+    "option_p": null
+   },
+   {
+    "theory": "Color every blue cell with the color of the nearest non-blue cell in the 4-directional neighborhood.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.11920291736467482
+     ],
+     [
+      "example 2",
+      0.970687767290636
+     ]
+    ],
+    "valid": false,
+    "support": 0.5449453423276555,
+    "option_p": null
+   },
+   {
+    "theory": "Replace every blue cell with the color of the non-blue cell that is closest to it, breaking ties by row-major order.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.037326889520879515
+     ],
+     [
+      "example 2",
+      0.8519528001191922
+     ]
+    ],
+    "valid": false,
+    "support": 0.4446398448200358,
+    "option_p": null
+   },
+   {
+    "theory": "For each non-blue cell, propagate its color to all adjacent blue cells in a single step.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.01798621191962315
+     ],
+     [
+      "example 2",
+      0.6791786927851851
+     ]
+    ],
+    "valid": false,
+    "support": 0.3485824523524041,
+    "option_p": null
+   },
+   {
+    "theory": "For each non-blue cell, change the color of all adjacent (horizontally or vertically) blue cells to match its color, and repeat this process for all newly changed cells until no more changes occur.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.014063628126024215
+     ],
+     [
+      "example 2",
+      0.5000000001650372
+     ]
+    ],
+    "valid": false,
+    "support": 0.2570318141455307,
+    "option_p": null
+   },
+   {
+    "theory": "Invert the color of every blue cell that is adjacent to a non-blue cell, while leaving non-blue cells unchanged.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.09534946235514118
+     ],
+     [
+      "example 2",
+      0.9859363735771255
+     ]
+    ],
+    "valid": false,
+    "support": 0.5406429179661333,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 2,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   }
+  ],
+  "P_loop": null,
+  "loop_answer": null,
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1131,
+   "ct": 118,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 709,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 421,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 444,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 718,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 430,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 715,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 427,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1341,
+   "ct": 101,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 717,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 429,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 713,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 425,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 717,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 429,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 711,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 423,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1491,
+   "ct": 121,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 444,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 716,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 428,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 1720,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

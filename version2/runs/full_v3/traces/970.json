@@ -1,0 +1,352 @@
+{
+ "family": "generic",
+ "mode": "theories_confident",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "A": 0.0
+ },
+ "ranking": [
+  "A"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "the shape remains a circle",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.999999168472072
+     ]
+    ],
+    "valid": true,
+    "support": 0.999999168472072,
+    "option_p": {
+     "A": 0.9999952149055099,
+     "B": 0.9984988180068031,
+     "C": 0.9241418194815524,
+     "D": 0.9859363735798363
+    }
+   },
+   {
+    "theory": "the shape is rotated by 30 degrees counter-clockwise",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9995694429084947
+     ]
+    ],
+    "valid": true,
+    "support": 0.9995694429084947,
+    "option_p": null
+   },
+   {
+    "theory": "the center of the shape is unchanged",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.999996273361165
+     ]
+    ],
+    "valid": true,
+    "support": 0.999996273361165,
+    "option_p": {
+     "A": 0.9999921107355496,
+     "B": 0.9999785550413751,
+     "C": 0.9999417087275252,
+     "D": 0.9999546021475961
+    }
+   },
+   {
+    "theory": "the shape's orientation is consistent with a 30-degree rotation from the original",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9997965729534977
+     ]
+    ],
+    "valid": true,
+    "support": 0.9997965729534977,
+    "option_p": {
+     "A": 0.0019267342938150882,
+     "B": 0.014063626432195952,
+     "C": 0.00026119031017487554,
+     "D": 0.00012339461916870663
+    }
+   },
+   {
+    "theory": "the shape is still a circle",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9999991684720719
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999991684720719,
+    "option_p": {
+     "A": 0.99999521490551,
+     "B": 0.9933071487388205,
+     "C": 0.8519528020134868,
+     "D": 0.9859363735796182
+    }
+   },
+   {
+    "theory": "the shape is rotated relative to the original",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9999251537370885
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999251537370885,
+    "option_p": null
+   },
+   {
+    "theory": "the shape's major axis is aligned with the direction of rotation",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      1.4449802095328745e-07
+     ]
+    ],
+    "valid": false,
+    "support": 1.4449802095328745e-07,
+    "option_p": null
+   },
+   {
+    "theory": "the shape is symmetric about the center point",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9999038976080195
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999038976080195,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "the shape remains a circle",
+     "the center of the shape is unchanged",
+     "the shape's orientation is consistent with a 30-degree rotation from the original"
+    ],
+    "P": {
+     "A": 0.43240276886486545,
+     "B": 0.3905939227233618,
+     "C": 0.08898783594779959,
+     "D": 0.0880154724639732
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "the shape remains a circle",
+     "the shape is still a circle",
+     "the center of the shape is unchanged"
+    ],
+    "P": {
+     "A": 0.7195059483143684,
+     "B": 0.10880311640941909,
+     "C": 0.08389803991387651,
+     "D": 0.08779289536233598
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.7195059483143684,
+   "B": 0.10880311640941909,
+   "C": 0.08389803991387651,
+   "D": 0.08779289536233598
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1788,
+   "ct": 55,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 345,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 352,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 347,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 356,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 694,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1905,
+   "ct": 43,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 346,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 352,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 348,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

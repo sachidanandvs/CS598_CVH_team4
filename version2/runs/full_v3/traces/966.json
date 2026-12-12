@@ -1,0 +1,254 @@
+{
+ "family": "generic",
+ "mode": "theories_confident",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "B": 0.0
+ },
+ "ranking": [
+  "B"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "The cone is rotated 30 degrees counter-clockwise when viewed from above, so its base appears tilted to the right.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.006692851367464275
+     ]
+    ],
+    "valid": false,
+    "support": 0.006692851367464275,
+    "option_p": null
+   },
+   {
+    "theory": "The cone has been moved along the y-axis and up, so it is now positioned higher and to the right in the scene.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.0024726229391398686
+     ]
+    ],
+    "valid": false,
+    "support": 0.0024726229391398686,
+    "option_p": null
+   },
+   {
+    "theory": "The cone's shadow is cast to the left and slightly behind it, indicating the light source is from the upper right.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.0011695104388879437
+     ]
+    ],
+    "valid": false,
+    "support": 0.0011695104388879437,
+    "option_p": null
+   },
+   {
+    "theory": "The cone's apex is pointing towards the upper right, consistent with a 30-degree counter-clockwise rotation from its original orientation.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      5.8291272497953904e-05
+     ]
+    ],
+    "valid": false,
+    "support": 5.8291272497953904e-05,
+    "option_p": null
+   },
+   {
+    "theory": "The cone's base is tilted such that its edge appears to the right and slightly up from the viewer's perspective.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.004070137839297157
+     ]
+    ],
+    "valid": false,
+    "support": 0.004070137839297157,
+    "option_p": null
+   },
+   {
+    "theory": "The cone is positioned higher in the frame compared to its original location.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.3208213039559236
+     ]
+    ],
+    "valid": false,
+    "support": 0.3208213039559236,
+    "option_p": null
+   },
+   {
+    "theory": "The cone's shadow is cast to the left, indicating the light source is from the right.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.001169510020935941
+     ]
+    ],
+    "valid": false,
+    "support": 0.001169510020935941,
+    "option_p": null
+   },
+   {
+    "theory": "The cone's apex is no longer pointing straight up, but is angled towards the upper right.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.5000000022269738
+     ]
+    ],
+    "valid": true,
+    "support": 0.5000000022269738,
+    "option_p": {
+     "A": 0.04742587360697875,
+     "B": 0.9820137882253904,
+     "C": 0.3775406706100987,
+     "D": 0.9525741267847074
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [],
+    "P": null,
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "The cone's apex is no longer pointing straight up, but is angled towards the upper right."
+    ],
+    "P": {
+     "A": 0.000660831821816578,
+     "B": 0.7246900066939386,
+     "C": 0.008050579663871509,
+     "D": 0.2665985818203733
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.000660831821816578,
+   "B": 0.7246900066939386,
+   "C": 0.008050579663871509,
+   "D": 0.2665985818203733
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 2
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 7885,
+   "ct": 113,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 685,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 687,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 8083,
+   "ct": 80,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2461,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2461,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2461,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2461,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

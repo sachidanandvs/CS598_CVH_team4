@@ -1,0 +1,388 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B"
+ ],
+ "eliminated": {
+  "A": "Set the top row to gray if all three cells are the same color, otherwise set the top-left, center, and bottom-right cells to gray if they form a diagonal pattern of different colors.",
+  "C": "Set the top row to gray if all three cells are the same color, otherwise set the top-left, center, and bottom-right cells to gray if they form a diagonal pattern of different colors.",
+  "D": "Set the top row to gray if all three cells are the same color, otherwise set the top-left, center, and bottom-right cells to gray if they form a diagonal pattern of different colors."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "B": 0.0
+ },
+ "ranking": [
+  "B"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Set the top row to gray if all three cells are the same color, otherwise set the top-left, center, and bottom-right cells to gray if they form a diagonal pattern of different colors.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9997388096899982
+     ],
+     [
+      "example 2",
+      0.6224593338005039
+     ],
+     [
+      "example 3",
+      0.9998766053808974
+     ],
+     [
+      "example 4",
+      0.9626731154501863
+     ],
+     [
+      "example 5",
+      0.9399133516980539
+     ]
+    ],
+    "valid": true,
+    "support": 0.9755504705547839,
+    "option_p": {
+     "A": 0.006692851276345001,
+     "B": 0.9890130584930872,
+     "C": 0.001926734298279001,
+     "D": 7.484626298475261e-05
+    }
+   },
+   {
+    "theory": "If the input grid has all cells the same color, output a grid with the top row gray and the rest white. Otherwise, output a grid with gray cells at positions (0,2), (1,1), and (2,0) if the input has a checkerboard-like color pattern, otherwise output gray at (0,2) and (2,0).",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999986290421394
+     ],
+     [
+      "example 2",
+      0.9241418206699513
+     ],
+     [
+      "example 3",
+      0.9999993524054334
+     ],
+     [
+      "example 4",
+      0.9046505420050444
+     ],
+     [
+      "example 5",
+      0.6791786940118143
+     ]
+    ],
+    "valid": true,
+    "support": 0.9571975860306421,
+    "option_p": null
+   },
+   {
+    "theory": "For each 3x3 grid, if all 9 cells are identical, make the top row gray. Otherwise, if the grid has exactly two distinct colors, make the center cell gray and the top-right cell gray. Otherwise, make the top-left, center, and bottom-right cells gray.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.999989870012643
+     ],
+     [
+      "example 2",
+      0.9525741295458978
+     ],
+     [
+      "example 3",
+      0.9999921107355337
+     ],
+     [
+      "example 4",
+      0.989013058600266
+     ],
+     [
+      "example 5",
+      0.9933071479737992
+     ]
+    ],
+    "valid": true,
+    "support": 0.9955755468305605,
+    "option_p": {
+     "A": 0.07585817328501299,
+     "B": 0.9959298622275414,
+     "C": 0.01406362644106148,
+     "D": 0.00012339461916959987
+    }
+   },
+   {
+    "theory": "If the grid is monochromatic, set the top row to gray. If the grid has two colors, set the center cell and top-right cell to gray. If the grid has three colors, set the top-left, center, and bottom-right cells to gray.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999982396569966
+     ],
+     [
+      "example 2",
+      0.997527377057517
+     ],
+     [
+      "example 3",
+      0.9999989322970028
+     ],
+     [
+      "example 4",
+      0.991422514761048
+     ],
+     [
+      "example 5",
+      0.9988304896998768
+     ]
+    ],
+    "valid": true,
+    "support": 0.9990887596778483,
+    "option_p": {
+     "A": 0.02297737244213474,
+     "B": 0.9975273770646614,
+     "C": 0.006692851271804354,
+     "D": 7.484626298546333e-05
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "If the grid is monochromatic, set the top row to gray. If the grid has two colors, set the center cell and top-right cell to gray. If the grid has three colors, set the top-left, center, and bottom-right cells to gray.",
+     "For each 3x3 grid, if all 9 cells are identical, make the top row gray. Otherwise, if the grid has exactly two distinct colors, make the center cell gray and the top-right cell gray. Otherwise, make the top-left, center, and bottom-right cells gray.",
+     "Set the top row to gray if all three cells are the same color, otherwise set the top-left, center, and bottom-right cells to gray if they form a diagonal pattern of different colors."
+    ],
+    "P": {
+     "A": 0.00015821247544132492,
+     "B": 0.9998087912357092,
+     "C": 3.239354590488949e-05,
+     "D": 6.027429445440667e-07
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.00015821247544132492,
+   "B": 0.9998087912357092,
+   "C": 3.239354590488949e-05,
+   "D": 6.027429445440667e-07
+  },
+  "loop_answer": "B",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 3219,
+   "ct": 241,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 732,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 716,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 716,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 716,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 716,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 716,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3540,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3540,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3540,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3540,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3546,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3546,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3546,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3546,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3525,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3525,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3525,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 3525,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

@@ -1,0 +1,1376 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "G",
+ "answer_before_round2": "G",
+ "shortlist": [
+  "A",
+  "B",
+  "C",
+  "E",
+  "F",
+  "G",
+  "H"
+ ],
+ "eliminated": {
+  "D": "symmetrical patterns"
+ },
+ "duel_p": {
+  "A>B": 0.37754067580180184,
+  "A>C": 0.01798620709984798,
+  "A>E": 0.03732688372982708,
+  "A>F": 0.00015843615112263055,
+  "A>G": 0.00026119029441204673,
+  "A>H": 0.182425528251267,
+  "B>A": 0.9770226283337323,
+  "B>C": 0.02931222947940706,
+  "B>E": 0.022977372544388742,
+  "B>F": 0.0004305571726603157,
+  "B>G": 0.0009110512663499949,
+  "B>H": 0.029312233401250783,
+  "C>A": 0.9859363752424565,
+  "C>B": 0.03732688988752763,
+  "C>E": 0.006692850961433767,
+  "C>F": 0.0002034269393903433,
+  "C>G": 0.00033535000856628634,
+  "C>H": 0.001926734809290243,
+  "E>A": 0.8807970748488296,
+  "E>B": 0.09534946618445303,
+  "E>C": 0.004070136896681536,
+  "E>F": 0.00020342693975733983,
+  "E>G": 0.00033535021400335675,
+  "E>H": 0.010986944138468072,
+  "F>A": 0.999999946842163,
+  "F>B": 0.9999999530884012,
+  "F>C": 0.999997097687678,
+  "F>E": 0.9992903297305565,
+  "F>G": 0.0011695104487775955,
+  "F>H": 0.9997388097352113,
+  "G>A": 0.9999999827421744,
+  "G>B": 0.999999971546646,
+  "G>C": 0.9999999317439384,
+  "G>E": 0.9999999634652054,
+  "G>F": 0.9994472213061243,
+  "G>H": 0.9999991684720724,
+  "H>A": 0.9998415637671908,
+  "H>B": 0.9999986290421422,
+  "H>C": 0.999447221283292,
+  "H>E": 0.9999869928653559,
+  "H>F": 0.02931223202330563,
+  "H>G": 0.004070138133053851
+ },
+ "duel_score": {
+  "A": 0.386050674775866,
+  "B": 1.7748752433234087,
+  "C": 1.9908044018289097,
+  "E": 1.9627340029627127,
+  "F": 4.985220173500213,
+  "G": 5.9961818244554985,
+  "H": 3.9041336791533903
+ },
+ "ranking": [
+  "G",
+  "F",
+  "H",
+  "C",
+  "E",
+  "B",
+  "A"
+ ],
+ "top_margin": 0.9991388554286733,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "vertical stripes",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.010986949682916813
+     ],
+     [
+      "example 2",
+      1.2098659525777413e-06
+     ],
+     [
+      "example 3",
+      0.9525741664218272
+     ],
+     [
+      "example 4",
+      0.999569443106442
+     ],
+     [
+      "example 5",
+      0.9999546021513946
+     ],
+     [
+      "example 6",
+      0.9999546021508431
+     ]
+    ],
+    "valid": false,
+    "support": 0.7926079527026848,
+    "option_p": null
+   },
+   {
+    "theory": "symmetrical patterns",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9525741500441237
+     ],
+     [
+      "example 2",
+      0.9995694431062137
+     ],
+     [
+      "example 3",
+      0.03732694111573271
+     ],
+     [
+      "example 4",
+      0.9820138020735079
+     ],
+     [
+      "example 5",
+      0.37754098236714895
+     ],
+     [
+      "example 6",
+      0.9933071536141741
+     ]
+    ],
+    "valid": true,
+    "support": 0.8610011062410337,
+    "option_p": {
+     "A": 0.9992903296043381,
+     "B": 0.11920305150255342,
+     "C": 0.14804731409076857,
+     "D": 0.09534950982801672,
+     "E": 0.5621767632981434,
+     "F": 0.9995694431021699,
+     "G": 0.9994472214399727,
+     "H": 0.9999785550623065
+    }
+   },
+   {
+    "theory": "repeating geometric shapes",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.047425922222864854
+     ],
+     [
+      "example 2",
+      0.9999898700128814
+     ],
+     [
+      "example 3",
+      1.300712343609827e-05
+     ],
+     [
+      "example 4",
+      0.0015011843457822182
+     ],
+     [
+      "example 5",
+      0.7773000596199203
+     ],
+     [
+      "example 6",
+      0.9999938558284234
+     ]
+    ],
+    "valid": false,
+    "support": 0.5652421784059745,
+    "option_p": null
+   },
+   {
+    "theory": "parallel lines casting shadows",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0373269070242954
+     ],
+     [
+      "example 2",
+      0.3775410345568241
+     ],
+     [
+      "example 3",
+      0.0001584365873656498
+     ],
+     [
+      "example 4",
+      0.07585833762122776
+     ],
+     [
+      "example 5",
+      0.0024726273627858715
+     ],
+     [
+      "example 6",
+      0.9999952149056642
+     ]
+    ],
+    "valid": false,
+    "support": 0.29863882429415944,
+    "option_p": null
+   },
+   {
+    "theory": "vertical bars casting striped shadows",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.006692853393626544
+     ],
+     [
+      "example 2",
+      5.8291270949399325e-05
+     ],
+     [
+      "example 3",
+      1.012998723907781e-05
+     ],
+     [
+      "example 4",
+      0.0031726852383335037
+     ],
+     [
+      "example 5",
+      0.0005527788531582116
+     ],
+     [
+      "example 6",
+      0.9999989322969512
+     ]
+    ],
+    "valid": false,
+    "support": 0.20209510821060378,
+    "option_p": null
+   },
+   {
+    "theory": "geometric patterns on fabric",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.017986220521312424
+     ],
+     [
+      "example 2",
+      0.9999982396570791
+     ],
+     [
+      "example 3",
+      0.0066928602229932
+     ],
+     [
+      "example 4",
+      0.9933071487280466
+     ],
+     [
+      "example 5",
+      0.9975273782912946
+     ],
+     [
+      "example 6",
+      1.9947299383793082e-06
+     ]
+    ],
+    "valid": false,
+    "support": 0.6031023694841452,
+    "option_p": null
+   },
+   {
+    "theory": "structured symmetry in composition",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9980732656345586
+     ],
+     [
+      "example 2",
+      0.9980732655560555
+     ],
+     [
+      "example 3",
+      0.8807971408422484
+     ],
+     [
+      "example 4",
+      0.9998415637626336
+     ],
+     [
+      "example 5",
+      0.7310586879819603
+     ],
+     [
+      "example 6",
+      0.9999832985859453
+     ]
+    ],
+    "valid": true,
+    "support": 0.9753537068762883,
+    "option_p": {
+     "A": 0.9997965729480527,
+     "B": 0.1824255941217502,
+     "C": 0.6791788216817543,
+     "D": 0.7310586286158576,
+     "E": 0.4378236255994632,
+     "F": 0.9999952149056723,
+     "G": 0.9999417087264364,
+     "H": 0.9999832985708887
+    }
+   },
+   {
+    "theory": "minimalist architectural lines",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.999447221441333
+     ],
+     [
+      "example 2",
+      0.7773000046188262
+     ],
+     [
+      "example 3",
+      2.2603250821733223e-06
+     ],
+     [
+      "example 4",
+      1.0129987200208713e-05
+     ],
+     [
+      "example 5",
+      0.00012339461358978174
+     ],
+     [
+      "example 6",
+      0.9999986290433985
+     ]
+    ],
+    "valid": false,
+    "support": 0.5553758759408696,
+    "option_p": null
+   },
+   {
+    "theory": "horizontal blinds casting even light",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      3.0590233607081535e-07
+     ],
+     [
+      "example 2",
+      3.535625405199228e-05
+     ],
+     [
+      "example 3",
+      1.3709578504683625e-06
+     ],
+     [
+      "example 4",
+      2.5612812723323365e-06
+     ],
+     [
+      "example 5",
+      0.00043055732478786184
+     ],
+     [
+      "example 6",
+      0.0007096706003536286
+     ]
+    ],
+    "valid": false,
+    "support": 0.00023590328366325666,
+    "option_p": null
+   },
+   {
+    "theory": "vertical slats creating uniform shadow bands",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.0031726837167968536
+     ],
+     [
+      "example 2",
+      0.0066928591654109885
+     ],
+     [
+      "example 3",
+      7.484626166280661e-05
+     ],
+     [
+      "example 4",
+      0.0024726245035658757
+     ],
+     [
+      "example 5",
+      0.0015011832039619327
+     ],
+     [
+      "example 6",
+      0.999998629042217
+     ]
+    ],
+    "valid": false,
+    "support": 0.20276759592639054,
+    "option_p": null
+   },
+   {
+    "theory": "parallel lines forming consistent shadow patterns",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.18242558548563417
+     ],
+     [
+      "example 2",
+      0.07585826189883253
+     ],
+     [
+      "example 3",
+      0.00015843638201303432
+     ],
+     [
+      "example 4",
+      0.0179862349808006
+     ],
+     [
+      "example 5",
+      0.008577496388877247
+     ],
+     [
+      "example 6",
+      0.9999982396570958
+     ]
+    ],
+    "valid": false,
+    "support": 0.2569691636822481,
+    "option_p": null
+   },
+   {
+    "theory": "structured linear elements in architectural framing",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9975273770197309
+     ],
+     [
+      "example 2",
+      0.09534955542291215
+     ],
+     [
+      "example 3",
+      0.0007096714531107247
+     ],
+     [
+      "example 4",
+      0.18242564270034228
+     ],
+     [
+      "example 5",
+      0.006692861089277433
+     ],
+     [
+      "example 6",
+      0.9999977396747752
+     ]
+    ],
+    "valid": false,
+    "support": 0.45639863518140766,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "symmetrical patterns"
+    ],
+    "P": {
+     "A": 0.090620854878323,
+     "B": 8.709730772362339e-06,
+     "C": 1.1183512183087612e-05,
+     "D": 6.783140313851339e-06,
+     "E": 8.263561096672636e-05,
+     "F": 0.14940859398473294,
+     "G": 0.11635949657708804,
+     "H": 0.64350174256562
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "structured symmetry in composition",
+     "symmetrical patterns"
+    ],
+    "P": {
+     "A": 0.12266398594134575,
+     "B": 7.227152734272016e-06,
+     "C": 4.2787245101157905e-05,
+     "D": 5.220596677070832e-05,
+     "E": 4.4073443018985195e-05,
+     "F": 0.23694371321061,
+     "G": 0.22501860340496255,
+     "H": 0.4152274036354566
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 0,
+    "survivors": [
+     "structured symmetry in composition",
+     "symmetrical patterns"
+    ],
+    "P": {
+     "A": 0.12266398594134575,
+     "B": 7.227152734272016e-06,
+     "C": 4.2787245101157905e-05,
+     "D": 5.220596677070832e-05,
+     "E": 4.4073443018985195e-05,
+     "F": 0.23694371321061,
+     "G": 0.22501860340496255,
+     "H": 0.4152274036354566
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.12266398594134575,
+   "B": 7.227152734272016e-06,
+   "C": 4.2787245101157905e-05,
+   "D": 5.220596677070832e-05,
+   "E": 4.4073443018985195e-05,
+   "F": 0.23694371321061,
+   "G": 0.22501860340496255,
+   "H": 0.4152274036354566
+  },
+  "loop_answer": "H",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1706,
+   "ct": 28,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 289,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 1839,
+   "ct": 33,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 290,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 291,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "proposer",
+   "pt": 2773,
+   "ct": 39,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 292,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "verifier",
+   "pt": 293,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2206,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

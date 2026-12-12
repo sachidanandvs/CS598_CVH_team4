@@ -1,0 +1,308 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C"
+ ],
+ "eliminated": {
+  "A": "Color the top-left 2x2 square, the top-right 2x2 square, and the bottom-right 2x2 square yellow.",
+  "B": "Color the top-left 2x2 square, the top-right 2x2 square, and the bottom-right 2x2 square yellow.",
+  "D": "Color the top-left 2x2 square, the top-right 2x2 square, and the bottom-right 2x2 square yellow."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "C": 0.0
+ },
+ "ranking": [
+  "C"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Highlight the 2x2 squares at the top-left, top-right, and bottom-right corners of the grid.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.0019267342995990665
+     ],
+     [
+      "example 2",
+      4.785094494765345e-06
+     ],
+     [
+      "example 3",
+      9.610239214346306e-05
+     ]
+    ],
+    "valid": false,
+    "support": 0.0006758739287457649,
+    "option_p": null
+   },
+   {
+    "theory": "Color the top-left 2x2 square, the top-right 2x2 square, and the bottom-right 2x2 square yellow.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9820137881371551
+     ],
+     [
+      "example 2",
+      0.9525741265079026
+     ],
+     [
+      "example 3",
+      0.982013788134769
+     ]
+    ],
+    "valid": true,
+    "support": 0.9722005675932756,
+    "option_p": {
+     "A": 0.000123394619164846,
+     "B": 0.01798621192327362,
+     "C": 0.37754066910250667,
+     "D": 0.0009110513598418574
+    }
+   },
+   {
+    "theory": "Fill the top-left, top-right, and bottom-right 2x2 blocks with yellow.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9947798743662737
+     ],
+     [
+      "example 2",
+      0.9890130584260646
+     ],
+     [
+      "example 3",
+      0.9988304896997519
+     ]
+    ],
+    "valid": true,
+    "support": 0.9942078074973634,
+    "option_p": {
+     "A": 9.6102392141589e-05,
+     "B": 0.014063626465588156,
+     "C": 0.6791786929024125,
+     "D": 0.0011695103020077054
+    }
+   },
+   {
+    "theory": "Change the color of the 2x2 blocks located at the top-left, top-right, and bottom-right positions to yellow.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9241418268477481
+     ],
+     [
+      "example 2",
+      0.8519528001869318
+     ],
+     [
+      "example 3",
+      0.99883048969982
+     ]
+    ],
+    "valid": true,
+    "support": 0.9249750389115,
+    "option_p": {
+     "A": 0.00015843623599398293,
+     "B": 0.060086650552398986,
+     "C": 0.924141826867589,
+     "D": 0.0019267342965659678
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Fill the top-left, top-right, and bottom-right 2x2 blocks with yellow.",
+     "Color the top-left 2x2 square, the top-right 2x2 square, and the bottom-right 2x2 square yellow.",
+     "Change the color of the 2x2 blocks located at the top-left, top-right, and bottom-right positions to yellow."
+    ],
+    "P": {
+     "A": 8.938274781589277e-05,
+     "B": 0.014057878868844124,
+     "C": 0.9850976326197225,
+     "D": 0.0007551057636174297
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 8.938274781589277e-05,
+   "B": 0.014057878868844124,
+   "C": 0.9850976326197225,
+   "D": 0.0007551057636174297
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1791,
+   "ct": 109,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 535,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 643,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 679,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 542,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 650,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 531,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 639,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 538,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 646,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 682,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2077,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2077,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2077,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2077,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2088,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2088,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2088,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2088,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2084,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2084,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2084,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2084,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

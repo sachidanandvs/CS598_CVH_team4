@@ -1,0 +1,441 @@
+{
+ "family": "generic",
+ "mode": "theories_tied_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "A": 0.0
+ },
+ "ranking": [
+  "A"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "The square is smaller than the original.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.999998239656998
+     ]
+    ],
+    "valid": true,
+    "support": 0.999998239656998,
+    "option_p": {
+     "A": 0.999964643745087,
+     "B": 0.9995694429077069,
+     "C": 0.9706877673220381,
+     "D": 0.9998766053809031
+    }
+   },
+   {
+    "theory": "The square is rotated 60 degrees counter-clockwise.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.017986212229889983
+     ]
+    ],
+    "valid": false,
+    "support": 0.017986212229889983,
+    "option_p": null
+   },
+   {
+    "theory": "The square is shifted slightly to the right and slightly upward relative to the origin.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.9046505297694609
+     ]
+    ],
+    "valid": true,
+    "support": 0.9046505297694609,
+    "option_p": {
+     "A": 0.010986941595114437,
+     "B": 0.18242551595706086,
+     "C": 0.0003353500316243545,
+     "D": 0.0024726229560883732
+    }
+   },
+   {
+    "theory": "The square remains centered on the origin after all transformations.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      3.2241866331021226e-08
+     ]
+    ],
+    "valid": false,
+    "support": 3.2241866331021226e-08,
+    "option_p": null
+   },
+   {
+    "theory": "The square is smaller than the original and rotated 60 degrees counter-clockwise relative to its original orientation.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.977022627673602
+     ]
+    ],
+    "valid": true,
+    "support": 0.977022627673602,
+    "option_p": {
+     "A": 0.9988304897137605,
+     "B": 0.999664649971488,
+     "C": 0.0005527785520955519,
+     "D": 0.047425874153632454
+    }
+   },
+   {
+    "theory": "The square is rotated 60 degrees counter-clockwise and shifted slightly to the right and upward relative to the origin.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9399133436871877
+     ]
+    ],
+    "valid": true,
+    "support": 0.9399133436871877,
+    "option_p": null
+   },
+   {
+    "theory": "The square is smaller, rotated 60 degrees counter-clockwise, and its center is not at the origin.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9997388096903794
+     ]
+    ],
+    "valid": true,
+    "support": 0.9997388096903794,
+    "option_p": {
+     "A": 0.9770226278037227,
+     "B": 0.43782350315046,
+     "C": 1.6701429808102996e-05,
+     "D": 0.0011695103109294564
+    }
+   },
+   {
+    "theory": "The square is rotated 60 degrees counter-clockwise and its center is shifted slightly to the right and upward from the origin.",
+    "round": 2,
+    "checks": [
+     [
+      "the question",
+      0.9706877708810131
+     ]
+    ],
+    "valid": true,
+    "support": 0.9706877708810131,
+    "option_p": null
+   },
+   {
+    "theory": "The square is smaller, its center is shifted slightly to the right and slightly upward from the origin, and it is rotated 60 degrees counter-clockwise.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      0.9984988180109112
+     ]
+    ],
+    "valid": true,
+    "support": 0.9984988180109112,
+    "option_p": {
+     "A": 0.09534946361486436,
+     "B": 0.18242551712749763,
+     "C": 8.315279285068292e-07,
+     "D": 9.61023921409303e-05
+    }
+   },
+   {
+    "theory": "The square retains its original size and orientation but is shifted slightly to the right and slightly upward.",
+    "round": 3,
+    "checks": [
+     [
+      "the question",
+      1.522997951174568e-08
+     ]
+    ],
+    "valid": false,
+    "support": 1.522997951174568e-08,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "The square is smaller than the original.",
+     "The square is shifted slightly to the right and slightly upward relative to the origin."
+    ],
+    "P": {
+     "A": 0.31951999649849283,
+     "B": 0.4305446945843028,
+     "C": 0.0015407927209882392,
+     "D": 0.24839451619621616
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "The square is smaller than the original.",
+     "The square is smaller, rotated 60 degrees counter-clockwise, and its center is not at the origin.",
+     "The square is smaller than the original and rotated 60 degrees counter-clockwise relative to its original orientation."
+    ],
+    "P": {
+     "A": 0.5771365933148916,
+     "B": 0.2852361341007277,
+     "C": 0.0005609469332894756,
+     "D": 0.13706632565109114
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 2,
+    "valid_new": 1,
+    "survivors": [
+     "The square is smaller than the original.",
+     "The square is smaller, rotated 60 degrees counter-clockwise, and its center is not at the origin.",
+     "The square is smaller, its center is shifted slightly to the right and slightly upward from the origin, and it is rotated 60 degrees counter-clockwise."
+    ],
+    "P": {
+     "A": 0.5976562945149069,
+     "B": 0.2691680580475675,
+     "C": 0.0006429010543914746,
+     "D": 0.13253274638313414
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.5976562945149069,
+   "B": 0.2691680580475675,
+   "C": 0.0006429010543914746,
+   "D": 0.13253274638313414
+  },
+  "loop_answer": "A",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1813,
+   "ct": 58,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 372,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 376,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 380,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 375,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 710,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 718,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 718,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 718,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 718,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1953,
+   "ct": 100,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 386,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 388,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 387,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 390,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 725,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 725,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 725,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 725,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 724,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 724,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 724,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 724,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2035,
+   "ct": 107,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 396,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 383,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 734,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 734,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 734,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 734,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

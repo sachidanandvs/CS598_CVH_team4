@@ -1,0 +1,711 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "A",
+  "C",
+  "D"
+ ],
+ "eliminated": {
+  "B": "Add a smaller version of each colored block adjacent to its bottom-right."
+ },
+ "duel_p": {
+  "A>C": 0.985936370529003,
+  "A>D": 0.09534947261117098,
+  "C>A": 0.006692849853157992,
+  "C>D": 0.0019267347336224265,
+  "D>A": 0.32082129433083023,
+  "D>C": 0.991422514934763
+ },
+ "duel_score": {
+  "A": 1.376885849478093,
+  "C": 0.015630349561507273,
+  "D": 1.6074838009603998
+ },
+ "ranking": [
+  "D",
+  "A",
+  "C"
+ ],
+ "top_margin": 0.6127359108598296,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Shift every colored block one cell diagonally down-right.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.22270013884033094
+     ],
+     [
+      "example 2",
+      0.7310585786374595
+     ],
+     [
+      "example 3",
+      0.3208213073284834
+     ]
+    ],
+    "valid": false,
+    "support": 0.4248600082687579,
+    "option_p": null
+   },
+   {
+    "theory": "Add a smaller version of each colored block adjacent to its bottom-right.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.8807970826950589
+     ],
+     [
+      "example 2",
+      0.9706877672901653
+     ],
+     [
+      "example 3",
+      0.9399133496234544
+     ]
+    ],
+    "valid": true,
+    "support": 0.9304660665362262,
+    "option_p": {
+     "A": 0.7772998614225575,
+     "B": 0.0007096703064832701,
+     "C": 0.1480472004945904,
+     "D": 0.7772998615804763
+    }
+   },
+   {
+    "theory": "For each colored block, replace its top-left cell with a smaller version of itself.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.3775406689253231
+     ],
+     [
+      "example 2",
+      0.4378234992141764
+     ],
+     [
+      "example 3",
+      0.37754066885627635
+     ]
+    ],
+    "valid": false,
+    "support": 0.3976349456652586,
+    "option_p": null
+   },
+   {
+    "theory": "Expand each colored block by one cell in the direction of its top-left neighbor.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.11920291738150962
+     ],
+     [
+      "example 2",
+      0.4378234991920077
+     ],
+     [
+      "example 3",
+      0.3775406688513552
+     ]
+    ],
+    "valid": false,
+    "support": 0.3115223618082908,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored block, add a smaller version of itself adjacent to its top-left corner.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.14804719996437765
+     ],
+     [
+      "example 2",
+      0.81757448510015
+     ],
+     [
+      "example 3",
+      0.5000000000600674
+     ]
+    ],
+    "valid": false,
+    "support": 0.4885405617081983,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored block, replace its top-right cell with a smaller version of itself.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.6791786927486195
+     ],
+     [
+      "example 2",
+      0.6224593312502851
+     ],
+     [
+      "example 3",
+      0.437823499164026
+     ]
+    ],
+    "valid": true,
+    "support": 0.5798205077209769,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored block, add a smaller version of itself adjacent to its bottom-left corner.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.817574485101101
+     ],
+     [
+      "example 2",
+      0.9706877672893931
+     ],
+     [
+      "example 3",
+      0.8519528001010348
+     ]
+    ],
+    "valid": true,
+    "support": 0.880071684163843,
+    "option_p": {
+     "A": 0.7772998613949531,
+     "B": 0.0009110513603302975,
+     "C": 0.2689414221411989,
+     "D": 0.8175744852932181
+    }
+   },
+   {
+    "theory": "For each colored block, add a smaller version of itself adjacent to its bottom-right corner.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.7772998612063737
+     ],
+     [
+      "example 2",
+      0.9820137881307957
+     ],
+     [
+      "example 3",
+      0.8807970826810211
+     ]
+    ],
+    "valid": true,
+    "support": 0.8800369106727302,
+    "option_p": {
+     "A": 0.8519528002428708,
+     "B": 0.0011695103030022987,
+     "C": 0.2689414223852474,
+     "D": 0.8519528003474796
+    }
+   },
+   {
+    "theory": "For each colored block, add a smaller version of itself to its top-right corner.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.3775406688612552
+     ],
+     [
+      "example 2",
+      0.924141826774889
+     ],
+     [
+      "example 3",
+      0.7772998611872748
+     ]
+    ],
+    "valid": true,
+    "support": 0.6929941189411397,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored block, add a smaller version of itself to its bottom-left corner.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.7310585786599685
+     ],
+     [
+      "example 2",
+      0.9626731105161848
+     ],
+     [
+      "example 3",
+      0.5621765009213019
+     ]
+    ],
+    "valid": true,
+    "support": 0.7519693966991516,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored block, add a smaller version of itself to its top-left corner.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.32082130737899395
+     ],
+     [
+      "example 2",
+      0.8175744851004538
+     ],
+     [
+      "example 3",
+      0.6224593312285682
+     ]
+    ],
+    "valid": true,
+    "support": 0.586951707902672,
+    "option_p": null
+   },
+   {
+    "theory": "For each colored block, add a smaller version of itself to its bottom-right corner.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.6791786927159743
+     ],
+     [
+      "example 2",
+      0.9046505376765174
+     ],
+     [
+      "example 3",
+      0.6224593312236939
+     ]
+    ],
+    "valid": true,
+    "support": 0.7354295205387285,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "Add a smaller version of each colored block adjacent to its bottom-right."
+    ],
+    "P": {
+     "A": 0.48780712945163407,
+     "B": 9.925330791666566e-05,
+     "C": 0.024286487343802003,
+     "D": 0.48780712989664726
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "Add a smaller version of each colored block adjacent to its bottom-right.",
+     "For each colored block, add a smaller version of itself adjacent to its bottom-left corner.",
+     "For each colored block, add a smaller version of itself adjacent to its bottom-right corner."
+    ],
+    "P": {
+     "A": 0.4656906297295657,
+     "B": 0.00010211190670279325,
+     "C": 0.0323508422011586,
+     "D": 0.5018564161625728
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Add a smaller version of each colored block adjacent to its bottom-right.",
+     "For each colored block, add a smaller version of itself adjacent to its bottom-left corner.",
+     "For each colored block, add a smaller version of itself adjacent to its bottom-right corner."
+    ],
+    "P": {
+     "A": 0.4656906297295657,
+     "B": 0.00010211190670279325,
+     "C": 0.0323508422011586,
+     "D": 0.5018564161625728
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.4656906297295657,
+   "B": 0.00010211190670279325,
+   "C": 0.0323508422011586,
+   "D": 0.5018564161625728
+  },
+  "loop_answer": "D",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 69,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 667,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 670,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2252,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2784,
+   "ct": 82,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 674,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2256,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2893,
+   "ct": 79,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

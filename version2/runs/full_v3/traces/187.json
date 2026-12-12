@@ -1,0 +1,425 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "A",
+ "answer_before_round2": "A",
+ "shortlist": [
+  "A",
+  "G"
+ ],
+ "eliminated": {
+  "B": "a person cuddling a dog",
+  "C": "a person cuddling a dog",
+  "D": "a person cuddling a dog",
+  "E": "a person cuddling a dog",
+  "F": "a person cuddling a dog",
+  "H": "a person cuddling a dog"
+ },
+ "duel_p": {
+  "A>G": 0.9999999991407826,
+  "G>A": 0.00026119032257636065
+ },
+ "duel_score": {
+  "A": 0.9998694044091031,
+  "G": 0.0001305955908968981
+ },
+ "ranking": [
+  "A",
+  "G"
+ ],
+ "top_margin": 0.9998694044091031,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "a person holding a dog",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      4.222835072960217e-06
+     ],
+     [
+      "example 2",
+      0.9971990774697882
+     ],
+     [
+      "example 3",
+      0.00407014119693695
+     ],
+     [
+      "example 4",
+      0.9968273223097904
+     ],
+     [
+      "example 5",
+      0.9999869928765756
+     ],
+     [
+      "example 6",
+      0.9933071531996159
+     ]
+    ],
+    "valid": false,
+    "support": 0.7982781374105414,
+    "option_p": null
+   },
+   {
+    "theory": "a person hugging a dog",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      1.9947300538947084e-06
+     ],
+     [
+      "example 2",
+      0.9940889394995246
+     ],
+     [
+      "example 3",
+      0.00013982203088874325
+     ],
+     [
+      "example 4",
+      0.8807972876643021
+     ],
+     [
+      "example 5",
+      0.9947798805956338
+     ],
+     [
+      "example 6",
+      0.99682731841055
+     ]
+    ],
+    "valid": false,
+    "support": 0.7733266496401798,
+    "option_p": null
+   },
+   {
+    "theory": "a person nuzzling a dog",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      1.760343040773723e-06
+     ],
+     [
+      "example 2",
+      0.9978172868184999
+     ],
+     [
+      "example 3",
+      0.0006263341769409276
+     ],
+     [
+      "example 4",
+      0.0179862920695384
+     ],
+     [
+      "example 5",
+      0.3208216740103608
+     ],
+     [
+      "example 6",
+      0.9984988181304613
+     ]
+    ],
+    "valid": false,
+    "support": 0.4671500810411603,
+    "option_p": null
+   },
+   {
+    "theory": "a person cuddling a dog",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      1.5534972496152095e-06
+     ],
+     [
+      "example 2",
+      0.9989677705254423
+     ],
+     [
+      "example 3",
+      0.3208215329134778
+     ],
+     [
+      "example 4",
+      0.8519531682512892
+     ],
+     [
+      "example 5",
+      0.9995694432978001
+     ],
+     [
+      "example 6",
+      0.9959298643873941
+     ]
+    ],
+    "valid": true,
+    "support": 0.8334483558750806,
+    "option_p": {
+     "A": 0.9999945777827575,
+     "B": 3.535625380656638e-05,
+     "C": 4.222835137944081e-06,
+     "D": 1.6701415815808782e-05,
+     "E": 7.338207950134628e-07,
+     "F": 2.7535688455126817e-05,
+     "G": 0.6224597560772326,
+     "H": 4.4508525697220337e-07
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "a person cuddling a dog"
+    ],
+    "P": {
+     "A": 0.9998350782776165,
+     "B": 1.0000350752922143e-08,
+     "C": 1.0000350752922143e-08,
+     "D": 1.0000350752922143e-08,
+     "E": 1.0000350752922143e-08,
+     "F": 1.0000350752922143e-08,
+     "G": 0.0001648617202788829,
+     "H": 1.0000350752922143e-08
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.9998350782776165,
+   "B": 1.0000350752922143e-08,
+   "C": 1.0000350752922143e-08,
+   "D": 1.0000350752922143e-08,
+   "E": 1.0000350752922143e-08,
+   "F": 1.0000350752922143e-08,
+   "G": 0.0001648617202788829,
+   "H": 1.0000350752922143e-08
+  },
+  "loop_answer": "A",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1415,
+   "ct": 39,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 216,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 436,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 274,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 114,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 276,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 135,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 437,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 275,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 115,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 277,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 136,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 218,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 438,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 276,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 116,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 278,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 137,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 217,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 437,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 275,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 115,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 277,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 136,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 949,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 232,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 193,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 297,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 147,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 177,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "predictor",
+   "pt": 117,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 233,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2395,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2395,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

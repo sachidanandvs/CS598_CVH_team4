@@ -1,0 +1,771 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "B",
+ "answer_before_round2": "B",
+ "shortlist": [
+  "B",
+  "C",
+  "D"
+ ],
+ "eliminated": {
+  "A": "Shift the entire filled region one step diagonally down and to the right, then invert the color of every cell in the new bottom row."
+ },
+ "duel_p": {
+  "B>C": 0.9626731107817876,
+  "B>D": 0.9525741214369554,
+  "C>B": 0.11920293297380238,
+  "C>D": 0.9241418199787564,
+  "D>B": 0.1480471999111614,
+  "D>C": 0.904650536386234
+ },
+ "duel_score": {
+  "B": 1.8239985496668896,
+  "C": 0.5880105528922687,
+  "D": 0.5879908974408419
+ },
+ "ranking": [
+  "B",
+  "C",
+  "D"
+ ],
+ "top_margin": 0.9217350889039926,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Extend the pattern diagonally downward to the right by one step.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9706877672923625
+     ],
+     [
+      "example 2",
+      0.9999921107355334
+     ],
+     [
+      "example 3",
+      0.904650537685378
+     ]
+    ],
+    "valid": true,
+    "support": 0.9584434719044247,
+    "option_p": {
+     "A": 0.43782349921112557,
+     "B": 0.999903897607872,
+     "C": 0.9999546021475858,
+     "D": 0.9999251537370408
+    }
+   },
+   {
+    "theory": "Add a new cell to the bottom-right of each existing filled cell, maintaining the same shape.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9399133496785208
+     ],
+     [
+      "example 2",
+      0.999964643745067
+     ],
+     [
+      "example 3",
+      0.7772998612637327
+     ]
+    ],
+    "valid": true,
+    "support": 0.9057259515624402,
+    "option_p": {
+     "A": 0.43782349935516,
+     "B": 0.9997388096898998,
+     "C": 0.9999251537370304,
+     "D": 0.9998415637641037
+    }
+   },
+   {
+    "theory": "Shift the entire filled region one step diagonally down and to the right.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9706877672925553
+     ],
+     [
+      "example 2",
+      0.9998415637640063
+     ],
+     [
+      "example 3",
+      0.9890130584224026
+     ]
+    ],
+    "valid": true,
+    "support": 0.9865141298263215,
+    "option_p": {
+     "A": 0.37754066905569594,
+     "B": 0.9998415637640492,
+     "C": 0.9999546021475877,
+     "D": 0.9999251537370493
+    }
+   },
+   {
+    "theory": "Duplicate the shape and place the copy one cell diagonally down and to the right.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.3775406690365061
+     ],
+     [
+      "example 2",
+      0.9626731105170508
+     ],
+     [
+      "example 3",
+      0.4378234992227521
+     ]
+    ],
+    "valid": true,
+    "support": 0.5926790929254363,
+    "option_p": null
+   },
+   {
+    "theory": "Extend the pattern diagonally downward to the right by one step and also add a new cell at the bottom-left corner.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.43782349984988694
+     ],
+     [
+      "example 2",
+      0.11920291740055336
+     ],
+     [
+      "example 3",
+      0.9626731105330225
+     ]
+    ],
+    "valid": false,
+    "support": 0.5065665092611543,
+    "option_p": null
+   },
+   {
+    "theory": "Shift the entire filled region one step diagonally down and to the right, then invert the color of every cell in the new bottom row.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9399133442514427
+     ],
+     [
+      "example 2",
+      0.9988304896998143
+     ],
+     [
+      "example 3",
+      0.9399133433619478
+     ]
+    ],
+    "valid": true,
+    "support": 0.9595523924377348,
+    "option_p": {
+     "A": 0.017986211917348175,
+     "B": 0.9046505290794895,
+     "C": 0.9626731106920281,
+     "D": 0.9399133509133926
+    }
+   },
+   {
+    "theory": "Add a new cell to the bottom-right of each existing filled cell and also add a new cell to the bottom-left of the entire structure.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.07585817342603314
+     ],
+     [
+      "example 2",
+      0.003172683070652896
+     ],
+     [
+      "example 3",
+      0.4378234993498806
+     ]
+    ],
+    "valid": false,
+    "support": 0.17228478528218885,
+    "option_p": null
+   },
+   {
+    "theory": "Duplicate the filled region and place the duplicate one cell diagonally down and to the right, then remove the top-left cell of the duplicate.",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.8807970717769674
+     ],
+     [
+      "example 2",
+      0.9859363735780918
+     ],
+     [
+      "example 3",
+      0.9046505377025663
+     ]
+    ],
+    "valid": true,
+    "support": 0.9237946610192086,
+    "option_p": null
+   },
+   {
+    "theory": "Extend the pattern diagonally downward to the right by one step, but only if the new cell is not already part of the original pattern.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9859363735781226
+     ],
+     [
+      "example 2",
+      0.9999038976078588
+     ],
+     [
+      "example 3",
+      0.9241418267940888
+     ]
+    ],
+    "valid": true,
+    "support": 0.9699940326600234,
+    "option_p": {
+     "A": 0.32082130752294213,
+     "B": 0.9980732657070551,
+     "C": 0.9990889486416137,
+     "D": 0.9988304897008446
+    }
+   },
+   {
+    "theory": "Add a new cell to the bottom-right of each existing filled cell, but only if it is not already filled in the original pattern.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9046505377387716
+     ],
+     [
+      "example 2",
+      0.9997388096898355
+     ],
+     [
+      "example 3",
+      0.6791786928363472
+     ]
+    ],
+    "valid": true,
+    "support": 0.8611893467549848,
+    "option_p": null
+   },
+   {
+    "theory": "Shift the entire filled region one step diagonally down and to the right, but only if the new position does not overlap with an existing filled cell.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.8175744852339853
+     ],
+     [
+      "example 2",
+      0.9959298622166538
+     ],
+     [
+      "example 3",
+      0.6224593315022982
+     ]
+    ],
+    "valid": true,
+    "support": 0.8119878929843125,
+    "option_p": null
+   },
+   {
+    "theory": "Extend the pattern diagonally downward to the right by one step, but only if the new cell is not already part of the original pattern and the color is different from the original pattern's color.",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.7772998614537325
+     ],
+     [
+      "example 2",
+      0.9859363735805105
+     ],
+     [
+      "example 3",
+      0.5000000004964349
+     ]
+    ],
+    "valid": true,
+    "support": 0.7544120785102258,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Shift the entire filled region one step diagonally down and to the right.",
+     "Extend the pattern diagonally downward to the right by one step.",
+     "Add a new cell to the bottom-right of each existing filled cell, maintaining the same shape."
+    ],
+    "P": {
+     "A": 2.8161184626168585e-05,
+     "B": 0.2587765408078119,
+     "C": 0.39470086765805423,
+     "D": 0.3464944303495077
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "Shift the entire filled region one step diagonally down and to the right.",
+     "Shift the entire filled region one step diagonally down and to the right, then invert the color of every cell in the new bottom row.",
+     "Extend the pattern diagonally downward to the right by one step."
+    ],
+    "P": {
+     "A": 0.00013118419734244508,
+     "B": 0.2523969094882007,
+     "C": 0.4054699834678951,
+     "D": 0.34200192284656167
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Shift the entire filled region one step diagonally down and to the right.",
+     "Extend the pattern diagonally downward to the right by one step, but only if the new cell is not already part of the original pattern.",
+     "Shift the entire filled region one step diagonally down and to the right, then invert the color of every cell in the new bottom row."
+    ],
+    "P": {
+     "A": 0.00018371336775739074,
+     "B": 0.2131935588565126,
+     "C": 0.440642073509289,
+     "D": 0.3459806542664409
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.00018371336775739074,
+   "B": 0.2131935588565126,
+   "C": 0.440642073509289,
+   "D": 0.3459806542664409
+  },
+  "loop_answer": "C",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 75,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 669,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 675,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 671,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 673,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2253,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2253,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2253,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2253,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2251,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2257,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3066,
+   "ct": 113,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 680,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2266,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2266,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2266,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2266,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 3210,
+   "ct": 135,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 684,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 683,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 686,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 695,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2266,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2266,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2266,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2266,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  },
+  {
+   "role": "judge",
+   "pt": 2560,
+   "ct": 1,
+   "cached": false
+  }
+ ]
+}

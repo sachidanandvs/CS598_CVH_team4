@@ -1,0 +1,1277 @@
+{
+ "family": "concept",
+ "mode": "eliminate_then_duel",
+ "answer": "E",
+ "answer_before_round2": "E",
+ "shortlist": [
+  "A",
+  "E",
+  "F",
+  "H"
+ ],
+ "eliminated": {
+  "B": "screw positioned next to a pentagon with mixed stroke patterns",
+  "C": "screw positioned next to a pentagon with mixed stroke patterns",
+  "D": "screw positioned next to a pentagon with mixed stroke patterns",
+  "G": "screw positioned next to a pentagon with mixed stroke patterns"
+ },
+ "duel_p": {
+  "A>E": 0.003172682255610998,
+  "A>F": 0.014063625584012009,
+  "A>H": 0.04742587334586296,
+  "E>A": 0.999998239657417,
+  "E>F": 0.9999417087138162,
+  "E>H": 0.9992903295792692,
+  "F>A": 0.029312227995466327,
+  "F>E": 0.004070136813627531,
+  "F>H": 0.03732688935207537,
+  "H>A": 0.7772998508568416,
+  "H>E": 0.017986212791436227,
+  "H>F": 0.07585817479810981
+ },
+ "duel_score": {
+  "A": 0.6290259313378807,
+  "E": 2.9870006230449135,
+  "F": 0.9904228725326155,
+  "H": 1.39355057308459
+ },
+ "ranking": [
+  "E",
+  "H",
+  "F",
+  "A"
+ ],
+ "top_margin": 0.9906520583939165,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "pentagon with alternating dot and triangle edges",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.001169514217322603
+     ],
+     [
+      "example 2",
+      0.04742595792349898
+     ],
+     [
+      "example 3",
+      0.04742593015857456
+     ],
+     [
+      "example 4",
+      0.010986951562239198
+     ],
+     [
+      "example 5",
+      0.00669286170989679
+     ],
+     [
+      "example 6",
+      0.0004305599492359568
+     ]
+    ],
+    "valid": false,
+    "support": 0.022740243114306426,
+    "option_p": null
+   },
+   {
+    "theory": "screw positioned next to a pentagon with mixed stroke patterns",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9994472222545974
+     ],
+     [
+      "example 2",
+      0.5000008645180453
+     ],
+     [
+      "example 3",
+      0.9914225220219073
+     ],
+     [
+      "example 4",
+      0.9399134293926487
+     ],
+     [
+      "example 5",
+      0.970687797756813
+     ],
+     [
+      "example 6",
+      0.9241420115900575
+     ]
+    ],
+    "valid": true,
+    "support": 0.9651225966032048,
+    "option_p": {
+     "A": 0.7310591026459266,
+     "B": 0.003172689549181961,
+     "C": 1.3007123627024233e-05,
+     "D": 0.03732695995458298,
+     "E": 0.995929871588389,
+     "F": 0.7310590934959211,
+     "G": 0.0019267370685835067,
+     "H": 0.3775411765220283
+    }
+   },
+   {
+    "theory": "pentagon outlined with two alternating line styles",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9988304902723618
+     ],
+     [
+      "example 2",
+      0.9706877952502768
+     ],
+     [
+      "example 3",
+      0.5000001714701614
+     ],
+     [
+      "example 4",
+      0.06008671095266057
+     ],
+     [
+      "example 5",
+      0.9706877837997604
+     ],
+     [
+      "example 6",
+      0.9770226435788817
+     ]
+    ],
+    "valid": true,
+    "support": 0.8834457768742885,
+    "option_p": {
+     "A": 0.9706877904794685,
+     "B": 0.014063646314114903,
+     "C": 1.3007123484107785e-05,
+     "D": 0.2689417601193117,
+     "E": 0.9626731939469061,
+     "F": 0.9859363829965664,
+     "G": 0.0005527793451734782,
+     "H": 0.7773000212656702
+    }
+   },
+   {
+    "theory": "screw and pentagon with non-uniform boundary segments",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.6791790540075882
+     ],
+     [
+      "example 2",
+      0.03732701653408904
+     ],
+     [
+      "example 3",
+      0.562177104877955
+     ],
+     [
+      "example 4",
+      0.03732695668295878
+     ],
+     [
+      "example 5",
+      0.2227004066696241
+     ],
+     [
+      "example 6",
+      0.32082219495778963
+     ]
+    ],
+    "valid": false,
+    "support": 0.3644411554094092,
+    "option_p": null
+   },
+   {
+    "theory": "pentagon with mixed dashed and dotted boundary",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.880797173170788
+     ],
+     [
+      "example 2",
+      0.03732692835811116
+     ],
+     [
+      "example 3",
+      0.017986235289297138
+     ],
+     [
+      "example 4",
+      0.0019267367093363942
+     ],
+     [
+      "example 5",
+      0.060086742485966016
+     ],
+     [
+      "example 6",
+      0.32082171601104464
+     ]
+    ],
+    "valid": false,
+    "support": 0.2634037590630414,
+    "option_p": null
+   },
+   {
+    "theory": "screw beside pentagon with alternating stroke patterns",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9992903306117354
+     ],
+     [
+      "example 2",
+      0.8175748258930626
+     ],
+     [
+      "example 3",
+      0.9914225217802993
+     ],
+     [
+      "example 4",
+      0.77730013730603
+     ],
+     [
+      "example 5",
+      0.952574185846886
+     ],
+     [
+      "example 6",
+      0.9399134898380869
+     ]
+    ],
+    "valid": true,
+    "support": 0.9401550707940141,
+    "option_p": {
+     "A": 0.9525742143966458,
+     "B": 0.0019267368624278206,
+     "C": 2.75356873711589e-05,
+     "D": 0.09534964759199452,
+     "E": 0.9820138445133167,
+     "F": 0.3775413255228046,
+     "G": 0.002472627428683756,
+     "H": 0.56217709334156
+    }
+   },
+   {
+    "theory": "pentagon featuring two distinct edge styles",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.9990889489464435
+     ],
+     [
+      "example 2",
+      0.989013066544561
+     ],
+     [
+      "example 3",
+      0.817574554881825
+     ],
+     [
+      "example 4",
+      0.9241418428651188
+     ],
+     [
+      "example 5",
+      0.9820137964638567
+     ],
+     [
+      "example 6",
+      0.9859363836049158
+     ]
+    ],
+    "valid": true,
+    "support": 0.9760388076849791,
+    "option_p": {
+     "A": 0.9933071519337704,
+     "B": 0.005220134987254841,
+     "C": 1.6701429598255744e-05,
+     "D": 0.9770226460405351,
+     "E": 0.982013812441927,
+     "F": 0.9975273776076036,
+     "G": 0.0024726242733595907,
+     "H": 0.9046505833759124
+    }
+   },
+   {
+    "theory": "screw and pentagon with non-uniform line segments",
+    "round": 2,
+    "checks": [
+     [
+      "example 1",
+      0.2689420395349622
+     ],
+     [
+      "example 2",
+      0.017986264816584347
+     ],
+     [
+      "example 3",
+      0.2689419671386139
+     ],
+     [
+      "example 4",
+      0.02297741960716494
+     ],
+     [
+      "example 5",
+      0.22270048196536454
+     ],
+     [
+      "example 6",
+      0.1480477686610499
+     ]
+    ],
+    "valid": false,
+    "support": 0.1863219353814311,
+    "option_p": null
+   },
+   {
+    "theory": "pentagon with alternating solid and dashed edges",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.32082158159984825
+     ],
+     [
+      "example 2",
+      0.001501184985986188
+     ],
+     [
+      "example 3",
+      0.0066928654665523125
+     ],
+     [
+      "example 4",
+      0.00020342706183502522
+     ],
+     [
+      "example 5",
+      0.0024726284969736056
+     ],
+     [
+      "example 6",
+      0.0031726898983249975
+     ]
+    ],
+    "valid": false,
+    "support": 0.06693219008953707,
+    "option_p": null
+   },
+   {
+    "theory": "pentagon with mixed circular and triangular markers",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.008577514386694433
+     ],
+     [
+      "example 2",
+      0.5000004623579992
+     ],
+     [
+      "example 3",
+      0.0953496350762721
+     ],
+     [
+      "example 4",
+      0.9241418741874858
+     ],
+     [
+      "example 5",
+      0.04742595629471352
+     ],
+     [
+      "example 6",
+      0.006692881200692702
+     ]
+    ],
+    "valid": false,
+    "support": 0.315099088460633,
+    "option_p": null
+   },
+   {
+    "theory": "pentagon outlined with two different polygonal stroke types",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.9968273197149742
+     ],
+     [
+      "example 2",
+      0.9820138049997157
+     ],
+     [
+      "example 3",
+      0.5621767035467232
+     ],
+     [
+      "example 4",
+      0.6224594671572082
+     ],
+     [
+      "example 5",
+      0.9914225181934625
+     ],
+     [
+      "example 6",
+      0.9399134099642629
+     ]
+    ],
+    "valid": true,
+    "support": 0.9065273040059246,
+    "option_p": null
+   },
+   {
+    "theory": "pentagon with zigzag and dotted boundary segments",
+    "round": 3,
+    "checks": [
+     [
+      "example 1",
+      0.8807972399021607
+     ],
+     [
+      "example 2",
+      0.8807972819633616
+     ],
+     [
+      "example 3",
+      0.07585827402891843
+     ],
+     [
+      "example 4",
+      0.09534957326752029
+     ],
+     [
+      "example 5",
+      0.8175746394160613
+     ],
+     [
+      "example 6",
+      0.8519531284873292
+     ]
+    ],
+    "valid": false,
+    "support": 0.7052943726072867,
+    "option_p": null
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "screw positioned next to a pentagon with mixed stroke patterns",
+     "pentagon outlined with two alternating line styles"
+    ],
+    "P": {
+     "A": 0.10601867134077533,
+     "B": 5.0485959167687735e-05,
+     "C": 5.40073485099265e-07,
+     "D": 0.0011983064685700106,
+     "E": 0.6636163445509852,
+     "F": 0.2171685084912135,
+     "G": 6.286028966683133e-06,
+     "H": 0.011940857086836636
+    },
+    "confident": false
+   },
+   {
+    "round": 2,
+    "new": 4,
+    "valid_new": 2,
+    "survivors": [
+     "pentagon featuring two distinct edge styles",
+     "screw positioned next to a pentagon with mixed stroke patterns",
+     "screw beside pentagon with alternating stroke patterns"
+    ],
+    "P": {
+     "A": 0.16335747659745598,
+     "B": 1.4743642368615773e-05,
+     "C": 5.81991782409601e-07,
+     "D": 0.02367250723501064,
+     "E": 0.5756641231451726,
+     "F": 0.22624658207835885,
+     "G": 1.3680728070058294e-05,
+     "H": 0.011030304581780968
+    },
+    "confident": false
+   },
+   {
+    "round": 3,
+    "new": 4,
+    "valid_new": 1,
+    "survivors": [
+     "pentagon featuring two distinct edge styles",
+     "screw positioned next to a pentagon with mixed stroke patterns",
+     "screw beside pentagon with alternating stroke patterns"
+    ],
+    "P": {
+     "A": 0.16335747659745598,
+     "B": 1.4743642368615773e-05,
+     "C": 5.81991782409601e-07,
+     "D": 0.02367250723501064,
+     "E": 0.5756641231451726,
+     "F": 0.22624658207835885,
+     "G": 1.3680728070058294e-05,
+     "H": 0.011030304581780968
+    },
+    "confident": false
+   }
+  ],
+  "P_loop": {
+   "A": 0.16335747659745598,
+   "B": 1.4743642368615773e-05,
+   "C": 5.81991782409601e-07,
+   "D": 0.02367250723501064,
+   "E": 0.5756641231451726,
+   "F": 0.22624658207835885,
+   "G": 1.3680728070058294e-05,
+   "H": 0.011030304581780968
+  },
+  "loop_answer": "E",
+  "confident": false,
+  "stop_round": null
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1726,
+   "ct": 54,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 298,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 1894,
+   "ct": 50,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 294,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "proposer",
+   "pt": 2043,
+   "ct": 50,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 295,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 297,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 296,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "judge",
+   "pt": 2226,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

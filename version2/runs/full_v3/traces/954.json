@@ -1,0 +1,224 @@
+{
+ "family": "generic",
+ "mode": "theories_confident",
+ "answer": "D",
+ "answer_before_round2": "D",
+ "shortlist": [
+  "D"
+ ],
+ "eliminated": {},
+ "duel_p": {},
+ "duel_score": {
+  "D": 0.0
+ },
+ "ranking": [
+  "D"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "The purple ring is lying flat on the surface, no longer balanced on the black sphere.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.7310585790508297
+     ]
+    ],
+    "valid": true,
+    "support": 0.7310585790508297,
+    "option_p": {
+     "A": 0.9706877710248994,
+     "B": 0.9626731109398105,
+     "C": 0.5621765093502057,
+     "D": 0.9999038976080857
+    }
+   },
+   {
+    "theory": "The black sphere is no longer visible under the ring.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.7310585809347041
+     ]
+    ],
+    "valid": true,
+    "support": 0.7310585809347041,
+    "option_p": {
+     "A": 0.9959298622380897,
+     "B": 0.8519528053760193,
+     "C": 0.7310585817674663,
+     "D": 0.9988304897085443
+    }
+   },
+   {
+    "theory": "The ring is oriented such that its plane is parallel to the ground, indicating it has completed a full rotation.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.07585817350719884
+     ]
+    ],
+    "valid": false,
+    "support": 0.07585817350719884,
+    "option_p": null
+   },
+   {
+    "theory": "The ring is in a state of rest, with no motion blur or dynamic tilt, unlike the previous frames.",
+    "round": 1,
+    "checks": [
+     [
+      "the question",
+      0.8519528012325892
+     ]
+    ],
+    "valid": true,
+    "support": 0.8519528012325892,
+    "option_p": {
+     "A": 0.9933071487981604,
+     "B": 0.9706877676565973,
+     "C": 0.9770226277796062,
+     "D": 0.9997388096907344
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 3,
+    "survivors": [
+     "The ring is in a state of rest, with no motion blur or dynamic tilt, unlike the previous frames.",
+     "The black sphere is no longer visible under the ring.",
+     "The purple ring is lying flat on the surface, no longer balanced on the black sphere."
+    ],
+    "P": {
+     "A": 0.07606001204480158,
+     "B": 0.005931830526080143,
+     "C": 0.005689121804560797,
+     "D": 0.9123190356245574
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 0.07606001204480158,
+   "B": 0.005931830526080143,
+   "C": 0.005689121804560797,
+   "D": 0.9123190356245574
+  },
+  "loop_answer": "D",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 18538,
+   "ct": 84,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11331,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11324,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 11335,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13117,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13117,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13117,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13117,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13106,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13113,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13113,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13113,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 13113,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}

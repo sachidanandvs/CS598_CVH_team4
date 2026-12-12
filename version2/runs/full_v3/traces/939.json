@@ -1,0 +1,308 @@
+{
+ "family": "arc",
+ "mode": "eliminate_then_duel",
+ "answer": "C",
+ "answer_before_round2": "C",
+ "shortlist": [
+  "C"
+ ],
+ "eliminated": {
+  "A": "Color the 2x2 square at the center of the red shape blue.",
+  "B": "Color the 2x2 square at the center of the red shape blue.",
+  "D": "Color the 2x2 square at the center of the red shape blue."
+ },
+ "duel_p": {},
+ "duel_score": {
+  "C": 0.0
+ },
+ "ranking": [
+  "C"
+ ],
+ "top_margin": 1.0,
+ "resolved": true,
+ "contrasts": {},
+ "round2": null,
+ "stage1": {
+  "theories": [
+   {
+    "theory": "Fill the largest enclosed rectangular region with blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9998766053808329
+     ],
+     [
+      "example 2",
+      0.9947798743646934
+     ],
+     [
+      "example 3",
+      0.9980732657061127
+     ]
+    ],
+    "valid": true,
+    "support": 0.997576581817213,
+    "option_p": null
+   },
+   {
+    "theory": "Color the 2x2 square at the center of the red shape blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999417087274906
+     ],
+     [
+      "example 2",
+      0.9999038976078555
+     ],
+     [
+      "example 3",
+      0.9933071487358301
+     ]
+    ],
+    "valid": true,
+    "support": 0.9977175850237253,
+    "option_p": {
+     "A": 0.00015843623603313658,
+     "B": 0.0015011819957883286,
+     "C": 0.9525741264973289,
+     "D": 0.02297737243204769
+    }
+   },
+   {
+    "theory": "Replace the innermost contiguous red region with blue, preserving the outer red boundary.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999921107355333
+     ],
+     [
+      "example 2",
+      0.9998766053808353
+     ],
+     [
+      "example 3",
+      0.9999038976078576
+     ]
+    ],
+    "valid": true,
+    "support": 0.9999242045747421,
+    "option_p": {
+     "A": 0.00012339461921452856,
+     "B": 0.0005527785530220239,
+     "C": 0.9399133496351146,
+     "D": 0.017986211889635676
+    }
+   },
+   {
+    "theory": "Identify the bounding box of the red shape and color the central 2x2 area within it blue.",
+    "round": 1,
+    "checks": [
+     [
+      "example 1",
+      0.9999546021475804
+     ],
+     [
+      "example 2",
+      0.9997965729534241
+     ],
+     [
+      "example 3",
+      0.9988304896996577
+     ]
+    ],
+    "valid": true,
+    "support": 0.9995272216002208,
+    "option_p": {
+     "A": 5.8291272510427535e-05,
+     "B": 0.00015843623599580314,
+     "C": 0.9626731105215118,
+     "D": 0.014063626429832174
+    }
+   }
+  ],
+  "rounds": [
+   {
+    "round": 1,
+    "new": 4,
+    "valid_new": 4,
+    "survivors": [
+     "Replace the innermost contiguous red region with blue, preserving the outer red boundary.",
+     "Identify the bounding box of the red shape and color the central 2x2 area within it blue.",
+     "Color the 2x2 square at the center of the red shape blue."
+    ],
+    "P": {
+     "A": 6.541814890314063e-06,
+     "B": 3.8627149078949836e-05,
+     "C": 0.9989914308612922,
+     "D": 0.0009634001747384708
+    },
+    "confident": true
+   }
+  ],
+  "P_loop": {
+   "A": 6.541814890314063e-06,
+   "B": 3.8627149078949836e-05,
+   "C": 0.9989914308612922,
+   "D": 0.0009634001747384708
+  },
+  "loop_answer": "C",
+  "confident": true,
+  "stop_round": 1
+ },
+ "calls": [
+  {
+   "role": "proposer",
+   "pt": 1971,
+   "ct": 74,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 665,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 665,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 665,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 672,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "verifier",
+   "pt": 677,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2259,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2259,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2259,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2259,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  },
+  {
+   "role": "predictor",
+   "pt": 2254,
+   "ct": 1,
+   "cached": true
+  }
+ ]
+}
